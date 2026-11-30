@@ -1,110 +1,7 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-11-30T10:01:52.941642-05:00",
-  "trades": [
-    {
-      "symbol": "COP",
-      "action": "BUY",
-      "qty": 17,
-      "limit_price": 137.03,
-      "order": {
-        "id": "380e2c5e-1664-466e-b5c9-790088bef7f4",
-        "client_order_id": "agent-buy-COP-20261130150154",
-        "created_at": "2026-11-30T15:01:54.248560863Z",
-        "updated_at": "2026-11-30T15:01:54.254531496Z",
-        "submitted_at": "2026-11-30T15:01:54.248560863Z",
-        "filled_at": null,
-        "expired_at": null,
-        "canceled_at": null,
-        "failed_at": null,
-        "replaced_at": null,
-        "replaced_by": null,
-        "replaces": null,
-        "asset_id": "705363ac-b8c6-4d0e-9c9b-a343f3103de6",
-        "symbol": "COP",
-        "asset_class": "us_equity",
-        "notional": null,
-        "qty": "17",
-        "filled_qty": "0",
-        "filled_avg_price": null,
-        "order_class": "",
-        "order_type": "limit",
-        "type": "limit",
-        "side": "buy",
-        "position_intent": "buy_to_open",
-        "time_in_force": "gtc",
-        "limit_price": "137.03",
-        "stop_price": null,
-        "status": "pending_new",
-        "extended_hours": false,
-        "legs": null,
-        "trail_percent": null,
-        "trail_price": null,
-        "hwm": null,
-        "subtag": null,
-        "source": null,
-        "expires_at": "2027-02-26T21:00:00Z",
-        "_ok": true,
-        "_agent_reason": "Signal: STRONG_BUY | MA20-target $137.03 | Limit: $137.03 | Budget (2% cap): $2336.16 \u2192 17 shares @ $137.03 | Tier TIER3 stop -10% | RISK-OFF ceiling 2.5% (was 5.0%) | TIF gtc",
-        "_limit_price_used": 137.03
-      },
-      "exits": "deferred_until_fill",
-      "tif": "gtc",
-      "note": "Signal: STRONG_BUY | MA20-target $137.03 | Limit: $137.03 | Budget (2% cap): $2336.16 \u2192 17 shares @ $137.03 | Tier TIER3 stop -10% | RISK-OFF ceiling 2.5% (was 5.0%) | TIF gtc",
-      "judge_score": 8.1
-    },
-    {
-      "symbol": "IBM",
-      "action": "BUY",
-      "qty": 9,
-      "limit_price": 240.57,
-      "order": {
-        "id": "2b1f1958-f74d-4eaf-bbed-525964a85033",
-        "client_order_id": "agent-buy-IBM-20261130150154",
-        "created_at": "2026-11-30T15:01:54.983058607Z",
-        "updated_at": "2026-11-30T15:01:54.98696866Z",
-        "submitted_at": "2026-11-30T15:01:54.983058607Z",
-        "filled_at": null,
-        "expired_at": null,
-        "canceled_at": null,
-        "failed_at": null,
-        "replaced_at": null,
-        "replaced_by": null,
-        "replaces": null,
-        "asset_id": "21d40833-6d13-4031-9af3-02f6a516d791",
-        "symbol": "IBM",
-        "asset_class": "us_equity",
-        "notional": null,
-        "qty": "9",
-        "filled_qty": "0",
-        "filled_avg_price": null,
-        "order_class": "",
-        "order_type": "limit",
-        "type": "limit",
-        "side": "buy",
-        "position_intent": "buy_to_open",
-        "time_in_force": "gtc",
-        "limit_price": "240.57",
-        "stop_price": null,
-        "status": "pending_new",
-        "extended_hours": false,
-        "legs": null,
-        "trail_percent": null,
-        "trail_price": null,
-        "hwm": null,
-        "subtag": null,
-        "source": null,
-        "expires_at": "2027-02-26T21:00:00Z",
-        "_ok": true,
-        "_agent_reason": "Signal: STRONG_BUY | MA20-target $240.57 | Limit: $240.57 | Budget (2% cap): $2336.27 \u2192 9 shares @ $240.57 | Tier TIER3 stop -10% | RISK-OFF ceiling 2.5% (was 5.0%) | TIF gtc",
-        "_limit_price_used": 240.57
-      },
-      "exits": "deferred_until_fill",
-      "tif": "gtc",
-      "note": "Signal: STRONG_BUY | MA20-target $240.57 | Limit: $240.57 | Budget (2% cap): $2336.27 \u2192 9 shares @ $240.57 | Tier TIER3 stop -10% | RISK-OFF ceiling 2.5% (was 5.0%) | TIF gtc",
-      "judge_score": 8.37
-    }
-  ],
+  "timestamp": "2026-11-30T11:01:39.303400-05:00",
+  "trades": [],
   "skipped": [
     {
       "symbol": "SPY",
@@ -172,6 +69,11 @@
       "reason": "HOLD or no qualifying signal"
     },
     {
+      "symbol": "COP",
+      "signal": "STRONG_BUY",
+      "reason": "Already has a resting buy order \u2014 not stacking a second one (see GUARDRAIL: open_buy_order_syms, trade.py)"
+    },
+    {
       "symbol": "DTM",
       "signal": "STRONG_SELL",
       "reason": "HOLD or no qualifying signal"
@@ -180,6 +82,11 @@
       "symbol": "DT",
       "signal": "STRONG_SELL",
       "reason": "HOLD or no qualifying signal"
+    },
+    {
+      "symbol": "IBM",
+      "signal": "STRONG_BUY",
+      "reason": "Already has a resting buy order \u2014 not stacking a second one (see GUARDRAIL: open_buy_order_syms, trade.py)"
     },
     {
       "symbol": "LRCX",
@@ -232,8 +139,8 @@
       "reason": "HOLD or no qualifying signal"
     },
     {
-      "symbol": "CRSR",
-      "signal": "STRONG_SELL",
+      "symbol": "NUAI",
+      "signal": "HOLD",
       "reason": "HOLD or no qualifying signal"
     },
     {
@@ -242,7 +149,7 @@
       "reason": "HOLD or no qualifying signal"
     },
     {
-      "symbol": "NUAI",
+      "symbol": "BB",
       "signal": "HOLD",
       "reason": "HOLD or no qualifying signal"
     },
@@ -252,22 +159,22 @@
       "reason": "HOLD or no qualifying signal"
     },
     {
-      "symbol": "PATH",
+      "symbol": "XPEV",
       "signal": "STRONG_SELL",
       "reason": "HOLD or no qualifying signal"
     },
     {
-      "symbol": "AUPH",
+      "symbol": "SKYD",
       "signal": "STRONG_SELL",
       "reason": "HOLD or no qualifying signal"
     },
     {
-      "symbol": "ASST",
+      "symbol": "GOOG",
       "signal": "STRONG_SELL",
       "reason": "HOLD or no qualifying signal"
     },
     {
-      "symbol": "T",
+      "symbol": "PANW",
       "signal": "HOLD",
       "reason": "HOLD or no qualifying signal"
     },
@@ -277,7 +184,17 @@
       "reason": "HOLD or no qualifying signal"
     },
     {
+      "symbol": "CIRC",
+      "signal": "STRONG_SELL",
+      "reason": "HOLD or no qualifying signal"
+    },
+    {
       "symbol": "BFLR",
+      "signal": "STRONG_SELL",
+      "reason": "HOLD or no qualifying signal"
+    },
+    {
+      "symbol": "SNXX",
       "signal": "STRONG_SELL",
       "reason": "HOLD or no qualifying signal"
     },
@@ -302,13 +219,8 @@
       "reason": "HOLD or no qualifying signal"
     },
     {
-      "symbol": "SNXX",
-      "signal": "STRONG_SELL",
-      "reason": "HOLD or no qualifying signal"
-    },
-    {
-      "symbol": "CIRC",
-      "signal": "STRONG_SELL",
+      "symbol": "ANT",
+      "signal": "HOLD",
       "reason": "HOLD or no qualifying signal"
     },
     {
@@ -317,23 +229,8 @@
       "reason": "HOLD or no qualifying signal"
     },
     {
-      "symbol": "ANT",
-      "signal": "HOLD",
-      "reason": "HOLD or no qualifying signal"
-    },
-    {
-      "symbol": "VESI",
-      "signal": "STRONG_SELL",
-      "reason": "HOLD or no qualifying signal"
-    },
-    {
       "symbol": "SNDK",
       "signal": "STRONG_SELL",
-      "reason": "HOLD or no qualifying signal"
-    },
-    {
-      "symbol": "LICN",
-      "signal": "HOLD",
       "reason": "HOLD or no qualifying signal"
     },
     {
@@ -342,7 +239,7 @@
       "reason": "HOLD or no qualifying signal"
     },
     {
-      "symbol": "DDC",
+      "symbol": "VESI",
       "signal": "STRONG_SELL",
       "reason": "HOLD or no qualifying signal"
     },
@@ -352,12 +249,17 @@
       "reason": "HOLD or no qualifying signal"
     },
     {
-      "symbol": "BOXL",
+      "symbol": "SPCX",
       "signal": "STRONG_SELL",
       "reason": "HOLD or no qualifying signal"
     },
     {
-      "symbol": "SPCX",
+      "symbol": "LICN",
+      "signal": "HOLD",
+      "reason": "HOLD or no qualifying signal"
+    },
+    {
+      "symbol": "DDC",
       "signal": "STRONG_SELL",
       "reason": "HOLD or no qualifying signal"
     },
@@ -367,23 +269,28 @@
       "reason": "HOLD or no qualifying signal"
     },
     {
-      "symbol": "ARR",
+      "symbol": "INTC",
       "signal": "STRONG_SELL",
       "reason": "HOLD or no qualifying signal"
     },
     {
-      "symbol": "TV",
+      "symbol": "TD",
       "signal": "STRONG_SELL",
       "reason": "HOLD or no qualifying signal"
     },
     {
-      "symbol": "GRC",
-      "signal": "STRONG_SELL",
-      "reason": "HOLD or no qualifying signal"
-    },
-    {
-      "symbol": "XM",
+      "symbol": "DBV",
       "reason": "object of type 'NoneType' has no len()"
+    },
+    {
+      "symbol": "NIO",
+      "signal": "STRONG_SELL",
+      "reason": "HOLD or no qualifying signal"
+    },
+    {
+      "symbol": "AG",
+      "signal": "STRONG_SELL",
+      "reason": "HOLD or no qualifying signal"
     }
   ],
   "vetoed_by_judge": [
@@ -394,7 +301,7 @@
       "judge_score": 7.5,
       "approval_gate": 8.0,
       "is_discovery": false,
-      "rationale": "Technical: WEAK_BUY \u2014 MA20 $258.57 > MA50 $255.26, price between MAs. News: NEUTRAL \u2014 no strong sentiment signals. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $737.17 < MA50 $756.65. Portfolio: Strong cash reserve 48% | Mild correlation: 1 tech name already held (AAPL). Volatility: VIX 23.8 \u2014 moderate volatility (NORMAL). Quality: Mega-cap $2779B; Profitable; 45 analyst buy ratings \u2014 strong institutional coverage. Source: watchlist | Gate: 8.0."
+      "rationale": "Technical: WEAK_BUY \u2014 MA20 $258.59 > MA50 $255.27, price between MAs. News: NEUTRAL \u2014 no strong sentiment signals. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $737.15 < MA50 $756.64. Portfolio: Strong cash reserve 48% | Mild correlation: 1 tech name already held (AAPL). Volatility: VIX 23.8 \u2014 moderate volatility (NORMAL). Quality: Mega-cap $2782B; Profitable; 45 analyst buy ratings \u2014 strong institutional coverage. Source: watchlist | Gate: 8.0."
     },
     {
       "symbol": "PYPL",
@@ -403,7 +310,7 @@
       "judge_score": 7.5,
       "approval_gate": 8.0,
       "is_discovery": false,
-      "rationale": "Technical: STRONG_BUY \u2014 MA20 $58.14 > MA50 $56.37, price $58.63 above both [capped 3.0\u21922.0 at weight 2.0]. News: NEUTRAL \u2014 no strong sentiment signals. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $737.17 < MA50 $756.65. Portfolio: Strong cash reserve 48%. Volatility: VIX 23.8 \u2014 moderate volatility (NORMAL). Quality: Large-cap $49B; Profitable. Source: watchlist | Gate: 8.0."
+      "rationale": "Technical: STRONG_BUY \u2014 MA20 $58.14 > MA50 $56.37, price $58.63 above both [capped 3.0\u21922.0 at weight 2.0]. News: NEUTRAL \u2014 no strong sentiment signals. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $737.15 < MA50 $756.64. Portfolio: Strong cash reserve 48%. Volatility: VIX 23.8 \u2014 moderate volatility (NORMAL). Quality: Large-cap $49B; Profitable. Source: watchlist | Gate: 8.0."
     },
     {
       "symbol": "SQQQ",
@@ -412,7 +319,7 @@
       "judge_score": 5.75,
       "approval_gate": 8.0,
       "is_discovery": false,
-      "rationale": "Technical: WEAK_BUY \u2014 MA20 $45.81 > MA50 $39.62, price between MAs. News: No recent news \u2014 neutral. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $737.17 < MA50 $756.65. Portfolio: Strong cash reserve 48%. Volatility: VIX 23.8 \u2014 moderate volatility (NORMAL). Quality: Market cap data unavailable. Source: watchlist | Gate: 8.0."
+      "rationale": "Technical: WEAK_BUY \u2014 MA20 $45.80 > MA50 $39.62, price between MAs. News: No recent news \u2014 neutral. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $737.15 < MA50 $756.64. Portfolio: Strong cash reserve 48%. Volatility: VIX 23.8 \u2014 moderate volatility (NORMAL). Quality: Market cap data unavailable. Source: watchlist | Gate: 8.0."
     },
     {
       "symbol": "SPXS",
@@ -421,7 +328,7 @@
       "judge_score": 6.25,
       "approval_gate": 8.0,
       "is_discovery": false,
-      "rationale": "Technical: STRONG_BUY \u2014 MA20 $27.28 > MA50 $25.42, price $27.35 above both [capped 3.0\u21922.0 at weight 2.0]. News: No recent news \u2014 neutral. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $737.17 < MA50 $756.65. Portfolio: Strong cash reserve 48%. Volatility: VIX 23.8 \u2014 moderate volatility (NORMAL). Quality: Market cap data unavailable. Source: watchlist | Gate: 8.0."
+      "rationale": "Technical: STRONG_BUY \u2014 MA20 $27.28 > MA50 $25.42, price $27.33 above both [capped 3.0\u21922.0 at weight 2.0]. News: No recent news \u2014 neutral. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $737.15 < MA50 $756.64. Portfolio: Strong cash reserve 48%. Volatility: VIX 23.8 \u2014 moderate volatility (NORMAL). Quality: Market cap data unavailable. Source: watchlist | Gate: 8.0."
     },
     {
       "symbol": "SOXS",
@@ -430,7 +337,7 @@
       "judge_score": 5.75,
       "approval_gate": 8.0,
       "is_discovery": false,
-      "rationale": "Technical: WEAK_BUY \u2014 MA20 $58.66 > MA50 $46.79, price between MAs. News: No recent news \u2014 neutral. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $737.17 < MA50 $756.65. Portfolio: Strong cash reserve 48%. Volatility: VIX 23.8 \u2014 moderate volatility (NORMAL). Quality: Market cap data unavailable. Source: watchlist | Gate: 8.0."
+      "rationale": "Technical: WEAK_BUY \u2014 MA20 $58.65 > MA50 $46.78, price between MAs. News: No recent news \u2014 neutral. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $737.15 < MA50 $756.64. Portfolio: Strong cash reserve 48%. Volatility: VIX 23.8 \u2014 moderate volatility (NORMAL). Quality: Market cap data unavailable. Source: watchlist | Gate: 8.0."
     },
     {
       "symbol": "LLY",
@@ -439,7 +346,7 @@
       "judge_score": 6.25,
       "approval_gate": 8.0,
       "is_discovery": false,
-      "rationale": "Technical: WEAK_BUY \u2014 MA20 $1400.17 > MA50 $1292.17, price between MAs. News: MIXED/NEGATIVE \u2014 1 bearish signal(s) present. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $737.17 < MA50 $756.65. Portfolio: Strong cash reserve 48%. Volatility: VIX 23.8 \u2014 moderate volatility (NORMAL). Quality: Mega-cap $1307B. Source: watchlist | Gate: 8.0."
+      "rationale": "Technical: WEAK_BUY \u2014 MA20 $1399.84 > MA50 $1292.04, price between MAs. News: MIXED/NEGATIVE \u2014 1 bearish signal(s) present. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $737.15 < MA50 $756.64. Portfolio: Strong cash reserve 48%. Volatility: VIX 23.8 \u2014 moderate volatility (NORMAL). Quality: Mega-cap $1301B. Source: watchlist | Gate: 8.0."
     },
     {
       "symbol": "ARGX",
@@ -448,7 +355,7 @@
       "judge_score": 0.0,
       "approval_gate": 7.0,
       "is_discovery": false,
-      "rationale": "CHASE VETO: price $986.75 is 4.0% above MA20 $949.19 (limit 3%) \u2014 do not chase"
+      "rationale": "CHASE VETO: price $983.40 is 3.6% above MA20 $949.03 (limit 3%) \u2014 do not chase"
     },
     {
       "symbol": "TGT",
@@ -457,7 +364,7 @@
       "judge_score": 0.0,
       "approval_gate": 7.0,
       "is_discovery": false,
-      "rationale": "CHASE VETO: price $171.56 is 4.5% above MA20 $164.21 (limit 3%) \u2014 do not chase"
+      "rationale": "CHASE VETO: price $171.54 is 4.5% above MA20 $164.20 (limit 3%) \u2014 do not chase"
     },
     {
       "symbol": "VIXY",
@@ -466,7 +373,7 @@
       "judge_score": 0.0,
       "approval_gate": 7.0,
       "is_discovery": false,
-      "rationale": "CHASE VETO: price $20.85 is 3.0% above MA20 $20.24 (limit 3%) \u2014 do not chase"
+      "rationale": "CHASE VETO: price $21.05 is 4.0% above MA20 $20.25 (limit 3%) \u2014 do not chase"
     },
     {
       "symbol": "KDP",
@@ -475,7 +382,7 @@
       "judge_score": 7.15,
       "approval_gate": 8.0,
       "is_discovery": false,
-      "rationale": "Technical: WEAK_BUY \u2014 MA20 $35.90 > MA50 $34.02, price between MAs. News: NEUTRAL \u2014 no strong sentiment signals. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $737.17 < MA50 $756.65. Portfolio: Strong cash reserve 48%. Volatility: VIX 23.8 \u2014 moderate volatility (NORMAL). Quality: Large-cap $49B; Profitable; 9 analyst buy ratings. Source: watchlist | Gate: 8.0."
+      "rationale": "Technical: WEAK_BUY \u2014 MA20 $35.87 > MA50 $34.01, price between MAs. News: NEUTRAL \u2014 no strong sentiment signals. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $737.15 < MA50 $756.64. Portfolio: Strong cash reserve 48%. Volatility: VIX 23.8 \u2014 moderate volatility (NORMAL). Quality: Large-cap $49B; Profitable; 9 analyst buy ratings. Source: watchlist | Gate: 8.0."
     },
     {
       "symbol": "VZ",
@@ -484,7 +391,7 @@
       "judge_score": 7.4,
       "approval_gate": 8.0,
       "is_discovery": false,
-      "rationale": "Technical: STRONG_BUY \u2014 MA20 $46.31 > MA50 $45.56, price $46.78 above both [capped 3.0\u21922.0 at weight 2.0]. News: MIXED/NEGATIVE \u2014 1 bearish signal(s) present. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $737.17 < MA50 $756.65. Portfolio: Strong cash reserve 48%. Volatility: VIX 23.8 \u2014 moderate volatility (NORMAL). Quality: Mega-cap $194B; Profitable; 9 analyst buy ratings. Source: watchlist | Gate: 8.0."
+      "rationale": "Technical: STRONG_BUY \u2014 MA20 $46.31 > MA50 $45.56, price $46.66 above both [capped 3.0\u21922.0 at weight 2.0]. News: MIXED/NEGATIVE \u2014 1 bearish signal(s) present. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $737.15 < MA50 $756.64. Portfolio: Strong cash reserve 48%. Volatility: VIX 23.8 \u2014 moderate volatility (NORMAL). Quality: Mega-cap $193B; Profitable; 9 analyst buy ratings. Source: watchlist | Gate: 8.0."
     },
     {
       "symbol": "CMCSA",
@@ -493,16 +400,7 @@
       "judge_score": 0.0,
       "approval_gate": 7.0,
       "is_discovery": false,
-      "rationale": "CHASE VETO: RSI(14) 63 is above 60 \u2014 overbought, wait for a pullback"
-    },
-    {
-      "symbol": "AZN",
-      "signal": "WEAK_BUY",
-      "judge_recommendation": "HOLD",
-      "judge_score": 7.67,
-      "approval_gate": 8.5,
-      "is_discovery": true,
-      "rationale": "Technical: WEAK_BUY \u2014 MA20 $183.43 > MA50 $172.52, price between MAs. News: POSITIVE \u2014 2 bullish signals in recent headlines | PUMP FLAG PENALTY -0.25: SOCIAL_ONLY: High social sentiment noted \u2014 Judge must confirm MA buy signal befo [capped 1.75\u21921.275 at weight 1.275]. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $737.17 < MA50 $756.65. Portfolio: Strong cash reserve 48%. Volatility: VIX 23.8 \u2014 moderate volatility (NORMAL). Quality: Mega-cap $283B; Profitable; 7 analyst buy ratings. Source: discovery | Gate: 8.5."
+      "rationale": "CHASE VETO: RSI(14) 61 is above 60 \u2014 overbought, wait for a pullback"
     },
     {
       "symbol": "MLTX",
@@ -511,46 +409,50 @@
       "judge_score": 0.0,
       "approval_gate": 7.0,
       "is_discovery": false,
-      "rationale": "CHASE VETO: RSI(14) 60 is above 60 \u2014 overbought, wait for a pullback"
+      "rationale": "CHASE VETO: price $13.57 is 12.1% above MA20 $12.11 (limit 3%) \u2014 do not chase"
     },
     {
-      "symbol": "RBLX",
-      "signal": "STRONG_BUY",
+      "symbol": "LULU",
+      "signal": "WEAK_BUY",
       "judge_recommendation": "VETO",
       "judge_score": 0.0,
       "approval_gate": 7.0,
       "is_discovery": false,
-      "rationale": "CHASE VETO: RSI(14) 62 is above 60 \u2014 overbought, wait for a pullback"
+      "rationale": "EARNINGS VETO: upcoming-earnings language in recent news for LULU \u2014 auto-veto per Hard Rule 9"
     },
     {
-      "symbol": "REAL",
-      "signal": "WEAK_BUY",
+      "symbol": "SPDN",
+      "signal": "STRONG_BUY",
       "judge_recommendation": "VETO",
-      "judge_score": 4.25,
+      "judge_score": 5.75,
       "approval_gate": 8.5,
       "is_discovery": true,
-      "rationale": "Discovery quality veto: scored 0.0/2.5 on quality (minimum 0.5). Small-cap $1.5B \u2014 limited institutional support; Unprofitable \u2014 burning cash; 7 analyst buy ratings; Short float 18.01% \u2014 elevated short interest"
-    },
-    {
-      "symbol": "COO",
-      "signal": "WEAK_BUY",
-      "judge_recommendation": "HOLD",
-      "judge_score": 7.0,
-      "approval_gate": 8.5,
-      "is_discovery": true,
-      "rationale": "Technical: WEAK_BUY \u2014 MA20 $61.87 > MA50 $59.08, price between MAs. News: NEUTRAL \u2014 no strong sentiment signals. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $737.17 < MA50 $756.65. Portfolio: Strong cash reserve 48%. Volatility: VIX 23.8 \u2014 moderate volatility (NORMAL). Quality: Large-cap $12B; Profitable. Source: discovery | Gate: 8.5."
+      "rationale": "Discovery quality veto: scored 0.0/2.5 on quality (minimum 0.5). Market cap unavailable \u2014 capped at 0 for discovery stock; Zero analyst buy coverage on a discovery stock"
     }
   ],
   "stop_losses": [],
   "orphan_cancels": [],
-  "resting_entries": [],
+  "resting_entries": [
+    {
+      "symbol": "IBM",
+      "action": "KEPT",
+      "order_id": "2b1f1958-f74d-4eaf-bbed-525964a85033",
+      "reason": "still valid \u2014 bid rests"
+    },
+    {
+      "symbol": "COP",
+      "action": "KEPT",
+      "order_id": "380e2c5e-1664-466e-b5c9-790088bef7f4",
+      "reason": "still valid \u2014 bid rests"
+    }
+  ],
   "exits_attached": [],
   "blocked_by_rules": [
     {
       "symbol": "PFE",
       "action": "SELL_BLOCKED",
       "signal": "STRONG_SELL",
-      "reason": "Minimum hold: 5 of 30 days remaining on a high-conviction position and no thesis break."
+      "reason": "Minimum hold: 4 of 30 days remaining on a high-conviction position and no thesis break."
     }
   ],
   "phantom_equity": [
@@ -558,15 +460,15 @@
       "symbol": "LBGJ",
       "qty": 154903.0,
       "avg_entry_price": 0.0288,
-      "current_price": 1.4201,
-      "price_ratio": 49.31,
-      "unrealized_plpc": 48.30903,
-      "reported_market_value": 219977.75,
+      "current_price": 1.5,
+      "price_ratio": 52.08,
+      "unrealized_plpc": 51.08333,
+      "reported_market_value": 232354.5,
       "cost_basis": 4461.21,
-      "phantom_amount": 215516.54,
+      "phantom_amount": 227893.29,
       "reasons": [
-        "price $1.4201 is 49x its cost basis $0.0288",
-        "unrealized P&L 4,831% exceeds the 1,000% plausibility ceiling",
+        "price $1.5000 is 52x its cost basis $0.0288",
+        "unrealized P&L 5,108% exceeds the 1,000% plausibility ceiling",
         "entry price $0.0288 was below the $5.00 floor, where reverse splits are routine"
       ],
       "action": "TRADING_BLOCKED \u2014 verify the corporate action with the broker before buying or selling this symbol"
