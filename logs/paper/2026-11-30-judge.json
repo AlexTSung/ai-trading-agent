@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-11-30T07:02:09.314811-05:00",
+  "timestamp": "2026-11-30T08:01:54.761479-05:00",
   "date": "2026-11-30",
   "approved": [],
   "held": [
@@ -10,7 +10,8 @@
     "SOXS",
     "LLY",
     "IBM",
-    "KDP"
+    "KDP",
+    "COO"
   ],
   "vetoed": [
     "AAPL",
@@ -22,13 +23,11 @@
     "VZ",
     "CMCSA",
     "CSX",
-    "TGTX",
-    "RBLX",
     "MLTX",
+    "RBLX",
     "SPDN",
     "NKE",
-    "PCG",
-    "DIAL"
+    "PCG"
   ],
   "scores": {
     "AAPL": {
@@ -641,7 +640,7 @@
         },
         "portfolio": {
           "score": 0.0,
-          "note": "Already holding PFE \u2014 only 1.1% below entry (need \u22653%)"
+          "note": "Already holding PFE \u2014 only 1.2% below entry (need \u22653%)"
         },
         "volatility": {
           "score": 0.25,
@@ -811,14 +810,14 @@
       },
       "_gate_used": 7.0
     },
-    "TGTX": {
-      "symbol": "TGTX",
+    "MLTX": {
+      "symbol": "MLTX",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 69 is above 60 \u2014 overbought, wait for a pullback",
+      "rationale": "CHASE VETO: RSI(14) 63 is above 60 \u2014 overbought, wait for a pullback",
       "criteria": {
         "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 69 is above 60 \u2014 overbought, wait for a pullback"
+        "note": "CHASE VETO: RSI(14) 63 is above 60 \u2014 overbought, wait for a pullback"
       },
       "universe_policy": {
         "status": "approved",
@@ -840,27 +839,6 @@
       "criteria": {
         "chase_veto": true,
         "note": "CHASE VETO: RSI(14) 64 is above 60 \u2014 overbought, wait for a pullback"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "MLTX": {
-      "symbol": "MLTX",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 63 is above 60 \u2014 overbought, wait for a pullback",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 63 is above 60 \u2014 overbought, wait for a pullback"
       },
       "universe_policy": {
         "status": "approved",
@@ -961,21 +939,48 @@
       },
       "_gate_used": 7.0
     },
-    "DIAL": {
-      "symbol": "DIAL",
-      "recommendation": "VETO",
-      "score": 4.25,
+    "COO": {
+      "symbol": "COO",
+      "recommendation": "HOLD",
+      "score": 7.0,
       "approval_gate": 8.5,
+      "size_multiplier": 0.5,
+      "macro_regime": "RISK_OFF",
+      "learned_hints": {
+        "applied": {
+          "watchlist_gate": 8.0,
+          "news_weight_mult": 0.85
+        },
+        "notes": [
+          "Gate tightened to 8.0 \u2014 risk-reducing, allowed at confident tier",
+          "News weight hint 0.60 clamped to 0.85 (\u00b115% band at 34 round trips)",
+          "Win rate 95% CI on 34 trips: 12%\u201340%",
+          "CONFIDENT tier \u2014 fitted on 34 closed round trips"
+        ],
+        "tier": "confident",
+        "sample": 34,
+        "band": 0.15
+      },
+      "vix": 26.8,
       "is_discovery": true,
-      "rationale": "Discovery quality veto: scored 0.0/2.5 on quality (minimum 0.5). Market cap unavailable \u2014 capped at 0 for discovery stock; Zero analyst buy coverage on a discovery stock",
+      "is_speculative": true,
+      "avg_down_candidate": false,
+      "score_breakdown": {
+        "technical": "2.0/2.0",
+        "news": "1.0/1.5",
+        "macro": "0.0/1.0",
+        "portfolio": "2.0/2.0",
+        "volatility": "0.25/1.0",
+        "quality": "1.75/2.5"
+      },
       "criteria": {
         "technical": {
-          "score": 1.5,
-          "note": "WEAK_BUY \u2014 MA20 $17.44 > MA50 $17.38, price between MAs"
+          "score": 2.0,
+          "note": "STRONG_BUY \u2014 MA20 $61.80 > MA50 $58.97, price $62.29 above both [capped 3.0\u21922.0 at weight 2.0]"
         },
         "news": {
-          "score": 0.5,
-          "note": "MIXED/NEGATIVE \u2014 1 bearish signal(s) present"
+          "score": 1.0,
+          "note": "NEUTRAL \u2014 no strong sentiment signals"
         },
         "macro": {
           "score": 0.0,
@@ -990,11 +995,11 @@
           "note": "VIX 26.8 > 25 \u2014 elevated volatility, half sizing applies (ELEVATED)"
         },
         "quality": {
-          "score": 0.0,
-          "note": "Market cap unavailable \u2014 capped at 0 for discovery stock; Zero analyst buy coverage on a discovery stock",
-          "veto": true
+          "score": 1.75,
+          "note": "Large-cap $12B; Profitable"
         }
       },
+      "rationale": "Technical: STRONG_BUY \u2014 MA20 $61.80 > MA50 $58.97, price $62.29 above both [capped 3.0\u21922.0 at weight 2.0]. News: NEUTRAL \u2014 no strong sentiment signals. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $738.40 < MA50 $757.26. Portfolio: Strong cash reserve 48%. Volatility: VIX 26.8 > 25 \u2014 elevated volatility, half sizing applies (ELEVATED). Quality: Large-cap $12B; Profitable. Source: discovery | Gate: 8.5.",
       "universe_policy": {
         "status": "approved",
         "enforced": true,
