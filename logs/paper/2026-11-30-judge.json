@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-11-30T22:01:02.567980-05:00",
+  "timestamp": "2026-11-30T23:01:07.003133-05:00",
   "date": "2026-11-30",
   "approved": [
     "COP",
@@ -17,8 +17,7 @@
     "VIXY",
     "KDP",
     "CSX",
-    "WY",
-    "CPRT"
+    "WY"
   ],
   "vetoed": [
     "TSLA",
@@ -1317,79 +1316,6 @@
         "required_gate": 8.0
       },
       "_gate_used": 7.0
-    },
-    "CPRT": {
-      "symbol": "CPRT",
-      "recommendation": "HOLD",
-      "score": 7.27,
-      "approval_gate": 8.5,
-      "size_multiplier": 1.0,
-      "macro_regime": "RISK_OFF",
-      "learned_hints": {
-        "applied": {
-          "watchlist_gate": 8.0,
-          "news_weight_mult": 0.85
-        },
-        "notes": [
-          "Gate tightened to 8.0 \u2014 risk-reducing, allowed at confident tier",
-          "News weight hint 0.60 clamped to 0.85 (\u00b115% band at 34 round trips)",
-          "Win rate 95% CI on 34 trips: 12%\u201340%",
-          "CONFIDENT tier \u2014 fitted on 34 closed round trips"
-        ],
-        "tier": "confident",
-        "sample": 34,
-        "band": 0.15
-      },
-      "vix": 23.81,
-      "is_discovery": true,
-      "is_speculative": true,
-      "avg_down_candidate": false,
-      "score_breakdown": {
-        "technical": "1.5/2.0",
-        "news": "1.27/1.5",
-        "macro": "0.0/1.0",
-        "portfolio": "2.0/2.0",
-        "volatility": "0.75/1.0",
-        "quality": "1.75/2.5"
-      },
-      "criteria": {
-        "technical": {
-          "score": 1.5,
-          "note": "WEAK_BUY \u2014 MA20 $32.01 > MA50 $29.54, price between MAs"
-        },
-        "news": {
-          "score": 1.27,
-          "note": "MILDLY POSITIVE \u2014 1 bullish signal(s), no negatives [capped 1.5\u21921.275 at weight 1.275]"
-        },
-        "macro": {
-          "score": 0.0,
-          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $737.22 < MA50 $756.67"
-        },
-        "portfolio": {
-          "score": 2.0,
-          "note": "Strong cash reserve 53%"
-        },
-        "volatility": {
-          "score": 0.75,
-          "note": "VIX 23.8 \u2014 moderate volatility (NORMAL)"
-        },
-        "quality": {
-          "score": 1.75,
-          "note": "Large-cap $30B; Profitable"
-        }
-      },
-      "rationale": "Technical: WEAK_BUY \u2014 MA20 $32.01 > MA50 $29.54, price between MAs. News: MILDLY POSITIVE \u2014 1 bullish signal(s), no negatives [capped 1.5\u21921.275 at weight 1.275]. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $737.22 < MA50 $756.67. Portfolio: Strong cash reserve 53%. Volatility: VIX 23.8 \u2014 moderate volatility (NORMAL). Quality: Large-cap $30B; Profitable. Source: discovery | Gate: 8.5.",
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.5
-      },
-      "_gate_used": 8.5
     }
   },
   "universe": {
