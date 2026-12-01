@@ -1,13 +1,13 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-01T13:01:10.882812-05:00",
+  "timestamp": "2026-12-01T14:01:57.588064-05:00",
   "date": "2026-12-01",
   "approved": [
-    "AMZN",
     "IBM"
   ],
   "held": [
     "AAPL",
+    "AMZN",
     "PYPL",
     "SQQQ",
     "SPXS",
@@ -17,110 +17,28 @@
     "VZ",
     "CMCSA",
     "CSX",
-    "JNJ",
-    "CPRT",
+    "ADMA",
     "WMT",
+    "CPRT",
     "KO"
   ],
   "vetoed": [
     "TSLA",
     "ARGX",
     "TGT",
+    "CELH",
+    "SLS",
     "MLTX",
     "SPDN",
     "PCG",
     "NCLH",
-    "IA"
+    "VSTS"
   ],
   "scores": {
     "AAPL": {
       "symbol": "AAPL",
       "recommendation": "HOLD",
-      "score": 5.75,
-      "approval_gate": 8.0,
-      "size_multiplier": 1.0,
-      "macro_regime": "RISK_OFF",
-      "learned_hints": {
-        "applied": {
-          "watchlist_gate": 8.0,
-          "news_weight_mult": 0.85
-        },
-        "notes": [
-          "Gate tightened to 8.0 \u2014 risk-reducing, allowed at confident tier",
-          "News weight hint 0.60 clamped to 0.85 (\u00b115% band at 34 round trips)",
-          "Win rate 95% CI on 34 trips: 12%\u201340%",
-          "CONFIDENT tier \u2014 fitted on 34 closed round trips"
-        ],
-        "tier": "confident",
-        "sample": 34,
-        "band": 0.15
-      },
-      "vix": 21.96,
-      "is_discovery": false,
-      "is_speculative": false,
-      "avg_down_candidate": false,
-      "score_breakdown": {
-        "technical": "1.5/2.0",
-        "news": "1.0/1.5",
-        "macro": "0.0/1.0",
-        "portfolio": "0.0/2.0",
-        "volatility": "0.75/1.0",
-        "quality": "2.5/2.5"
-      },
-      "criteria": {
-        "technical": {
-          "score": 1.5,
-          "note": "WEAK_BUY \u2014 MA20 $350.21 > MA50 $344.09, price between MAs"
-        },
-        "news": {
-          "score": 1.0,
-          "note": "NEUTRAL \u2014 no strong sentiment signals"
-        },
-        "macro": {
-          "score": 0.0,
-          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.53 < MA50 $755.96"
-        },
-        "portfolio": {
-          "score": 0.0,
-          "note": "Already holding AAPL \u2014 price above entry, avg-down not warranted"
-        },
-        "volatility": {
-          "score": 0.75,
-          "note": "VIX 22.0 \u2014 moderate volatility (NORMAL)"
-        },
-        "quality": {
-          "score": 2.5,
-          "note": "Mega-cap $5086B; Profitable; 20 analyst buy ratings \u2014 strong institutional coverage"
-        }
-      },
-      "rationale": "Technical: WEAK_BUY \u2014 MA20 $350.21 > MA50 $344.09, price between MAs. News: NEUTRAL \u2014 no strong sentiment signals. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.53 < MA50 $755.96. Portfolio: Already holding AAPL \u2014 price above entry, avg-down not warranted. Volatility: VIX 22.0 \u2014 moderate volatility (NORMAL). Quality: Mega-cap $5086B; Profitable; 20 analyst buy ratings \u2014 strong institutional coverage. Source: watchlist | Gate: 8.0.",
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "core",
-        "record": {
-          "trades": 2,
-          "wins": 1,
-          "win_rate": 0.5,
-          "avg_pnl_pct": 5.34,
-          "total_pnl_usd": 518.26,
-          "last_exit": "2026-09-30",
-          "judge_n": 2,
-          "avg_judge_score": 8.12,
-          "avg_judge_winners": 8.12,
-          "avg_judge_losers": null
-        },
-        "would_change": null,
-        "record_gate": 7.5,
-        "record_label": "thin record (2 closed)",
-        "required_gate": 8.0
-      },
-      "_gate_used": 8.0
-    },
-    "AMZN": {
-      "symbol": "AMZN",
-      "recommendation": "APPROVE",
-      "score": 8.0,
+      "score": 6.25,
       "approval_gate": 8.0,
       "size_multiplier": 1.0,
       "macro_regime": "RISK_OFF",
@@ -147,14 +65,14 @@
         "technical": "2.0/2.0",
         "news": "1.0/1.5",
         "macro": "0.0/1.0",
-        "portfolio": "1.75/2.0",
+        "portfolio": "0.0/2.0",
         "volatility": "0.75/1.0",
         "quality": "2.5/2.5"
       },
       "criteria": {
         "technical": {
           "score": 2.0,
-          "note": "STRONG_BUY \u2014 MA20 $259.37 > MA50 $255.33, price $260.42 above both [capped 3.0\u21922.0 at weight 2.0]"
+          "note": "STRONG_BUY \u2014 MA20 $350.24 > MA50 $344.10, price $350.64 above both [capped 3.0\u21922.0 at weight 2.0]"
         },
         "news": {
           "score": 1.0,
@@ -162,11 +80,11 @@
         },
         "macro": {
           "score": 0.0,
-          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.53 < MA50 $755.96"
+          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.57 < MA50 $755.98"
         },
         "portfolio": {
-          "score": 1.75,
-          "note": "Strong cash reserve 58% | Mild correlation: 1 tech name already held (AAPL)"
+          "score": 0.0,
+          "note": "Already holding AAPL \u2014 price above entry, avg-down not warranted"
         },
         "volatility": {
           "score": 0.75,
@@ -174,10 +92,94 @@
         },
         "quality": {
           "score": 2.5,
-          "note": "Mega-cap $2813B; Profitable; 45 analyst buy ratings \u2014 strong institutional coverage"
+          "note": "Mega-cap $5094B; Profitable; 20 analyst buy ratings \u2014 strong institutional coverage"
         }
       },
-      "rationale": "Technical: STRONG_BUY \u2014 MA20 $259.37 > MA50 $255.33, price $260.42 above both [capped 3.0\u21922.0 at weight 2.0]. News: NEUTRAL \u2014 no strong sentiment signals. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.53 < MA50 $755.96. Portfolio: Strong cash reserve 58% | Mild correlation: 1 tech name already held (AAPL). Volatility: VIX 22.0 \u2014 moderate volatility (NORMAL). Quality: Mega-cap $2813B; Profitable; 45 analyst buy ratings \u2014 strong institutional coverage. Source: watchlist | Gate: 8.0.",
+      "rationale": "Technical: STRONG_BUY \u2014 MA20 $350.24 > MA50 $344.10, price $350.64 above both [capped 3.0\u21922.0 at weight 2.0]. News: NEUTRAL \u2014 no strong sentiment signals. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.57 < MA50 $755.98. Portfolio: Already holding AAPL \u2014 price above entry, avg-down not warranted. Volatility: VIX 22.0 \u2014 moderate volatility (NORMAL). Quality: Mega-cap $5094B; Profitable; 20 analyst buy ratings \u2014 strong institutional coverage. Source: watchlist | Gate: 8.0.",
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "core",
+        "record": {
+          "trades": 2,
+          "wins": 1,
+          "win_rate": 0.5,
+          "avg_pnl_pct": 5.34,
+          "total_pnl_usd": 518.26,
+          "last_exit": "2026-09-30",
+          "judge_n": 2,
+          "avg_judge_score": 8.12,
+          "avg_judge_winners": 8.12,
+          "avg_judge_losers": null
+        },
+        "would_change": null,
+        "record_gate": 7.5,
+        "record_label": "thin record (2 closed)",
+        "required_gate": 8.0
+      },
+      "_gate_used": 8.0
+    },
+    "AMZN": {
+      "symbol": "AMZN",
+      "recommendation": "HOLD",
+      "score": 6.25,
+      "approval_gate": 8.0,
+      "size_multiplier": 1.0,
+      "macro_regime": "RISK_OFF",
+      "learned_hints": {
+        "applied": {
+          "watchlist_gate": 8.0,
+          "news_weight_mult": 0.85
+        },
+        "notes": [
+          "Gate tightened to 8.0 \u2014 risk-reducing, allowed at confident tier",
+          "News weight hint 0.60 clamped to 0.85 (\u00b115% band at 34 round trips)",
+          "Win rate 95% CI on 34 trips: 12%\u201340%",
+          "CONFIDENT tier \u2014 fitted on 34 closed round trips"
+        ],
+        "tier": "confident",
+        "sample": 34,
+        "band": 0.15
+      },
+      "vix": 21.96,
+      "is_discovery": false,
+      "is_speculative": false,
+      "avg_down_candidate": false,
+      "score_breakdown": {
+        "technical": "2.0/2.0",
+        "news": "1.0/1.5",
+        "macro": "0.0/1.0",
+        "portfolio": "0.0/2.0",
+        "volatility": "0.75/1.0",
+        "quality": "2.5/2.5"
+      },
+      "criteria": {
+        "technical": {
+          "score": 2.0,
+          "note": "STRONG_BUY \u2014 MA20 $259.36 > MA50 $255.33, price $260.30 above both [capped 3.0\u21922.0 at weight 2.0]"
+        },
+        "news": {
+          "score": 1.0,
+          "note": "NEUTRAL \u2014 no strong sentiment signals"
+        },
+        "macro": {
+          "score": 0.0,
+          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.57 < MA50 $755.98"
+        },
+        "portfolio": {
+          "score": 0.0,
+          "note": "Already holding AMZN \u2014 price above entry, avg-down not warranted"
+        },
+        "volatility": {
+          "score": 0.75,
+          "note": "VIX 22.0 \u2014 moderate volatility (NORMAL)"
+        },
+        "quality": {
+          "score": 2.5,
+          "note": "Mega-cap $2814B; Profitable; 45 analyst buy ratings \u2014 strong institutional coverage"
+        }
+      },
+      "rationale": "Technical: STRONG_BUY \u2014 MA20 $259.36 > MA50 $255.33, price $260.30 above both [capped 3.0\u21922.0 at weight 2.0]. News: NEUTRAL \u2014 no strong sentiment signals. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.57 < MA50 $755.98. Portfolio: Already holding AMZN \u2014 price above entry, avg-down not warranted. Volatility: VIX 22.0 \u2014 moderate volatility (NORMAL). Quality: Mega-cap $2814B; Profitable; 45 analyst buy ratings \u2014 strong institutional coverage. Source: watchlist | Gate: 8.0.",
       "universe_policy": {
         "status": "approved",
         "enforced": true,
@@ -259,7 +261,7 @@
       "criteria": {
         "technical": {
           "score": 2.0,
-          "note": "STRONG_BUY \u2014 MA20 $58.19 > MA50 $56.52, price $59.34 above both [capped 3.0\u21922.0 at weight 2.0]"
+          "note": "STRONG_BUY \u2014 MA20 $58.20 > MA50 $56.52, price $59.53 above both [capped 3.0\u21922.0 at weight 2.0]"
         },
         "news": {
           "score": 1.0,
@@ -267,11 +269,11 @@
         },
         "macro": {
           "score": 0.0,
-          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.53 < MA50 $755.96"
+          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.57 < MA50 $755.98"
         },
         "portfolio": {
           "score": 2.0,
-          "note": "Strong cash reserve 58%"
+          "note": "Strong cash reserve 55%"
         },
         "volatility": {
           "score": 0.75,
@@ -282,7 +284,7 @@
           "note": "Large-cap $49B; Profitable"
         }
       },
-      "rationale": "Technical: STRONG_BUY \u2014 MA20 $58.19 > MA50 $56.52, price $59.34 above both [capped 3.0\u21922.0 at weight 2.0]. News: NEUTRAL \u2014 no strong sentiment signals. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.53 < MA50 $755.96. Portfolio: Strong cash reserve 58%. Volatility: VIX 22.0 \u2014 moderate volatility (NORMAL). Quality: Large-cap $49B; Profitable. Source: watchlist | Gate: 8.0.",
+      "rationale": "Technical: STRONG_BUY \u2014 MA20 $58.20 > MA50 $56.52, price $59.53 above both [capped 3.0\u21922.0 at weight 2.0]. News: NEUTRAL \u2014 no strong sentiment signals. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.57 < MA50 $755.98. Portfolio: Strong cash reserve 55%. Volatility: VIX 22.0 \u2014 moderate volatility (NORMAL). Quality: Large-cap $49B; Profitable. Source: watchlist | Gate: 8.0.",
       "universe_policy": {
         "status": "approved",
         "enforced": true,
@@ -343,7 +345,7 @@
       "criteria": {
         "technical": {
           "score": 1.5,
-          "note": "WEAK_BUY \u2014 MA20 $45.72 > MA50 $39.77, price between MAs"
+          "note": "WEAK_BUY \u2014 MA20 $45.71 > MA50 $39.76, price between MAs"
         },
         "news": {
           "score": 1.0,
@@ -351,11 +353,11 @@
         },
         "macro": {
           "score": 0.0,
-          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.53 < MA50 $755.96"
+          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.57 < MA50 $755.98"
         },
         "portfolio": {
           "score": 2.0,
-          "note": "Strong cash reserve 58%"
+          "note": "Strong cash reserve 55%"
         },
         "volatility": {
           "score": 0.75,
@@ -366,7 +368,7 @@
           "note": "Market cap data unavailable"
         }
       },
-      "rationale": "Technical: WEAK_BUY \u2014 MA20 $45.72 > MA50 $39.77, price between MAs. News: No recent news \u2014 neutral. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.53 < MA50 $755.96. Portfolio: Strong cash reserve 58%. Volatility: VIX 22.0 \u2014 moderate volatility (NORMAL). Quality: Market cap data unavailable. Source: watchlist | Gate: 8.0.",
+      "rationale": "Technical: WEAK_BUY \u2014 MA20 $45.71 > MA50 $39.76, price between MAs. News: No recent news \u2014 neutral. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.57 < MA50 $755.98. Portfolio: Strong cash reserve 55%. Volatility: VIX 22.0 \u2014 moderate volatility (NORMAL). Quality: Market cap data unavailable. Source: watchlist | Gate: 8.0.",
       "universe_policy": {
         "status": "approved",
         "enforced": true,
@@ -414,7 +416,7 @@
       "criteria": {
         "technical": {
           "score": 1.5,
-          "note": "WEAK_BUY \u2014 MA20 $27.30 > MA50 $25.47, price between MAs"
+          "note": "WEAK_BUY \u2014 MA20 $27.29 > MA50 $25.47, price between MAs"
         },
         "news": {
           "score": 1.0,
@@ -422,11 +424,11 @@
         },
         "macro": {
           "score": 0.0,
-          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.53 < MA50 $755.96"
+          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.57 < MA50 $755.98"
         },
         "portfolio": {
           "score": 2.0,
-          "note": "Strong cash reserve 58%"
+          "note": "Strong cash reserve 55%"
         },
         "volatility": {
           "score": 0.75,
@@ -437,7 +439,7 @@
           "note": "Market cap data unavailable"
         }
       },
-      "rationale": "Technical: WEAK_BUY \u2014 MA20 $27.30 > MA50 $25.47, price between MAs. News: No recent news \u2014 neutral. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.53 < MA50 $755.96. Portfolio: Strong cash reserve 58%. Volatility: VIX 22.0 \u2014 moderate volatility (NORMAL). Quality: Market cap data unavailable. Source: watchlist | Gate: 8.0.",
+      "rationale": "Technical: WEAK_BUY \u2014 MA20 $27.29 > MA50 $25.47, price between MAs. News: No recent news \u2014 neutral. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.57 < MA50 $755.98. Portfolio: Strong cash reserve 55%. Volatility: VIX 22.0 \u2014 moderate volatility (NORMAL). Quality: Market cap data unavailable. Source: watchlist | Gate: 8.0.",
       "universe_policy": {
         "status": "approved",
         "enforced": true,
@@ -451,7 +453,7 @@
     "LLY": {
       "symbol": "LLY",
       "recommendation": "HOLD",
-      "score": 6.75,
+      "score": 6.25,
       "approval_gate": 8.0,
       "size_multiplier": 1.0,
       "macro_regime": "RISK_OFF",
@@ -475,7 +477,7 @@
       "is_speculative": false,
       "avg_down_candidate": false,
       "score_breakdown": {
-        "technical": "2.0/2.0",
+        "technical": "1.5/2.0",
         "news": "0.5/1.5",
         "macro": "0.0/1.0",
         "portfolio": "2.0/2.0",
@@ -484,8 +486,8 @@
       },
       "criteria": {
         "technical": {
-          "score": 2.0,
-          "note": "STRONG_BUY \u2014 MA20 $1399.99 > MA50 $1297.04, price $1403.24 above both [capped 2.5\u21922.0 at weight 2.0]"
+          "score": 1.5,
+          "note": "WEAK_BUY \u2014 MA20 $1399.64 > MA50 $1296.90, price between MAs"
         },
         "news": {
           "score": 0.5,
@@ -493,11 +495,11 @@
         },
         "macro": {
           "score": 0.0,
-          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.53 < MA50 $755.96"
+          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.57 < MA50 $755.98"
         },
         "portfolio": {
           "score": 2.0,
-          "note": "Strong cash reserve 58%"
+          "note": "Strong cash reserve 55%"
         },
         "volatility": {
           "score": 0.75,
@@ -505,10 +507,10 @@
         },
         "quality": {
           "score": 1.5,
-          "note": "Mega-cap $1320B"
+          "note": "Mega-cap $1314B"
         }
       },
-      "rationale": "Technical: STRONG_BUY \u2014 MA20 $1399.99 > MA50 $1297.04, price $1403.24 above both [capped 2.5\u21922.0 at weight 2.0]. News: MIXED/NEGATIVE \u2014 1 bearish signal(s) present. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.53 < MA50 $755.96. Portfolio: Strong cash reserve 58%. Volatility: VIX 22.0 \u2014 moderate volatility (NORMAL). Quality: Mega-cap $1320B. Source: watchlist | Gate: 8.0.",
+      "rationale": "Technical: WEAK_BUY \u2014 MA20 $1399.64 > MA50 $1296.90, price between MAs. News: MIXED/NEGATIVE \u2014 1 bearish signal(s) present. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.57 < MA50 $755.98. Portfolio: Strong cash reserve 55%. Volatility: VIX 22.0 \u2014 moderate volatility (NORMAL). Quality: Mega-cap $1314B. Source: watchlist | Gate: 8.0.",
       "universe_policy": {
         "status": "approved",
         "enforced": true,
@@ -525,10 +527,10 @@
       "symbol": "ARGX",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "CHASE VETO: price $997.18 is 4.3% above MA20 $955.89 (limit 3%) \u2014 do not chase",
+      "rationale": "CHASE VETO: price $989.89 is 3.6% above MA20 $955.52 (limit 3%) \u2014 do not chase",
       "criteria": {
         "chase_veto": true,
-        "note": "CHASE VETO: price $997.18 is 4.3% above MA20 $955.89 (limit 3%) \u2014 do not chase"
+        "note": "CHASE VETO: price $989.89 is 3.6% above MA20 $955.52 (limit 3%) \u2014 do not chase"
       },
       "universe_policy": {
         "status": "approved",
@@ -557,10 +559,10 @@
       "symbol": "TGT",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 65 is above 60 \u2014 overbought, wait for a pullback",
+      "rationale": "CHASE VETO: RSI(14) 66 is above 60 \u2014 overbought, wait for a pullback",
       "criteria": {
         "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 65 is above 60 \u2014 overbought, wait for a pullback"
+        "note": "CHASE VETO: RSI(14) 66 is above 60 \u2014 overbought, wait for a pullback"
       },
       "universe_policy": {
         "status": "approved",
@@ -630,11 +632,11 @@
         },
         "macro": {
           "score": 0.0,
-          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.53 < MA50 $755.96"
+          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.57 < MA50 $755.98"
         },
         "portfolio": {
           "score": 2.0,
-          "note": "Strong cash reserve 58%"
+          "note": "Strong cash reserve 55%"
         },
         "volatility": {
           "score": 0.75,
@@ -645,7 +647,7 @@
           "note": "Market cap data unavailable"
         }
       },
-      "rationale": "Technical: WEAK_BUY \u2014 MA20 $20.23 > MA50 $18.23, price between MAs. News: No recent news \u2014 neutral. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.53 < MA50 $755.96. Portfolio: Strong cash reserve 58%. Volatility: VIX 22.0 \u2014 moderate volatility (NORMAL). Quality: Market cap data unavailable. Source: watchlist | Gate: 8.0.",
+      "rationale": "Technical: WEAK_BUY \u2014 MA20 $20.23 > MA50 $18.23, price between MAs. News: No recent news \u2014 neutral. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.57 < MA50 $755.98. Portfolio: Strong cash reserve 55%. Volatility: VIX 22.0 \u2014 moderate volatility (NORMAL). Quality: Market cap data unavailable. Source: watchlist | Gate: 8.0.",
       "universe_policy": {
         "status": "approved",
         "enforced": true,
@@ -693,7 +695,7 @@
       "criteria": {
         "technical": {
           "score": 2.0,
-          "note": "STRONG_BUY \u2014 MA20 $241.37 > MA50 $237.66, price $245.36 above both [capped 2.5\u21922.0 at weight 2.0]"
+          "note": "STRONG_BUY \u2014 MA20 $241.41 > MA50 $237.67, price $246.20 above both [capped 2.5\u21922.0 at weight 2.0]"
         },
         "news": {
           "score": 1.27,
@@ -701,11 +703,11 @@
         },
         "macro": {
           "score": 0.0,
-          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.53 < MA50 $755.96"
+          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.57 < MA50 $755.98"
         },
         "portfolio": {
           "score": 2.0,
-          "note": "Strong cash reserve 58%"
+          "note": "Strong cash reserve 55%"
         },
         "volatility": {
           "score": 0.75,
@@ -713,10 +715,10 @@
         },
         "quality": {
           "score": 2.35,
-          "note": "Mega-cap $232B; Profitable; 10 analyst buy ratings"
+          "note": "Mega-cap $233B; Profitable; 10 analyst buy ratings"
         }
       },
-      "rationale": "Technical: STRONG_BUY \u2014 MA20 $241.37 > MA50 $237.66, price $245.36 above both [capped 2.5\u21922.0 at weight 2.0]. News: MILDLY POSITIVE \u2014 1 bullish signal(s), no negatives [capped 1.5\u21921.275 at weight 1.275]. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.53 < MA50 $755.96. Portfolio: Strong cash reserve 58%. Volatility: VIX 22.0 \u2014 moderate volatility (NORMAL). Quality: Mega-cap $232B; Profitable; 10 analyst buy ratings. Source: watchlist | Gate: 8.0.",
+      "rationale": "Technical: STRONG_BUY \u2014 MA20 $241.41 > MA50 $237.67, price $246.20 above both [capped 2.5\u21922.0 at weight 2.0]. News: MILDLY POSITIVE \u2014 1 bullish signal(s), no negatives [capped 1.5\u21921.275 at weight 1.275]. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.57 < MA50 $755.98. Portfolio: Strong cash reserve 55%. Volatility: VIX 22.0 \u2014 moderate volatility (NORMAL). Quality: Mega-cap $233B; Profitable; 10 analyst buy ratings. Source: watchlist | Gate: 8.0.",
       "universe_policy": {
         "status": "approved",
         "enforced": true,
@@ -766,7 +768,7 @@
       "criteria": {
         "technical": {
           "score": 1.5,
-          "note": "WEAK_BUY \u2014 MA20 $35.75 > MA50 $34.09, price between MAs"
+          "note": "WEAK_BUY \u2014 MA20 $35.74 > MA50 $34.08, price between MAs"
         },
         "news": {
           "score": 1.0,
@@ -774,11 +776,11 @@
         },
         "macro": {
           "score": 0.0,
-          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.53 < MA50 $755.96"
+          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.57 < MA50 $755.98"
         },
         "portfolio": {
           "score": 2.0,
-          "note": "Strong cash reserve 58%"
+          "note": "Strong cash reserve 55%"
         },
         "volatility": {
           "score": 0.75,
@@ -789,7 +791,7 @@
           "note": "Large-cap $49B; Profitable; 9 analyst buy ratings"
         }
       },
-      "rationale": "Technical: WEAK_BUY \u2014 MA20 $35.75 > MA50 $34.09, price between MAs. News: NEUTRAL \u2014 no strong sentiment signals. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.53 < MA50 $755.96. Portfolio: Strong cash reserve 58%. Volatility: VIX 22.0 \u2014 moderate volatility (NORMAL). Quality: Large-cap $49B; Profitable; 9 analyst buy ratings. Source: watchlist | Gate: 8.0.",
+      "rationale": "Technical: WEAK_BUY \u2014 MA20 $35.74 > MA50 $34.08, price between MAs. News: NEUTRAL \u2014 no strong sentiment signals. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.57 < MA50 $755.98. Portfolio: Strong cash reserve 55%. Volatility: VIX 22.0 \u2014 moderate volatility (NORMAL). Quality: Large-cap $49B; Profitable; 9 analyst buy ratings. Source: watchlist | Gate: 8.0.",
       "universe_policy": {
         "status": "approved",
         "enforced": true,
@@ -839,7 +841,7 @@
       "criteria": {
         "technical": {
           "score": 2.0,
-          "note": "STRONG_BUY \u2014 MA20 $46.41 > MA50 $45.55, price $46.58 above both [capped 3.0\u21922.0 at weight 2.0]"
+          "note": "STRONG_BUY \u2014 MA20 $46.41 > MA50 $45.55, price $46.59 above both [capped 3.0\u21922.0 at weight 2.0]"
         },
         "news": {
           "score": 0.5,
@@ -847,11 +849,11 @@
         },
         "macro": {
           "score": 0.0,
-          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.53 < MA50 $755.96"
+          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.57 < MA50 $755.98"
         },
         "portfolio": {
           "score": 2.0,
-          "note": "Strong cash reserve 58%"
+          "note": "Strong cash reserve 55%"
         },
         "volatility": {
           "score": 0.75,
@@ -862,7 +864,7 @@
           "note": "Mega-cap $193B; Profitable; 8 analyst buy ratings"
         }
       },
-      "rationale": "Technical: STRONG_BUY \u2014 MA20 $46.41 > MA50 $45.55, price $46.58 above both [capped 3.0\u21922.0 at weight 2.0]. News: MIXED/NEGATIVE \u2014 1 bearish signal(s) present. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.53 < MA50 $755.96. Portfolio: Strong cash reserve 58%. Volatility: VIX 22.0 \u2014 moderate volatility (NORMAL). Quality: Mega-cap $193B; Profitable; 8 analyst buy ratings. Source: watchlist | Gate: 8.0.",
+      "rationale": "Technical: STRONG_BUY \u2014 MA20 $46.41 > MA50 $45.55, price $46.59 above both [capped 3.0\u21922.0 at weight 2.0]. News: MIXED/NEGATIVE \u2014 1 bearish signal(s) present. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.57 < MA50 $755.98. Portfolio: Strong cash reserve 55%. Volatility: VIX 22.0 \u2014 moderate volatility (NORMAL). Quality: Mega-cap $193B; Profitable; 8 analyst buy ratings. Source: watchlist | Gate: 8.0.",
       "universe_policy": {
         "status": "approved",
         "enforced": true,
@@ -923,7 +925,7 @@
       "criteria": {
         "technical": {
           "score": 2.0,
-          "note": "STRONG_BUY \u2014 MA20 $25.06 > MA50 $23.15, price $25.53 above both [capped 3.0\u21922.0 at weight 2.0]"
+          "note": "STRONG_BUY \u2014 MA20 $25.05 > MA50 $23.15, price $25.47 above both [capped 3.0\u21922.0 at weight 2.0]"
         },
         "news": {
           "score": 0.0,
@@ -931,11 +933,11 @@
         },
         "macro": {
           "score": 0.0,
-          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.53 < MA50 $755.96"
+          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.57 < MA50 $755.98"
         },
         "portfolio": {
           "score": 2.0,
-          "note": "Strong cash reserve 58%"
+          "note": "Strong cash reserve 55%"
         },
         "volatility": {
           "score": 0.75,
@@ -943,10 +945,10 @@
         },
         "quality": {
           "score": 1.9,
-          "note": "Large-cap $91B; Profitable; 8 analyst buy ratings"
+          "note": "Large-cap $90B; Profitable; 8 analyst buy ratings"
         }
       },
-      "rationale": "Technical: STRONG_BUY \u2014 MA20 $25.06 > MA50 $23.15, price $25.53 above both [capped 3.0\u21922.0 at weight 2.0]. News: NEGATIVE \u2014 2 bearish signals in recent headlines. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.53 < MA50 $755.96. Portfolio: Strong cash reserve 58%. Volatility: VIX 22.0 \u2014 moderate volatility (NORMAL). Quality: Large-cap $91B; Profitable; 8 analyst buy ratings. Source: watchlist | Gate: 8.0.",
+      "rationale": "Technical: STRONG_BUY \u2014 MA20 $25.05 > MA50 $23.15, price $25.47 above both [capped 3.0\u21922.0 at weight 2.0]. News: NEGATIVE \u2014 2 bearish signals in recent headlines. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.57 < MA50 $755.98. Portfolio: Strong cash reserve 55%. Volatility: VIX 22.0 \u2014 moderate volatility (NORMAL). Quality: Large-cap $90B; Profitable; 8 analyst buy ratings. Source: watchlist | Gate: 8.0.",
       "universe_policy": {
         "status": "approved",
         "enforced": true,
@@ -996,7 +998,7 @@
       "criteria": {
         "technical": {
           "score": 2.0,
-          "note": "STRONG_BUY \u2014 MA20 $51.01 > MA50 $49.55, price $52.11 above both [capped 3.0\u21922.0 at weight 2.0]"
+          "note": "STRONG_BUY \u2014 MA20 $51.01 > MA50 $49.55, price $52.10 above both [capped 3.0\u21922.0 at weight 2.0]"
         },
         "news": {
           "score": 0.5,
@@ -1004,7 +1006,7 @@
         },
         "macro": {
           "score": 0.0,
-          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.53 < MA50 $755.96"
+          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.57 < MA50 $755.98"
         },
         "portfolio": {
           "score": 0.0,
@@ -1019,7 +1021,7 @@
           "note": "Large-cap $96B; Profitable; 13 analyst buy ratings"
         }
       },
-      "rationale": "Technical: STRONG_BUY \u2014 MA20 $51.01 > MA50 $49.55, price $52.11 above both [capped 3.0\u21922.0 at weight 2.0]. News: MIXED/NEGATIVE \u2014 1 bearish signal(s) present. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.53 < MA50 $755.96. Portfolio: Already holding CSX \u2014 price above entry, avg-down not warranted. Volatility: VIX 22.0 \u2014 moderate volatility (NORMAL). Quality: Large-cap $96B; Profitable; 13 analyst buy ratings. Source: watchlist | Gate: 8.0.",
+      "rationale": "Technical: STRONG_BUY \u2014 MA20 $51.01 > MA50 $49.55, price $52.10 above both [capped 3.0\u21922.0 at weight 2.0]. News: MIXED/NEGATIVE \u2014 1 bearish signal(s) present. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.57 < MA50 $755.98. Portfolio: Already holding CSX \u2014 price above entry, avg-down not warranted. Volatility: VIX 22.0 \u2014 moderate volatility (NORMAL). Quality: Large-cap $96B; Profitable; 13 analyst buy ratings. Source: watchlist | Gate: 8.0.",
       "universe_policy": {
         "status": "approved",
         "enforced": true,
@@ -1032,10 +1034,51 @@
       },
       "_gate_used": 8.0
     },
-    "JNJ": {
-      "symbol": "JNJ",
+    "CELH": {
+      "symbol": "CELH",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "EARNINGS VETO: upcoming-earnings language in recent news for CELH \u2014 auto-veto per Hard Rule 9",
+      "criteria": {
+        "earnings_veto": true
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
+    },
+    "SLS": {
+      "symbol": "SLS",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "CHASE VETO: RSI(14) 68 is above 60 \u2014 overbought, wait for a pullback",
+      "criteria": {
+        "chase_veto": true,
+        "note": "CHASE VETO: RSI(14) 68 is above 60 \u2014 overbought, wait for a pullback"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
+    },
+    "ADMA": {
+      "symbol": "ADMA",
       "recommendation": "HOLD",
-      "score": 7.87,
+      "score": 6.0,
       "approval_gate": 8.5,
       "size_multiplier": 1.0,
       "macro_regime": "RISK_OFF",
@@ -1060,39 +1103,39 @@
       "avg_down_candidate": false,
       "score_breakdown": {
         "technical": "1.5/2.0",
-        "news": "1.27/1.5",
+        "news": "0.5/1.5",
         "macro": "0.0/1.0",
         "portfolio": "2.0/2.0",
         "volatility": "0.75/1.0",
-        "quality": "2.35/2.5"
+        "quality": "1.25/2.5"
       },
       "criteria": {
         "technical": {
           "score": 1.5,
-          "note": "WEAK_BUY \u2014 MA20 $275.60 > MA50 $267.99, price between MAs"
+          "note": "WEAK_BUY \u2014 MA20 $13.14 > MA50 $11.54, price between MAs"
         },
         "news": {
-          "score": 1.27,
-          "note": "POSITIVE \u2014 2 bullish signals in recent headlines [capped 2.0\u21921.275 at weight 1.275]"
+          "score": 0.5,
+          "note": "MIXED/NEGATIVE \u2014 1 bearish signal(s) present"
         },
         "macro": {
           "score": 0.0,
-          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.53 < MA50 $755.96"
+          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.57 < MA50 $755.98"
         },
         "portfolio": {
           "score": 2.0,
-          "note": "Strong cash reserve 58%"
+          "note": "Strong cash reserve 55%"
         },
         "volatility": {
           "score": 0.75,
           "note": "VIX 22.0 \u2014 moderate volatility (NORMAL)"
         },
         "quality": {
-          "score": 2.35,
-          "note": "Mega-cap $647B; Profitable; 11 analyst buy ratings"
+          "score": 1.25,
+          "note": "Mid-cap $2.9B; Profitable"
         }
       },
-      "rationale": "Technical: WEAK_BUY \u2014 MA20 $275.60 > MA50 $267.99, price between MAs. News: POSITIVE \u2014 2 bullish signals in recent headlines [capped 2.0\u21921.275 at weight 1.275]. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.53 < MA50 $755.96. Portfolio: Strong cash reserve 58%. Volatility: VIX 22.0 \u2014 moderate volatility (NORMAL). Quality: Mega-cap $647B; Profitable; 11 analyst buy ratings. Source: discovery | Gate: 8.5.",
+      "rationale": "Technical: WEAK_BUY \u2014 MA20 $13.14 > MA50 $11.54, price between MAs. News: MIXED/NEGATIVE \u2014 1 bearish signal(s) present. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.57 < MA50 $755.98. Portfolio: Strong cash reserve 55%. Volatility: VIX 22.0 \u2014 moderate volatility (NORMAL). Quality: Mid-cap $2.9B; Profitable. Source: discovery | Gate: 8.5.",
       "universe_policy": {
         "status": "approved",
         "enforced": true,
@@ -1109,10 +1152,10 @@
       "symbol": "MLTX",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 64 is above 60 \u2014 overbought, wait for a pullback",
+      "rationale": "CHASE VETO: RSI(14) 62 is above 60 \u2014 overbought, wait for a pullback",
       "criteria": {
         "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 64 is above 60 \u2014 overbought, wait for a pullback"
+        "note": "CHASE VETO: RSI(14) 62 is above 60 \u2014 overbought, wait for a pullback"
       },
       "universe_policy": {
         "status": "approved",
@@ -1144,11 +1187,11 @@
         },
         "macro": {
           "score": 0.0,
-          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.53 < MA50 $755.96"
+          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.57 < MA50 $755.98"
         },
         "portfolio": {
           "score": 2.0,
-          "note": "Strong cash reserve 58%"
+          "note": "Strong cash reserve 55%"
         },
         "volatility": {
           "score": 0.75,
@@ -1176,10 +1219,10 @@
       "symbol": "PCG",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 69 is above 60 \u2014 overbought, wait for a pullback",
+      "rationale": "CHASE VETO: RSI(14) 71 is above 60 \u2014 overbought, wait for a pullback",
       "criteria": {
         "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 69 is above 60 \u2014 overbought, wait for a pullback"
+        "note": "CHASE VETO: RSI(14) 71 is above 60 \u2014 overbought, wait for a pullback"
       },
       "universe_policy": {
         "status": "approved",
@@ -1192,79 +1235,6 @@
         "required_gate": 8.0
       },
       "_gate_used": 7.0
-    },
-    "CPRT": {
-      "symbol": "CPRT",
-      "recommendation": "HOLD",
-      "score": 7.27,
-      "approval_gate": 8.5,
-      "size_multiplier": 1.0,
-      "macro_regime": "RISK_OFF",
-      "learned_hints": {
-        "applied": {
-          "watchlist_gate": 8.0,
-          "news_weight_mult": 0.85
-        },
-        "notes": [
-          "Gate tightened to 8.0 \u2014 risk-reducing, allowed at confident tier",
-          "News weight hint 0.60 clamped to 0.85 (\u00b115% band at 34 round trips)",
-          "Win rate 95% CI on 34 trips: 12%\u201340%",
-          "CONFIDENT tier \u2014 fitted on 34 closed round trips"
-        ],
-        "tier": "confident",
-        "sample": 34,
-        "band": 0.15
-      },
-      "vix": 21.96,
-      "is_discovery": true,
-      "is_speculative": true,
-      "avg_down_candidate": false,
-      "score_breakdown": {
-        "technical": "1.5/2.0",
-        "news": "1.27/1.5",
-        "macro": "0.0/1.0",
-        "portfolio": "2.0/2.0",
-        "volatility": "0.75/1.0",
-        "quality": "1.75/2.5"
-      },
-      "criteria": {
-        "technical": {
-          "score": 1.5,
-          "note": "WEAK_BUY \u2014 MA20 $31.97 > MA50 $29.59, price between MAs"
-        },
-        "news": {
-          "score": 1.27,
-          "note": "MILDLY POSITIVE \u2014 1 bullish signal(s), no negatives [capped 1.5\u21921.275 at weight 1.275]"
-        },
-        "macro": {
-          "score": 0.0,
-          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.53 < MA50 $755.96"
-        },
-        "portfolio": {
-          "score": 2.0,
-          "note": "Strong cash reserve 58%"
-        },
-        "volatility": {
-          "score": 0.75,
-          "note": "VIX 22.0 \u2014 moderate volatility (NORMAL)"
-        },
-        "quality": {
-          "score": 1.75,
-          "note": "Large-cap $29B; Profitable"
-        }
-      },
-      "rationale": "Technical: WEAK_BUY \u2014 MA20 $31.97 > MA50 $29.59, price between MAs. News: MILDLY POSITIVE \u2014 1 bullish signal(s), no negatives [capped 1.5\u21921.275 at weight 1.275]. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.53 < MA50 $755.96. Portfolio: Strong cash reserve 58%. Volatility: VIX 22.0 \u2014 moderate volatility (NORMAL). Quality: Large-cap $29B; Profitable. Source: discovery | Gate: 8.5.",
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.5
-      },
-      "_gate_used": 8.5
     },
     "WMT": {
       "symbol": "WMT",
@@ -1311,11 +1281,11 @@
         },
         "macro": {
           "score": 0.0,
-          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.53 < MA50 $755.96"
+          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.57 < MA50 $755.98"
         },
         "portfolio": {
           "score": 2.0,
-          "note": "Strong cash reserve 58%"
+          "note": "Strong cash reserve 55%"
         },
         "volatility": {
           "score": 0.75,
@@ -1323,10 +1293,83 @@
         },
         "quality": {
           "score": 2.5,
-          "note": "Mega-cap $1011B; Profitable; 28 analyst buy ratings \u2014 strong institutional coverage"
+          "note": "Mega-cap $1007B; Profitable; 28 analyst buy ratings \u2014 strong institutional coverage"
         }
       },
-      "rationale": "Technical: WEAK_BUY \u2014 MA20 $127.98 > MA50 $119.41, price between MAs. News: MIXED/NEGATIVE \u2014 1 bearish signal(s) present. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.53 < MA50 $755.96. Portfolio: Strong cash reserve 58%. Volatility: VIX 22.0 \u2014 moderate volatility (NORMAL). Quality: Mega-cap $1011B; Profitable; 28 analyst buy ratings \u2014 strong institutional coverage. Source: discovery | Gate: 8.5.",
+      "rationale": "Technical: WEAK_BUY \u2014 MA20 $127.98 > MA50 $119.41, price between MAs. News: MIXED/NEGATIVE \u2014 1 bearish signal(s) present. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.57 < MA50 $755.98. Portfolio: Strong cash reserve 55%. Volatility: VIX 22.0 \u2014 moderate volatility (NORMAL). Quality: Mega-cap $1007B; Profitable; 28 analyst buy ratings \u2014 strong institutional coverage. Source: discovery | Gate: 8.5.",
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.5
+      },
+      "_gate_used": 8.5
+    },
+    "CPRT": {
+      "symbol": "CPRT",
+      "recommendation": "HOLD",
+      "score": 7.27,
+      "approval_gate": 8.5,
+      "size_multiplier": 1.0,
+      "macro_regime": "RISK_OFF",
+      "learned_hints": {
+        "applied": {
+          "watchlist_gate": 8.0,
+          "news_weight_mult": 0.85
+        },
+        "notes": [
+          "Gate tightened to 8.0 \u2014 risk-reducing, allowed at confident tier",
+          "News weight hint 0.60 clamped to 0.85 (\u00b115% band at 34 round trips)",
+          "Win rate 95% CI on 34 trips: 12%\u201340%",
+          "CONFIDENT tier \u2014 fitted on 34 closed round trips"
+        ],
+        "tier": "confident",
+        "sample": 34,
+        "band": 0.15
+      },
+      "vix": 21.96,
+      "is_discovery": true,
+      "is_speculative": true,
+      "avg_down_candidate": false,
+      "score_breakdown": {
+        "technical": "1.5/2.0",
+        "news": "1.27/1.5",
+        "macro": "0.0/1.0",
+        "portfolio": "2.0/2.0",
+        "volatility": "0.75/1.0",
+        "quality": "1.75/2.5"
+      },
+      "criteria": {
+        "technical": {
+          "score": 1.5,
+          "note": "WEAK_BUY \u2014 MA20 $31.97 > MA50 $29.58, price between MAs"
+        },
+        "news": {
+          "score": 1.27,
+          "note": "MILDLY POSITIVE \u2014 1 bullish signal(s), no negatives [capped 1.5\u21921.275 at weight 1.275]"
+        },
+        "macro": {
+          "score": 0.0,
+          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.57 < MA50 $755.98"
+        },
+        "portfolio": {
+          "score": 2.0,
+          "note": "Strong cash reserve 55%"
+        },
+        "volatility": {
+          "score": 0.75,
+          "note": "VIX 22.0 \u2014 moderate volatility (NORMAL)"
+        },
+        "quality": {
+          "score": 1.75,
+          "note": "Large-cap $29B; Profitable"
+        }
+      },
+      "rationale": "Technical: WEAK_BUY \u2014 MA20 $31.97 > MA50 $29.58, price between MAs. News: MILDLY POSITIVE \u2014 1 bullish signal(s), no negatives [capped 1.5\u21921.275 at weight 1.275]. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.57 < MA50 $755.98. Portfolio: Strong cash reserve 55%. Volatility: VIX 22.0 \u2014 moderate volatility (NORMAL). Quality: Large-cap $29B; Profitable. Source: discovery | Gate: 8.5.",
       "universe_policy": {
         "status": "approved",
         "enforced": true,
@@ -1343,10 +1386,10 @@
       "symbol": "NCLH",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "CHASE VETO: price $18.82 is 6.2% above MA20 $17.72 (limit 3%) \u2014 do not chase",
+      "rationale": "CHASE VETO: price $18.91 is 6.6% above MA20 $17.73 (limit 3%) \u2014 do not chase",
       "criteria": {
         "chase_veto": true,
-        "note": "CHASE VETO: price $18.82 is 6.2% above MA20 $17.72 (limit 3%) \u2014 do not chase"
+        "note": "CHASE VETO: price $18.91 is 6.6% above MA20 $17.73 (limit 3%) \u2014 do not chase"
       },
       "universe_policy": {
         "status": "approved",
@@ -1397,7 +1440,7 @@
       "criteria": {
         "technical": {
           "score": 1.5,
-          "note": "WEAK_BUY \u2014 MA20 $96.91 > MA50 $92.81, price between MAs"
+          "note": "WEAK_BUY \u2014 MA20 $96.89 > MA50 $92.81, price between MAs"
         },
         "news": {
           "score": 1.27,
@@ -1405,11 +1448,11 @@
         },
         "macro": {
           "score": 0.0,
-          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.53 < MA50 $755.96"
+          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.57 < MA50 $755.98"
         },
         "portfolio": {
           "score": 2.0,
-          "note": "Strong cash reserve 58%"
+          "note": "Strong cash reserve 55%"
         },
         "volatility": {
           "score": 0.75,
@@ -1417,10 +1460,10 @@
         },
         "quality": {
           "score": 2.35,
-          "note": "Mega-cap $406B; Profitable; 14 analyst buy ratings"
+          "note": "Mega-cap $405B; Profitable; 14 analyst buy ratings"
         }
       },
-      "rationale": "Technical: WEAK_BUY \u2014 MA20 $96.91 > MA50 $92.81, price between MAs. News: MILDLY POSITIVE \u2014 1 bullish signal(s), no negatives [capped 1.5\u21921.275 at weight 1.275]. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.53 < MA50 $755.96. Portfolio: Strong cash reserve 58%. Volatility: VIX 22.0 \u2014 moderate volatility (NORMAL). Quality: Mega-cap $406B; Profitable; 14 analyst buy ratings. Source: discovery | Gate: 8.5.",
+      "rationale": "Technical: WEAK_BUY \u2014 MA20 $96.89 > MA50 $92.81, price between MAs. News: MILDLY POSITIVE \u2014 1 bullish signal(s), no negatives [capped 1.5\u21921.275 at weight 1.275]. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $736.57 < MA50 $755.98. Portfolio: Strong cash reserve 55%. Volatility: VIX 22.0 \u2014 moderate volatility (NORMAL). Quality: Mega-cap $405B; Profitable; 14 analyst buy ratings. Source: discovery | Gate: 8.5.",
       "universe_policy": {
         "status": "approved",
         "enforced": true,
@@ -1433,17 +1476,14 @@
       },
       "_gate_used": 8.5
     },
-    "IA": {
-      "symbol": "IA",
+    "VSTS": {
+      "symbol": "VSTS",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "Quality veto: MICRO_CAP VETO: $0.36B market cap \u2014 too small for discovery buys",
+      "rationale": "CHASE VETO: RSI(14) 64 is above 60 \u2014 overbought, wait for a pullback",
       "criteria": {
-        "quality": {
-          "score": 0.0,
-          "note": "MICRO_CAP VETO: $0.36B market cap \u2014 too small for discovery buys",
-          "veto": true
-        }
+        "chase_veto": true,
+        "note": "CHASE VETO: RSI(14) 64 is above 60 \u2014 overbought, wait for a pullback"
       },
       "universe_policy": {
         "status": "approved",
