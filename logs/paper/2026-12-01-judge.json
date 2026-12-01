@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-01T04:01:02.335112-05:00",
+  "timestamp": "2026-12-01T05:01:01.993930-05:00",
   "date": "2026-12-01",
   "approved": [
     "COP",
@@ -28,7 +28,9 @@
     "PFE",
     "VZ",
     "CMCSA",
-    "ZETA",
+    "WEN",
+    "XERS",
+    "MLTX",
     "SPDN",
     "WMT",
     "PCG"
@@ -894,7 +896,7 @@
         },
         "portfolio": {
           "score": 0.0,
-          "note": "Already holding PFE \u2014 only 0.8% below entry (need \u22653%)"
+          "note": "Already holding PFE \u2014 only 0.9% below entry (need \u22653%)"
         },
         "volatility": {
           "score": 0.75,
@@ -1116,13 +1118,56 @@
       },
       "_gate_used": 8.0
     },
-    "ZETA": {
-      "symbol": "ZETA",
+    "WEN": {
+      "symbol": "WEN",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "EARNINGS VETO: upcoming-earnings language in recent news for ZETA \u2014 auto-veto per Hard Rule 9",
+      "rationale": "CHASE VETO: RSI(14) 71 is above 60 \u2014 overbought, wait for a pullback",
       "criteria": {
-        "earnings_veto": true
+        "chase_veto": true,
+        "note": "CHASE VETO: RSI(14) 71 is above 60 \u2014 overbought, wait for a pullback"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
+    },
+    "XERS": {
+      "symbol": "XERS",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "CHASE VETO: RSI(14) 80 is above 60 \u2014 overbought, wait for a pullback",
+      "criteria": {
+        "chase_veto": true,
+        "note": "CHASE VETO: RSI(14) 80 is above 60 \u2014 overbought, wait for a pullback"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
+    },
+    "MLTX": {
+      "symbol": "MLTX",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "CHASE VETO: price $13.72 is 13.2% above MA20 $12.12 (limit 3%) \u2014 do not chase",
+      "criteria": {
+        "chase_veto": true,
+        "note": "CHASE VETO: price $13.72 is 13.2% above MA20 $12.12 (limit 3%) \u2014 do not chase"
       },
       "universe_policy": {
         "status": "approved",
