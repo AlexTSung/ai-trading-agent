@@ -1,9 +1,9 @@
 # Daily Trading Reflection — 2026-12-02
 
 ## P&L
-- Realized today: $-201.40
-- Trades closed: 2
-- Wins: 1  Losses: 1
+- Realized today: $+292.65
+- Trades closed: 3
+- Wins: 2  Losses: 1
 
 ## Did I follow the strategy exactly?
 - [ ] Only took trades with judge score ≥ 7.0
@@ -19,20 +19,25 @@ _(Review each trade: was the outcome different from what you anticipated? Why?)_
 - **NZD_JPY** SHORT → stop_loss → $-332.00
   - Expected: ___  Actual: ___  Lesson: ___
 
+- **USD_CHF** LONG → take_profit → $+494.05
+  - Expected: ___  Actual: ___  Lesson: ___
+
 - **GBP_JPY** LONG → stop_loss → $+130.60
   - Expected: ___  Actual: ___  Lesson: ___
 
 ## Lessons logged today
 - [risk] Stop-loss respected on NZD_JPY — loss of $-332.00 accepted. Strategy followed.
+- [strategy] TP1 hit on USD_CHF — $494.05 realized. Let the plan work.
+- [psychology] Daily win limit reached (2W today) — stopped trading to protect profits.
 
 ## One improvement for tomorrow
 _(Even a tiny improvement compounds over time — what ONE thing will you do better?)_
 
 > ___
 
-## Overall performance — 79 trades lifetime
-- Win rate: 57.0%  (target ≥55%)
-- Profit factor: 0.50  (target ≥1.3)
+## Overall performance — 80 trades lifetime
+- Win rate: 57.5%  (target ≥55%)
+- Profit factor: 0.52  (target ≥1.3)
 - Max drawdown: 1900.7%  (max 8%)
 
 ---

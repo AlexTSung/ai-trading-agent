@@ -5,29 +5,29 @@
 ## Graduation Criteria
 | Criterion | Required | Current | Status |
 |-----------|----------|---------|--------|
-| 📊 Closed trades | 15 | 20 | ✅ |
-| 🎯 Win rate | 55% | 65% | ✅ |
-| 💰 Profit factor | 1.50 | 1.39 | ❌ |
-| 📈 Expectancy/trade | >$0 | $38.43 | ✅ |
-| 🏦 Net return | 3.0% | 0.77% | ❌ |
+| 📊 Closed trades | 15 | 21 | ✅ |
+| 🎯 Win rate | 55% | 67% | ✅ |
+| 💰 Profit factor | 1.50 | 1.71 | ✅ |
+| 📈 Expectancy/trade | >$0 | $66.32 | ✅ |
+| 🏦 Net return | 3.0% | 1.39% | ❌ |
 
 ## Performance Detail
 | | |
 |---|---|
-| Total closed trades | 20 |
-| Wins / Losses | 13W / 7L |
-| Win rate | 65% |
-| Gross wins | $2,723.38 |
+| Total closed trades | 21 |
+| Wins / Losses | 14W / 7L |
+| Win rate | 67% |
+| Gross wins | $3,347.43 |
 | Gross losses | $1,954.75 |
-| Profit factor | 1.39 |
-| Avg win | $209.49 |
+| Profit factor | 1.71 |
+| Avg win | $239.10 |
 | Avg loss | $279.25 |
-| Expectancy/trade | $38.43 |
-| Total realized P&L | $+768.64 |
-| Net return | 0.77% |
+| Expectancy/trade | $66.32 |
+| Total realized P&L | $+1,392.69 |
+| Net return | 1.39% |
 
 ## Blockers to Graduation
-- Need **+2.23% more return** (have 0.77%, need 3.0%)
+- Need **+1.61% more return** (have 1.39%, need 3.0%)
 
 ## Per-Pair Stats
 | Pair | Wins | Losses | Total P&L | Total Pips | Status |
@@ -68,5 +68,5 @@
 
 ## Estimated Path to Graduation
 - Trades needed: **0** more  (done ✅)
-- Return needed: **+2.23%** more  (~$2,231 more profit needed)
+- Return needed: **+1.61%** more  (~$1,607 more profit needed)
 - Manual approval required before any real money is deployed.
