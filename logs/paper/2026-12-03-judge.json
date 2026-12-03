@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-03T17:02:09.744736-05:00",
+  "timestamp": "2026-12-03T18:01:32.061411-05:00",
   "date": "2026-12-03",
   "approved": [],
   "held": [
@@ -21,11 +21,10 @@
     "TGT",
     "IBM",
     "CSX",
-    "WEN",
     "RKT",
-    "BB",
     "SPDN",
-    "PCG"
+    "PCG",
+    "DXCM"
   ],
   "scores": {
     "AAPL": {
@@ -851,27 +850,6 @@
       },
       "_gate_used": 7.0
     },
-    "WEN": {
-      "symbol": "WEN",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 79 is above 60 \u2014 overbought, wait for a pullback",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 79 is above 60 \u2014 overbought, wait for a pullback"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
     "RKT": {
       "symbol": "RKT",
       "recommendation": "VETO",
@@ -880,27 +858,6 @@
       "criteria": {
         "chase_veto": true,
         "note": "CHASE VETO: RSI(14) 61 is above 60 \u2014 overbought, wait for a pullback"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "BB": {
-      "symbol": "BB",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 66 is above 60 \u2014 overbought, wait for a pullback",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 66 is above 60 \u2014 overbought, wait for a pullback"
       },
       "universe_policy": {
         "status": "approved",
@@ -1053,6 +1010,55 @@
         "required_gate": 8.5
       },
       "_gate_used": 8.5
+    },
+    "DXCM": {
+      "symbol": "DXCM",
+      "recommendation": "VETO",
+      "score": 7.0,
+      "dip_buy_candidate": true,
+      "dip_buy_approved": false,
+      "dip_pct_drop": 15.9,
+      "score_breakdown": {
+        "fundamentals": "3.0/4.0",
+        "news_catalyst": "2.0/3.0",
+        "macro": "0.0/1.0",
+        "portfolio": "2.0/2.0",
+        "knife_penalty": "-0.0"
+      },
+      "criteria": {
+        "fundamentals": {
+          "score": 3.0,
+          "note": "Analyst target = 39% upside; 22 analyst buy ratings; Revenue growing 11.20%"
+        },
+        "news_catalyst": {
+          "score": 2.0,
+          "note": "No confirmed catalyst \u2014 may be sympathy selling or macro fear"
+        },
+        "macro": {
+          "score": 0.0,
+          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $734.41 < MA50 $754.71"
+        },
+        "portfolio": {
+          "score": 2.0,
+          "note": "Strong cash reserve 55%"
+        },
+        "falling_knife": {
+          "penalty": 0.0,
+          "note": "Clean entry (no knife risk). RSI 35 (oversold/panic) offsets knife risk: +1.0pt back; Volume 5.9x avg (capitulation selling): +0.5pt back"
+        }
+      },
+      "rationale": "DIP BUY \u2014 stock down 16% today. Knife check: RSI 35 (oversold/panic) offsets knife risk: +1.0pt back; Volume 5.9x avg (capitulation selling): +0.5pt back. Fundamentals: Analyst target = 39% upside; 22 analyst buy ratings; Revenue growing 11.20%. News: No confirmed catalyst \u2014 may be sympathy selling or macro fear. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $734.41 < MA50 $754.71. Raw score 7.0 \u2212 knife penalty 0.0 = 7.0/10 (gate \u22658.0). VETO.",
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
     }
   },
   "universe": {
