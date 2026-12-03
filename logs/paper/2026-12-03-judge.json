@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-03T05:01:33.454751-05:00",
+  "timestamp": "2026-12-03T06:02:02.481221-05:00",
   "date": "2026-12-03",
   "approved": [],
   "held": [
@@ -13,7 +13,7 @@
     "KDP",
     "CMCSA",
     "CSX",
-    "NVO",
+    "CELH",
     "KO",
     "CPRT",
     "TSCO",
@@ -34,7 +34,8 @@
     "PCG",
     "KHC",
     "NCLH",
-    "BNY"
+    "PRG",
+    "MDB"
   ],
   "scores": {
     "AAPL": {
@@ -882,10 +883,10 @@
       },
       "_gate_used": 7.0
     },
-    "NVO": {
-      "symbol": "NVO",
+    "CELH": {
+      "symbol": "CELH",
       "recommendation": "HOLD",
-      "score": 8.27,
+      "score": 7.12,
       "approval_gate": 8.5,
       "size_multiplier": 1.0,
       "macro_regime": "RISK_OFF",
@@ -909,21 +910,21 @@
       "is_speculative": true,
       "avg_down_candidate": false,
       "score_breakdown": {
-        "technical": "2.0/2.0",
+        "technical": "1.5/2.0",
         "news": "1.27/1.5",
         "macro": "0.0/1.0",
         "portfolio": "2.0/2.0",
         "volatility": "1.0/1.0",
-        "quality": "2.0/2.5"
+        "quality": "1.35/2.5"
       },
       "criteria": {
         "technical": {
-          "score": 2.0,
-          "note": "STRONG_BUY \u2014 MA20 $40.56 > MA50 $39.41, price $41.19 above both [capped 3.0\u21922.0 at weight 2.0]"
+          "score": 1.5,
+          "note": "WEAK_BUY \u2014 MA20 $31.17 > MA50 $29.40, price between MAs"
         },
         "news": {
           "score": 1.27,
-          "note": "MILDLY POSITIVE \u2014 1 bullish signal(s), no negatives [capped 1.5\u21921.275 at weight 1.275]"
+          "note": "POSITIVE \u2014 2 bullish signals in recent headlines [capped 2.0\u21921.275 at weight 1.275]"
         },
         "macro": {
           "score": 0.0,
@@ -938,11 +939,11 @@
           "note": "VIX 19.3 \u2014 calm tape, favorable entry (NORMAL) [capped 1.5\u21921.0 at weight 1.0]"
         },
         "quality": {
-          "score": 2.0,
-          "note": "Mega-cap $182B; Profitable"
+          "score": 1.35,
+          "note": "Mid-cap $7.8B; Profitable; 13 analyst buy ratings; Short float 11.18% \u2014 elevated short interest"
         }
       },
-      "rationale": "Technical: STRONG_BUY \u2014 MA20 $40.56 > MA50 $39.41, price $41.19 above both [capped 3.0\u21922.0 at weight 2.0]. News: MILDLY POSITIVE \u2014 1 bullish signal(s), no negatives [capped 1.5\u21921.275 at weight 1.275]. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $735.80 < MA50 $755.29. Portfolio: Strong cash reserve 55%. Volatility: VIX 19.3 \u2014 calm tape, favorable entry (NORMAL) [capped 1.5\u21921.0 at weight 1.0]. Quality: Mega-cap $182B; Profitable. Source: discovery | Gate: 8.5.",
+      "rationale": "Technical: WEAK_BUY \u2014 MA20 $31.17 > MA50 $29.40, price between MAs. News: POSITIVE \u2014 2 bullish signals in recent headlines [capped 2.0\u21921.275 at weight 1.275]. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $735.80 < MA50 $755.29. Portfolio: Strong cash reserve 55%. Volatility: VIX 19.3 \u2014 calm tape, favorable entry (NORMAL) [capped 1.5\u21921.0 at weight 1.0]. Quality: Mid-cap $7.8B; Profitable; 13 analyst buy ratings; Short float 11.18% \u2014 elevated short interest. Source: discovery | Gate: 8.5.",
       "universe_policy": {
         "status": "approved",
         "enforced": true,
@@ -1491,13 +1492,36 @@
       },
       "_gate_used": 8.5
     },
-    "BNY": {
-      "symbol": "BNY",
+    "PRG": {
+      "symbol": "PRG",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "EARNINGS VETO: upcoming-earnings language in recent news for BNY \u2014 auto-veto per Hard Rule 9",
+      "rationale": "CHASE VETO: RSI(14) 69 is above 60 \u2014 overbought, wait for a pullback",
       "criteria": {
-        "earnings_veto": true
+        "chase_veto": true,
+        "note": "CHASE VETO: RSI(14) 69 is above 60 \u2014 overbought, wait for a pullback"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
+    },
+    "MDB": {
+      "symbol": "MDB",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "dip_buy_candidate": true,
+      "rationale": "FALLING KNIFE VETO: Stock was already below MA50 before today's drop \u2014 pre-existing downtrend, not a dip buy opportunity",
+      "criteria": {
+        "falling_knife_veto": true,
+        "knife_reason": "FALLING KNIFE VETO: Stock was already below MA50 before today's drop \u2014 pre-existing downtrend, not a dip buy opportunity"
       },
       "universe_policy": {
         "status": "approved",
