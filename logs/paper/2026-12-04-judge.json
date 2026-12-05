@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-04T19:02:09.827882-05:00",
+  "timestamp": "2026-12-04T20:01:55.111948-05:00",
   "date": "2026-12-04",
   "approved": [],
   "held": [
@@ -28,8 +28,8 @@
     "PCG",
     "XEL",
     "CMG",
-    "LIND",
-    "KNTK"
+    "KNTK",
+    "LIND"
   ],
   "scores": {
     "AAPL": {
@@ -136,7 +136,7 @@
         },
         "portfolio": {
           "score": 0.0,
-          "note": "Already holding AMZN \u2014 only 2.1% below entry (need \u22653%)"
+          "note": "Already holding AMZN \u2014 only 2.4% below entry (need \u22653%)"
         },
         "volatility": {
           "score": 1.0,
@@ -1171,13 +1171,14 @@
       },
       "_gate_used": 7.0
     },
-    "LIND": {
-      "symbol": "LIND",
+    "KNTK": {
+      "symbol": "KNTK",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "EARNINGS VETO: upcoming-earnings language in recent news for LIND \u2014 auto-veto per Hard Rule 9",
+      "rationale": "CHASE VETO: RSI(14) 60 is above 60 \u2014 overbought, wait for a pullback",
       "criteria": {
-        "earnings_veto": true
+        "chase_veto": true,
+        "note": "CHASE VETO: RSI(14) 60 is above 60 \u2014 overbought, wait for a pullback"
       },
       "universe_policy": {
         "status": "approved",
@@ -1191,14 +1192,13 @@
       },
       "_gate_used": 7.0
     },
-    "KNTK": {
-      "symbol": "KNTK",
+    "LIND": {
+      "symbol": "LIND",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 60 is above 60 \u2014 overbought, wait for a pullback",
+      "rationale": "EARNINGS VETO: upcoming-earnings language in recent news for LIND \u2014 auto-veto per Hard Rule 9",
       "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 60 is above 60 \u2014 overbought, wait for a pullback"
+        "earnings_veto": true
       },
       "universe_policy": {
         "status": "approved",
