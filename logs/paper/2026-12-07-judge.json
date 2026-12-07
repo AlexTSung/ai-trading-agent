@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-07T17:01:13.841813-05:00",
+  "timestamp": "2026-12-07T18:01:58.671973-05:00",
   "date": "2026-12-07",
   "approved": [],
   "held": [
@@ -12,8 +12,7 @@
     "KDP",
     "CMCSA",
     "GME",
-    "KHC",
-    "AN"
+    "KHC"
   ],
   "vetoed": [
     "AMZN",
@@ -25,13 +24,13 @@
     "VZ",
     "CSX",
     "CELH",
-    "MGNI",
-    "SPOT",
     "RBLX",
     "SPDN",
     "XEL",
     "PCG",
-    "CMG"
+    "CMG",
+    "ADGM",
+    "RARE"
   ],
   "scores": {
     "AAPL": {
@@ -138,7 +137,7 @@
         },
         "portfolio": {
           "score": 0.0,
-          "note": "Already holding AMZN \u2014 only 1.1% below entry (need \u22653%)"
+          "note": "Already holding AMZN \u2014 only 0.8% below entry (need \u22653%)"
         },
         "volatility": {
           "score": 0.75,
@@ -875,48 +874,6 @@
       },
       "_gate_used": 8.5
     },
-    "MGNI": {
-      "symbol": "MGNI",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: price $30.25 is 8.2% above MA20 $27.95 (limit 3%) \u2014 do not chase",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: price $30.25 is 8.2% above MA20 $27.95 (limit 3%) \u2014 do not chase"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "SPOT": {
-      "symbol": "SPOT",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 62 is above 60 \u2014 overbought, wait for a pullback",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 62 is above 60 \u2014 overbought, wait for a pullback"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
     "RBLX": {
       "symbol": "RBLX",
       "recommendation": "VETO",
@@ -1119,67 +1076,15 @@
       },
       "_gate_used": 7.0
     },
-    "AN": {
-      "symbol": "AN",
-      "recommendation": "HOLD",
-      "score": 6.67,
-      "approval_gate": 8.5,
-      "size_multiplier": 1.0,
-      "macro_regime": "RISK_OFF",
-      "learned_hints": {
-        "applied": {
-          "watchlist_gate": 8.0,
-          "news_weight_mult": 0.85
-        },
-        "notes": [
-          "Gate tightened to 8.0 \u2014 risk-reducing, allowed at confident tier",
-          "News weight hint 0.60 clamped to 0.85 (\u00b115% band at 34 round trips)",
-          "Win rate 95% CI on 34 trips: 12%\u201340%",
-          "CONFIDENT tier \u2014 fitted on 34 closed round trips"
-        ],
-        "tier": "confident",
-        "sample": 34,
-        "band": 0.15
-      },
-      "vix": 21.67,
-      "is_discovery": true,
-      "is_speculative": true,
-      "avg_down_candidate": false,
-      "score_breakdown": {
-        "technical": "1.5/2.0",
-        "news": "1.27/1.5",
-        "macro": "0.0/1.0",
-        "portfolio": "2.0/2.0",
-        "volatility": "0.75/1.0",
-        "quality": "1.15/2.5"
-      },
+    "ADGM": {
+      "symbol": "ADGM",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "CHASE VETO: price $1.58 is 13.8% above MA20 $1.39 (limit 3%) \u2014 do not chase",
       "criteria": {
-        "technical": {
-          "score": 1.5,
-          "note": "WEAK_BUY \u2014 MA20 $180.90 > MA50 $171.10, price between MAs"
-        },
-        "news": {
-          "score": 1.27,
-          "note": "MILDLY POSITIVE \u2014 1 bullish signal(s), no negatives [capped 1.5\u21921.275 at weight 1.275]"
-        },
-        "macro": {
-          "score": 0.0,
-          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $733.43 < MA50 $752.92"
-        },
-        "portfolio": {
-          "score": 2.0,
-          "note": "Strong cash reserve 64%"
-        },
-        "volatility": {
-          "score": 0.75,
-          "note": "VIX 21.7 \u2014 moderate volatility (NORMAL)"
-        },
-        "quality": {
-          "score": 1.15,
-          "note": "Mid-cap $5.7B; Profitable; 7 analyst buy ratings; Short float 13.86% \u2014 elevated short interest"
-        }
+        "chase_veto": true,
+        "note": "CHASE VETO: price $1.58 is 13.8% above MA20 $1.39 (limit 3%) \u2014 do not chase"
       },
-      "rationale": "Technical: WEAK_BUY \u2014 MA20 $180.90 > MA50 $171.10, price between MAs. News: MILDLY POSITIVE \u2014 1 bullish signal(s), no negatives [capped 1.5\u21921.275 at weight 1.275]. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $733.43 < MA50 $752.92. Portfolio: Strong cash reserve 64%. Volatility: VIX 21.7 \u2014 moderate volatility (NORMAL). Quality: Mid-cap $5.7B; Profitable; 7 analyst buy ratings; Short float 13.86% \u2014 elevated short interest. Source: discovery | Gate: 8.5.",
       "universe_policy": {
         "status": "approved",
         "enforced": true,
@@ -1188,9 +1093,30 @@
         "would_change": null,
         "record_gate": 8.0,
         "record_label": "no closed trades",
-        "required_gate": 8.5
+        "required_gate": 8.0
       },
-      "_gate_used": 8.5
+      "_gate_used": 7.0
+    },
+    "RARE": {
+      "symbol": "RARE",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "CHASE VETO: RSI(14) 76 is above 60 \u2014 overbought, wait for a pullback",
+      "criteria": {
+        "chase_veto": true,
+        "note": "CHASE VETO: RSI(14) 76 is above 60 \u2014 overbought, wait for a pullback"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
     }
   },
   "universe": {
