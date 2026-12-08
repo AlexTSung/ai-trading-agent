@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-07T21:01:44.066147-05:00",
+  "timestamp": "2026-12-07T22:01:33.340732-05:00",
   "date": "2026-12-07",
   "approved": [],
   "held": [
@@ -12,8 +12,7 @@
     "KDP",
     "CMCSA",
     "GME",
-    "KHC",
-    "GE"
+    "KHC"
   ],
   "vetoed": [
     "AMZN",
@@ -30,6 +29,7 @@
     "XEL",
     "PCG",
     "CMG",
+    "RSSS",
     "LIND"
   ],
   "scores": {
@@ -137,7 +137,7 @@
         },
         "portfolio": {
           "score": 0.0,
-          "note": "Already holding AMZN \u2014 only 1.1% below entry (need \u22653%)"
+          "note": "Already holding AMZN \u2014 only 0.9% below entry (need \u22653%)"
         },
         "volatility": {
           "score": 0.75,
@@ -1076,6 +1076,27 @@
       },
       "_gate_used": 7.0
     },
+    "RSSS": {
+      "symbol": "RSSS",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "CHASE VETO: RSI(14) 93 is above 60 \u2014 overbought, wait for a pullback",
+      "criteria": {
+        "chase_veto": true,
+        "note": "CHASE VETO: RSI(14) 93 is above 60 \u2014 overbought, wait for a pullback"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
+    },
     "LIND": {
       "symbol": "LIND",
       "recommendation": "VETO",
@@ -1095,79 +1116,6 @@
         "required_gate": 8.0
       },
       "_gate_used": 7.0
-    },
-    "GE": {
-      "symbol": "GE",
-      "recommendation": "HOLD",
-      "score": 8.37,
-      "approval_gate": 8.5,
-      "size_multiplier": 1.0,
-      "macro_regime": "RISK_OFF",
-      "learned_hints": {
-        "applied": {
-          "watchlist_gate": 8.0,
-          "news_weight_mult": 0.85
-        },
-        "notes": [
-          "Gate tightened to 8.0 \u2014 risk-reducing, allowed at confident tier",
-          "News weight hint 0.60 clamped to 0.85 (\u00b115% band at 34 round trips)",
-          "Win rate 95% CI on 34 trips: 12%\u201340%",
-          "CONFIDENT tier \u2014 fitted on 34 closed round trips"
-        ],
-        "tier": "confident",
-        "sample": 34,
-        "band": 0.15
-      },
-      "vix": 21.67,
-      "is_discovery": true,
-      "is_speculative": true,
-      "avg_down_candidate": false,
-      "score_breakdown": {
-        "technical": "2.0/2.0",
-        "news": "1.27/1.5",
-        "macro": "0.0/1.0",
-        "portfolio": "2.0/2.0",
-        "volatility": "0.75/1.0",
-        "quality": "2.35/2.5"
-      },
-      "criteria": {
-        "technical": {
-          "score": 2.0,
-          "note": "STRONG_BUY \u2014 MA20 $329.18 > MA50 $316.58, price $332.56 above both [capped 3.0\u21922.0 at weight 2.0]"
-        },
-        "news": {
-          "score": 1.27,
-          "note": "MILDLY POSITIVE \u2014 1 bullish signal(s), no negatives [capped 1.5\u21921.275 at weight 1.275]"
-        },
-        "macro": {
-          "score": 0.0,
-          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $733.43 < MA50 $752.92"
-        },
-        "portfolio": {
-          "score": 2.0,
-          "note": "Strong cash reserve 64%"
-        },
-        "volatility": {
-          "score": 0.75,
-          "note": "VIX 21.7 \u2014 moderate volatility (NORMAL)"
-        },
-        "quality": {
-          "score": 2.35,
-          "note": "Mega-cap $344B; Profitable; 16 analyst buy ratings"
-        }
-      },
-      "rationale": "Technical: STRONG_BUY \u2014 MA20 $329.18 > MA50 $316.58, price $332.56 above both [capped 3.0\u21922.0 at weight 2.0]. News: MILDLY POSITIVE \u2014 1 bullish signal(s), no negatives [capped 1.5\u21921.275 at weight 1.275]. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $733.43 < MA50 $752.92. Portfolio: Strong cash reserve 64%. Volatility: VIX 21.7 \u2014 moderate volatility (NORMAL). Quality: Mega-cap $344B; Profitable; 16 analyst buy ratings. Source: discovery | Gate: 8.5.",
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.5
-      },
-      "_gate_used": 8.5
     }
   },
   "universe": {
