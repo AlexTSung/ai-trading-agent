@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-07T20:01:36.533418-05:00",
+  "timestamp": "2026-12-07T21:01:44.066147-05:00",
   "date": "2026-12-07",
   "approved": [],
   "held": [
@@ -30,8 +30,7 @@
     "XEL",
     "PCG",
     "CMG",
-    "ADGM",
-    "IA"
+    "LIND"
   ],
   "scores": {
     "AAPL": {
@@ -1077,38 +1076,13 @@
       },
       "_gate_used": 7.0
     },
-    "ADGM": {
-      "symbol": "ADGM",
+    "LIND": {
+      "symbol": "LIND",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "CHASE VETO: price $1.58 is 13.8% above MA20 $1.39 (limit 3%) \u2014 do not chase",
+      "rationale": "EARNINGS VETO: upcoming-earnings language in recent news for LIND \u2014 auto-veto per Hard Rule 9",
       "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: price $1.58 is 13.8% above MA20 $1.39 (limit 3%) \u2014 do not chase"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "IA": {
-      "symbol": "IA",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "Quality veto: MICRO_CAP VETO: $0.36B market cap \u2014 too small for discovery buys",
-      "criteria": {
-        "quality": {
-          "score": 0.0,
-          "note": "MICRO_CAP VETO: $0.36B market cap \u2014 too small for discovery buys",
-          "veto": true
-        }
+        "earnings_veto": true
       },
       "universe_policy": {
         "status": "approved",
