@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-09T02:01:58.956824-05:00",
+  "timestamp": "2026-12-09T03:01:07.429592-05:00",
   "date": "2026-12-09",
   "approved": [],
   "held": [
@@ -22,12 +22,15 @@
     "VZ",
     "CMCSA",
     "CSX",
+    "FLY",
+    "WEN",
     "BB",
     "FAMI",
     "SPDN",
     "XEL",
     "PCG",
-    "CMG"
+    "CMG",
+    "MAX"
   ],
   "scores": {
     "AAPL": {
@@ -163,7 +166,7 @@
         },
         "portfolio": {
           "score": 0.0,
-          "note": "Already holding AMZN \u2014 only 0.4% below entry (need \u22653%)"
+          "note": "Already holding AMZN \u2014 only 0.2% below entry (need \u22653%)"
         },
         "volatility": {
           "score": 0.75,
@@ -174,7 +177,7 @@
           "note": "Mega-cap $2805B; Profitable; 46 analyst buy ratings \u2014 strong institutional coverage"
         }
       },
-      "rationale": "Technical: STRONG_BUY \u2014 MA20 $258.79 > MA50 $256.18, price $259.23 above both [capped 2.5\u21922.0 at weight 2.0]. News: MILDLY POSITIVE \u2014 1 bullish signal(s), no negatives [capped 1.5\u21921.275 at weight 1.275]. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $732.03 < MA50 $752.10. Portfolio: Already holding AMZN \u2014 only 0.4% below entry (need \u22653%). Volatility: VIX 23.3 \u2014 moderate volatility (NORMAL). Quality: Mega-cap $2805B; Profitable; 46 analyst buy ratings \u2014 strong institutional coverage. Source: watchlist | Gate: 8.0.",
+      "rationale": "Technical: STRONG_BUY \u2014 MA20 $258.79 > MA50 $256.18, price $259.23 above both [capped 2.5\u21922.0 at weight 2.0]. News: MILDLY POSITIVE \u2014 1 bullish signal(s), no negatives [capped 1.5\u21921.275 at weight 1.275]. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $732.03 < MA50 $752.10. Portfolio: Already holding AMZN \u2014 only 0.2% below entry (need \u22653%). Volatility: VIX 23.3 \u2014 moderate volatility (NORMAL). Quality: Mega-cap $2805B; Profitable; 46 analyst buy ratings \u2014 strong institutional coverage. Source: watchlist | Gate: 8.0.",
       "universe_policy": {
         "status": "approved",
         "enforced": true,
@@ -859,6 +862,73 @@
       },
       "_gate_used": 7.0
     },
+    "FLY": {
+      "symbol": "FLY",
+      "recommendation": "VETO",
+      "score": 5.15,
+      "approval_gate": 8.5,
+      "is_discovery": true,
+      "rationale": "Discovery quality veto: scored 0.4/2.5 on quality (minimum 0.5). Mid-cap $3.7B; Unprofitable \u2014 burning cash; 7 analyst buy ratings; Short float 12.49% \u2014 elevated short interest",
+      "criteria": {
+        "technical": {
+          "score": 2.0,
+          "note": "STRONG_BUY \u2014 MA20 $21.43 > MA50 $20.21, price $21.45 above both [capped 2.5\u21922.0 at weight 2.0]"
+        },
+        "news": {
+          "score": 0.0,
+          "note": "NEGATIVE \u2014 2 bearish signals in recent headlines"
+        },
+        "macro": {
+          "score": 0.0,
+          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $732.03 < MA50 $752.10"
+        },
+        "portfolio": {
+          "score": 2.0,
+          "note": "Strong cash reserve 64%"
+        },
+        "volatility": {
+          "score": 0.75,
+          "note": "VIX 23.3 \u2014 moderate volatility (NORMAL)"
+        },
+        "quality": {
+          "score": 0.4,
+          "note": "Mid-cap $3.7B; Unprofitable \u2014 burning cash; 7 analyst buy ratings; Short float 12.49% \u2014 elevated short interest",
+          "veto": true
+        }
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.5
+      },
+      "_gate_used": 8.5
+    },
+    "WEN": {
+      "symbol": "WEN",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "CHASE VETO: RSI(14) 62 is above 60 \u2014 overbought, wait for a pullback",
+      "criteria": {
+        "chase_veto": true,
+        "note": "CHASE VETO: RSI(14) 62 is above 60 \u2014 overbought, wait for a pullback"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
+    },
     "BB": {
       "symbol": "BB",
       "recommendation": "VETO",
@@ -1069,6 +1139,27 @@
       "criteria": {
         "chase_veto": true,
         "note": "CHASE VETO: RSI(14) 66 is above 60 \u2014 overbought, wait for a pullback"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
+    },
+    "MAX": {
+      "symbol": "MAX",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "CHASE VETO: price $14.90 is 6.5% above MA20 $13.99 (limit 3%) \u2014 do not chase",
+      "criteria": {
+        "chase_veto": true,
+        "note": "CHASE VETO: price $14.90 is 6.5% above MA20 $13.99 (limit 3%) \u2014 do not chase"
       },
       "universe_policy": {
         "status": "approved",
