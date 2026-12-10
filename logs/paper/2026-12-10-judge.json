@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-10T02:01:34.112508-05:00",
+  "timestamp": "2026-12-10T02:52:53.784927-05:00",
   "date": "2026-12-10",
   "approved": [],
   "held": [
@@ -18,16 +18,14 @@
     "IBM",
     "VZ",
     "CMCSA",
-    "VKTX",
-    "BB",
-    "GLSI",
-    "APP",
+    "ZIM",
     "FAMI",
     "MOBX",
     "SPDN",
     "RKT",
     "PCG",
-    "XEL"
+    "XEL",
+    "WD"
   ],
   "scores": {
     "AAPL": {
@@ -163,7 +161,7 @@
         },
         "portfolio": {
           "score": 0.0,
-          "note": "Already holding AMZN \u2014 only 1.2% below entry (need \u22653%)"
+          "note": "Already holding AMZN \u2014 only 1.1% below entry (need \u22653%)"
         },
         "volatility": {
           "score": 0.75,
@@ -174,7 +172,7 @@
           "note": "Mega-cap $2785B; Profitable; 46 analyst buy ratings \u2014 strong institutional coverage"
         }
       },
-      "rationale": "Technical: WEAK_BUY \u2014 MA20 $258.12 > MA50 $256.40, price between MAs. News: MILDLY POSITIVE \u2014 1 bullish signal(s), no negatives [capped 1.5\u21921.275 at weight 1.275]. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $730.76 < MA50 $751.31. Portfolio: Already holding AMZN \u2014 only 1.2% below entry (need \u22653%). Volatility: VIX 21.8 \u2014 moderate volatility (NORMAL). Quality: Mega-cap $2785B; Profitable; 46 analyst buy ratings \u2014 strong institutional coverage. Source: watchlist | Gate: 8.0.",
+      "rationale": "Technical: WEAK_BUY \u2014 MA20 $258.12 > MA50 $256.40, price between MAs. News: MILDLY POSITIVE \u2014 1 bullish signal(s), no negatives [capped 1.5\u21921.275 at weight 1.275]. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $730.76 < MA50 $751.31. Portfolio: Already holding AMZN \u2014 only 1.1% below entry (need \u22653%). Volatility: VIX 21.8 \u2014 moderate volatility (NORMAL). Quality: Mega-cap $2785B; Profitable; 46 analyst buy ratings \u2014 strong institutional coverage. Source: watchlist | Gate: 8.0.",
       "universe_policy": {
         "status": "approved",
         "enforced": true,
@@ -663,76 +661,13 @@
       },
       "_gate_used": 7.0
     },
-    "VKTX": {
-      "symbol": "VKTX",
+    "ZIM": {
+      "symbol": "ZIM",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 73 is above 60 \u2014 overbought, wait for a pullback",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 73 is above 60 \u2014 overbought, wait for a pullback"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "BB": {
-      "symbol": "BB",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 69 is above 60 \u2014 overbought, wait for a pullback",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 69 is above 60 \u2014 overbought, wait for a pullback"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "GLSI": {
-      "symbol": "GLSI",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "EARNINGS VETO: upcoming-earnings language in recent news for GLSI \u2014 auto-veto per Hard Rule 9",
+      "rationale": "EARNINGS VETO: upcoming-earnings language in recent news for ZIM \u2014 auto-veto per Hard Rule 9",
       "criteria": {
         "earnings_veto": true
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "APP": {
-      "symbol": "APP",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 61 is above 60 \u2014 overbought, wait for a pullback",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 61 is above 60 \u2014 overbought, wait for a pullback"
       },
       "universe_policy": {
         "status": "approved",
@@ -968,6 +903,27 @@
         "required_gate": 8.5
       },
       "_gate_used": 8.5
+    },
+    "WD": {
+      "symbol": "WD",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "CHASE VETO: RSI(14) 68 is above 60 \u2014 overbought, wait for a pullback",
+      "criteria": {
+        "chase_veto": true,
+        "note": "CHASE VETO: RSI(14) 68 is above 60 \u2014 overbought, wait for a pullback"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
     }
   },
   "universe": {
