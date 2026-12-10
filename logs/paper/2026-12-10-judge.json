@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-10T08:01:07.815428-05:00",
+  "timestamp": "2026-12-10T09:01:14.284961-05:00",
   "date": "2026-12-10",
   "approved": [],
   "held": [
@@ -18,10 +18,7 @@
     "IBM",
     "VZ",
     "CMCSA",
-    "FIRY",
     "VKTX",
-    "REGN",
-    "IBB",
     "BMY",
     "FAMI",
     "MOBX",
@@ -29,7 +26,7 @@
     "RKT",
     "PCG",
     "XEL",
-    "ADGM"
+    "THEO"
   ],
   "scores": {
     "AAPL": {
@@ -165,7 +162,7 @@
         },
         "portfolio": {
           "score": 0.0,
-          "note": "Already holding AMZN \u2014 only 1.2% below entry (need \u22653%)"
+          "note": "Already holding AMZN \u2014 only 1.6% below entry (need \u22653%)"
         },
         "volatility": {
           "score": 0.75,
@@ -176,7 +173,7 @@
           "note": "Mega-cap $2785B; Profitable; 46 analyst buy ratings \u2014 strong institutional coverage"
         }
       },
-      "rationale": "Technical: WEAK_BUY \u2014 MA20 $258.12 > MA50 $256.40, price between MAs. News: NEUTRAL \u2014 no strong sentiment signals. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $730.76 < MA50 $751.31. Portfolio: Already holding AMZN \u2014 only 1.2% below entry (need \u22653%). Volatility: VIX 21.8 \u2014 moderate volatility (NORMAL). Quality: Mega-cap $2785B; Profitable; 46 analyst buy ratings \u2014 strong institutional coverage. Source: watchlist | Gate: 8.0.",
+      "rationale": "Technical: WEAK_BUY \u2014 MA20 $258.12 > MA50 $256.40, price between MAs. News: NEUTRAL \u2014 no strong sentiment signals. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $730.76 < MA50 $751.31. Portfolio: Already holding AMZN \u2014 only 1.6% below entry (need \u22653%). Volatility: VIX 21.8 \u2014 moderate volatility (NORMAL). Quality: Mega-cap $2785B; Profitable; 46 analyst buy ratings \u2014 strong institutional coverage. Source: watchlist | Gate: 8.0.",
       "universe_policy": {
         "status": "approved",
         "enforced": true,
@@ -665,71 +662,8 @@
       },
       "_gate_used": 7.0
     },
-    "FIRY": {
-      "symbol": "FIRY",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 76 is above 60 \u2014 overbought, wait for a pullback",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 76 is above 60 \u2014 overbought, wait for a pullback"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
     "VKTX": {
       "symbol": "VKTX",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 73 is above 60 \u2014 overbought, wait for a pullback",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 73 is above 60 \u2014 overbought, wait for a pullback"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "REGN": {
-      "symbol": "REGN",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 74 is above 60 \u2014 overbought, wait for a pullback",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 74 is above 60 \u2014 overbought, wait for a pullback"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "IBB": {
-      "symbol": "IBB",
       "recommendation": "VETO",
       "score": 0.0,
       "rationale": "CHASE VETO: RSI(14) 73 is above 60 \u2014 overbought, wait for a pullback",
@@ -993,17 +927,14 @@
       },
       "_gate_used": 8.5
     },
-    "ADGM": {
-      "symbol": "ADGM",
+    "THEO": {
+      "symbol": "THEO",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "Quality veto: MICRO_CAP VETO: $0.00B market cap \u2014 too small for discovery buys",
+      "rationale": "CHASE VETO: RSI(14) 67 is above 60 \u2014 overbought, wait for a pullback",
       "criteria": {
-        "quality": {
-          "score": 0.0,
-          "note": "MICRO_CAP VETO: $0.00B market cap \u2014 too small for discovery buys",
-          "veto": true
-        }
+        "chase_veto": true,
+        "note": "CHASE VETO: RSI(14) 67 is above 60 \u2014 overbought, wait for a pullback"
       },
       "universe_policy": {
         "status": "approved",
