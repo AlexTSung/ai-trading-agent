@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-09T20:02:05.834495-05:00",
+  "timestamp": "2026-12-09T21:02:00.207226-05:00",
   "date": "2026-12-09",
   "approved": [],
   "held": [
@@ -28,8 +28,9 @@
     "RKT",
     "PCG",
     "XEL",
-    "ZS",
-    "RSSS"
+    "CME",
+    "III",
+    "ZS"
   ],
   "scores": {
     "AAPL": {
@@ -165,7 +166,7 @@
         },
         "portfolio": {
           "score": 0.0,
-          "note": "Already holding AMZN \u2014 only 0.6% below entry (need \u22653%)"
+          "note": "Already holding AMZN \u2014 only 1.8% below entry (need \u22653%)"
         },
         "volatility": {
           "score": 0.75,
@@ -176,7 +177,7 @@
           "note": "Mega-cap $2785B; Profitable; 46 analyst buy ratings \u2014 strong institutional coverage"
         }
       },
-      "rationale": "Technical: WEAK_BUY \u2014 MA20 $258.12 > MA50 $256.40, price between MAs. News: MILDLY POSITIVE \u2014 1 bullish signal(s), no negatives [capped 1.5\u21921.275 at weight 1.275]. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $730.76 < MA50 $751.31. Portfolio: Already holding AMZN \u2014 only 0.6% below entry (need \u22653%). Volatility: VIX 21.8 \u2014 moderate volatility (NORMAL). Quality: Mega-cap $2785B; Profitable; 46 analyst buy ratings \u2014 strong institutional coverage. Source: watchlist | Gate: 8.0.",
+      "rationale": "Technical: WEAK_BUY \u2014 MA20 $258.12 > MA50 $256.40, price between MAs. News: MILDLY POSITIVE \u2014 1 bullish signal(s), no negatives [capped 1.5\u21921.275 at weight 1.275]. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $730.76 < MA50 $751.31. Portfolio: Already holding AMZN \u2014 only 1.8% below entry (need \u22653%). Volatility: VIX 21.8 \u2014 moderate volatility (NORMAL). Quality: Mega-cap $2785B; Profitable; 46 analyst buy ratings \u2014 strong institutional coverage. Source: watchlist | Gate: 8.0.",
       "universe_policy": {
         "status": "approved",
         "enforced": true,
@@ -975,14 +976,34 @@
       },
       "_gate_used": 8.5
     },
-    "ZS": {
-      "symbol": "ZS",
+    "CME": {
+      "symbol": "CME",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 70 is above 60 \u2014 overbought, wait for a pullback",
+      "rationale": "EARNINGS VETO: upcoming-earnings language in recent news for CME \u2014 auto-veto per Hard Rule 9",
+      "criteria": {
+        "earnings_veto": true
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
+    },
+    "III": {
+      "symbol": "III",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "CHASE VETO: RSI(14) 61 is above 60 \u2014 overbought, wait for a pullback",
       "criteria": {
         "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 70 is above 60 \u2014 overbought, wait for a pullback"
+        "note": "CHASE VETO: RSI(14) 61 is above 60 \u2014 overbought, wait for a pullback"
       },
       "universe_policy": {
         "status": "approved",
@@ -1069,14 +1090,14 @@
       },
       "_gate_used": 8.5
     },
-    "RSSS": {
-      "symbol": "RSSS",
+    "ZS": {
+      "symbol": "ZS",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 95 is above 60 \u2014 overbought, wait for a pullback",
+      "rationale": "CHASE VETO: RSI(14) 70 is above 60 \u2014 overbought, wait for a pullback",
       "criteria": {
         "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 95 is above 60 \u2014 overbought, wait for a pullback"
+        "note": "CHASE VETO: RSI(14) 70 is above 60 \u2014 overbought, wait for a pullback"
       },
       "universe_policy": {
         "status": "approved",
