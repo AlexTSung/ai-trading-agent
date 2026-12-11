@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-10T20:02:11.311493-05:00",
+  "timestamp": "2026-12-10T21:02:07.081268-05:00",
   "date": "2026-12-10",
   "approved": [],
   "held": [
@@ -27,8 +27,7 @@
     "SPDN",
     "TOPP",
     "RKT",
-    "TKO",
-    "GE"
+    "MESH"
   ],
   "scores": {
     "AAPL": {
@@ -51,7 +50,7 @@
         },
         "portfolio": {
           "score": 0.0,
-          "note": "Already holding AAPL \u2014 price above entry, avg-down not warranted"
+          "note": "Already holding AAPL \u2014 only 0.1% below entry (need \u22653%)"
         },
         "volatility": {
           "score": 0.25,
@@ -105,7 +104,7 @@
         },
         "portfolio": {
           "score": 1.5,
-          "note": "AVG_DOWN candidate: AMZN is 3.1% below entry (entry $258.07 \u2192 now $250.07), position 2.5% of portfolio (max 8%)"
+          "note": "AVG_DOWN candidate: AMZN is 3.4% below entry (entry $258.07 \u2192 now $249.26), position 2.4% of portfolio (max 8%)"
         },
         "volatility": {
           "score": 0.25,
@@ -916,35 +915,14 @@
       },
       "_gate_used": 8.5
     },
-    "TKO": {
-      "symbol": "TKO",
+    "MESH": {
+      "symbol": "MESH",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 80 is above 60 \u2014 overbought, wait for a pullback",
+      "rationale": "CHASE VETO: RSI(14) 100 is above 60 \u2014 overbought, wait for a pullback",
       "criteria": {
         "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 80 is above 60 \u2014 overbought, wait for a pullback"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "GE": {
-      "symbol": "GE",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 60 is above 60 \u2014 overbought, wait for a pullback",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 60 is above 60 \u2014 overbought, wait for a pullback"
+        "note": "CHASE VETO: RSI(14) 100 is above 60 \u2014 overbought, wait for a pullback"
       },
       "universe_policy": {
         "status": "approved",
