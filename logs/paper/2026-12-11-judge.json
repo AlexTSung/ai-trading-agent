@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-11T07:03:00.262866-05:00",
+  "timestamp": "2026-12-11T08:02:58.646565-05:00",
   "date": "2026-12-11",
   "approved": [],
   "held": [
@@ -10,8 +10,7 @@
     "CPRT",
     "KHC",
     "PCG",
-    "KO",
-    "MIAX"
+    "KO"
   ],
   "vetoed": [
     "AAPL",
@@ -24,15 +23,11 @@
     "VZ",
     "CMCSA",
     "VKTX",
-    "BHC",
-    "XBI",
-    "MRNA",
-    "XERS",
+    "APP",
     "CNEY",
     "SPDN",
     "TOPP",
-    "RKT",
-    "PG"
+    "RKT"
   ],
   "scores": {
     "AAPL": {
@@ -109,7 +104,7 @@
         },
         "portfolio": {
           "score": 0.0,
-          "note": "Already holding AMZN \u2014 only 2.5% below entry (need \u22653%)"
+          "note": "Already holding AMZN \u2014 only 2.9% below entry (need \u22653%)"
         },
         "volatility": {
           "score": 0.25,
@@ -544,102 +539,14 @@
       },
       "_gate_used": 7.0
     },
-    "BHC": {
-      "symbol": "BHC",
-      "recommendation": "VETO",
-      "score": 5.27,
-      "approval_gate": 8.5,
-      "is_discovery": true,
-      "rationale": "Discovery quality veto: scored 0.25/2.5 on quality (minimum 0.5). Mid-cap $3.2B; Unprofitable \u2014 burning cash; Zero analyst buy coverage on a discovery stock",
-      "criteria": {
-        "technical": {
-          "score": 1.5,
-          "note": "WEAK_BUY \u2014 MA20 $8.63 > MA50 $7.58, price between MAs"
-        },
-        "news": {
-          "score": 1.27,
-          "note": "POSITIVE \u2014 2 bullish signals in recent headlines [capped 2.0\u21921.275 at weight 1.275]"
-        },
-        "macro": {
-          "score": 0.0,
-          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $727.94 < MA50 $750.13"
-        },
-        "portfolio": {
-          "score": 2.0,
-          "note": "Strong cash reserve 70%"
-        },
-        "volatility": {
-          "score": 0.25,
-          "note": "Elevated volatility (VIXY rising) \u2014 reduce size per Citadel rule"
-        },
-        "quality": {
-          "score": 0.25,
-          "note": "Mid-cap $3.2B; Unprofitable \u2014 burning cash; Zero analyst buy coverage on a discovery stock",
-          "veto": true
-        }
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.5
-      },
-      "_gate_used": 8.5
-    },
-    "XBI": {
-      "symbol": "XBI",
+    "APP": {
+      "symbol": "APP",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 65 is above 60 \u2014 overbought, wait for a pullback",
+      "rationale": "CHASE VETO: RSI(14) 64 is above 60 \u2014 overbought, wait for a pullback",
       "criteria": {
         "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 65 is above 60 \u2014 overbought, wait for a pullback"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "MRNA": {
-      "symbol": "MRNA",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 66 is above 60 \u2014 overbought, wait for a pullback",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 66 is above 60 \u2014 overbought, wait for a pullback"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "XERS": {
-      "symbol": "XERS",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 72 is above 60 \u2014 overbought, wait for a pullback",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 72 is above 60 \u2014 overbought, wait for a pullback"
+        "note": "CHASE VETO: RSI(14) 64 is above 60 \u2014 overbought, wait for a pullback"
       },
       "universe_policy": {
         "status": "approved",
@@ -1017,100 +924,6 @@
         }
       },
       "rationale": "Technical: WEAK_BUY \u2014 MA20 $96.75 > MA50 $93.94, price between MAs. News: MIXED/NEGATIVE \u2014 1 bearish signal(s) present. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $727.94 < MA50 $750.13. Portfolio: Strong cash reserve 70%. Volatility: Elevated volatility (VIXY rising) \u2014 reduce size per Citadel rule. Quality: Mega-cap $409B; Profitable; 13 analyst buy ratings. Source: discovery | Gate: 8.5.",
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.5
-      },
-      "_gate_used": 8.5
-    },
-    "PG": {
-      "symbol": "PG",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 69 is above 60 \u2014 overbought, wait for a pullback",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 69 is above 60 \u2014 overbought, wait for a pullback"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "MIAX": {
-      "symbol": "MIAX",
-      "recommendation": "HOLD",
-      "score": 6.0,
-      "approval_gate": 8.5,
-      "size_multiplier": 1.0,
-      "macro_regime": "RISK_OFF",
-      "learned_hints": {
-        "applied": {
-          "watchlist_gate": 8.0,
-          "news_weight_mult": 0.85
-        },
-        "notes": [
-          "Gate tightened to 8.0 \u2014 risk-reducing, allowed at confident tier",
-          "News weight hint 0.60 clamped to 0.85 (\u00b115% band at 34 round trips)",
-          "Win rate 95% CI on 34 trips: 12%\u201340%",
-          "CONFIDENT tier \u2014 fitted on 34 closed round trips"
-        ],
-        "tier": "confident",
-        "sample": 34,
-        "band": 0.15
-      },
-      "vix": null,
-      "is_discovery": true,
-      "is_speculative": true,
-      "avg_down_candidate": false,
-      "score_breakdown": {
-        "technical": "1.5/2.0",
-        "news": "1.0/1.5",
-        "macro": "0.0/1.0",
-        "portfolio": "2.0/2.0",
-        "volatility": "0.25/1.0",
-        "quality": "1.25/2.5"
-      },
-      "criteria": {
-        "technical": {
-          "score": 1.5,
-          "note": "WEAK_BUY \u2014 MA20 $37.72 > MA50 $34.77, price between MAs"
-        },
-        "news": {
-          "score": 1.0,
-          "note": "NEUTRAL \u2014 no strong sentiment signals"
-        },
-        "macro": {
-          "score": 0.0,
-          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $727.94 < MA50 $750.13"
-        },
-        "portfolio": {
-          "score": 2.0,
-          "note": "Strong cash reserve 70%"
-        },
-        "volatility": {
-          "score": 0.25,
-          "note": "Elevated volatility (VIXY rising) \u2014 reduce size per Citadel rule"
-        },
-        "quality": {
-          "score": 1.25,
-          "note": "Mid-cap $3.7B; Profitable"
-        }
-      },
-      "rationale": "Technical: WEAK_BUY \u2014 MA20 $37.72 > MA50 $34.77, price between MAs. News: NEUTRAL \u2014 no strong sentiment signals. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $727.94 < MA50 $750.13. Portfolio: Strong cash reserve 70%. Volatility: Elevated volatility (VIXY rising) \u2014 reduce size per Citadel rule. Quality: Mid-cap $3.7B; Profitable. Source: discovery | Gate: 8.5.",
       "universe_policy": {
         "status": "approved",
         "enforced": true,
