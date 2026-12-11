@@ -1,13 +1,13 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-11T02:03:08.233781-05:00",
+  "timestamp": "2026-12-11T03:02:26.993130-05:00",
   "date": "2026-12-11",
   "approved": [],
   "held": [
     "SOXS",
     "LLY",
     "TGT",
-    "RIOT",
+    "TGTX",
     "CPRT",
     "KHC",
     "PCG",
@@ -28,8 +28,7 @@
     "SPDN",
     "TOPP",
     "RKT",
-    "MBX",
-    "TIGR"
+    "FT"
   ],
   "scores": {
     "AAPL": {
@@ -106,7 +105,7 @@
         },
         "portfolio": {
           "score": 1.5,
-          "note": "AVG_DOWN candidate: AMZN is 3.6% below entry (entry $258.07 \u2192 now $248.77), position 2.4% of portfolio (max 8%)"
+          "note": "AVG_DOWN candidate: AMZN is 4.0% below entry (entry $258.07 \u2192 now $247.84), position 2.4% of portfolio (max 8%)"
         },
         "volatility": {
           "score": 0.25,
@@ -541,10 +540,10 @@
       },
       "_gate_used": 7.0
     },
-    "RIOT": {
-      "symbol": "RIOT",
+    "TGTX": {
+      "symbol": "TGTX",
       "recommendation": "HOLD",
-      "score": 5.62,
+      "score": 6.92,
       "approval_gate": 8.5,
       "size_multiplier": 1.0,
       "macro_regime": "RISK_OFF",
@@ -568,21 +567,21 @@
       "is_speculative": true,
       "avg_down_candidate": false,
       "score_breakdown": {
-        "technical": "1.5/2.0",
+        "technical": "2.0/2.0",
         "news": "1.27/1.5",
         "macro": "0.0/1.0",
         "portfolio": "2.0/2.0",
         "volatility": "0.25/1.0",
-        "quality": "0.6/2.5"
+        "quality": "1.4/2.5"
       },
       "criteria": {
         "technical": {
-          "score": 1.5,
-          "note": "WEAK_BUY \u2014 MA20 $17.97 > MA50 $16.55, price between MAs"
+          "score": 2.0,
+          "note": "STRONG_BUY \u2014 MA20 $67.00 > MA50 $60.79, price $67.54 above both [capped 3.0\u21922.0 at weight 2.0]"
         },
         "news": {
           "score": 1.27,
-          "note": "POSITIVE \u2014 2 bullish signals in recent headlines [capped 2.0\u21921.275 at weight 1.275]"
+          "note": "MILDLY POSITIVE \u2014 1 bullish signal(s), no negatives [capped 1.5\u21921.275 at weight 1.275]"
         },
         "macro": {
           "score": 0.0,
@@ -597,11 +596,11 @@
           "note": "Elevated volatility (VIXY rising) \u2014 reduce size per Citadel rule"
         },
         "quality": {
-          "score": 0.6,
-          "note": "Mid-cap $6.7B; Unprofitable \u2014 burning cash; 15 analyst buy ratings; Short float 15.08% \u2014 elevated short interest"
+          "score": 1.4,
+          "note": "Large-cap $10B; Profitable; 5 analyst buy ratings; Short float 27.24% \u2014 heavily shorted, risk of squeeze or continued decline"
         }
       },
-      "rationale": "Technical: WEAK_BUY \u2014 MA20 $17.97 > MA50 $16.55, price between MAs. News: POSITIVE \u2014 2 bullish signals in recent headlines [capped 2.0\u21921.275 at weight 1.275]. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $727.94 < MA50 $750.13. Portfolio: Strong cash reserve 70%. Volatility: Elevated volatility (VIXY rising) \u2014 reduce size per Citadel rule. Quality: Mid-cap $6.7B; Unprofitable \u2014 burning cash; 15 analyst buy ratings; Short float 15.08% \u2014 elevated short interest. Source: discovery | Gate: 8.5.",
+      "rationale": "Technical: STRONG_BUY \u2014 MA20 $67.00 > MA50 $60.79, price $67.54 above both [capped 3.0\u21922.0 at weight 2.0]. News: MILDLY POSITIVE \u2014 1 bullish signal(s), no negatives [capped 1.5\u21921.275 at weight 1.275]. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $727.94 < MA50 $750.13. Portfolio: Strong cash reserve 70%. Volatility: Elevated volatility (VIXY rising) \u2014 reduce size per Citadel rule. Quality: Large-cap $10B; Profitable; 5 analyst buy ratings; Short float 27.24% \u2014 heavily shorted, risk of squeeze or continued decline. Source: discovery | Gate: 8.5.",
       "universe_policy": {
         "status": "approved",
         "enforced": true,
@@ -990,14 +989,39 @@
       },
       "_gate_used": 8.5
     },
-    "MBX": {
-      "symbol": "MBX",
+    "FT": {
+      "symbol": "FT",
       "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 72 is above 60 \u2014 overbought, wait for a pullback",
+      "score": 5.0,
+      "approval_gate": 8.5,
+      "is_discovery": true,
+      "rationale": "Discovery quality veto: scored 0.25/2.5 on quality (minimum 0.5). Market cap unavailable \u2014 capped at 0 for discovery stock; Profitable; Zero analyst buy coverage on a discovery stock",
       "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 72 is above 60 \u2014 overbought, wait for a pullback"
+        "technical": {
+          "score": 1.5,
+          "note": "WEAK_BUY \u2014 MA20 $7.35 > MA50 $7.29, price between MAs"
+        },
+        "news": {
+          "score": 1.0,
+          "note": "NEUTRAL \u2014 no strong sentiment signals"
+        },
+        "macro": {
+          "score": 0.0,
+          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $727.94 < MA50 $750.13"
+        },
+        "portfolio": {
+          "score": 2.0,
+          "note": "Strong cash reserve 70%"
+        },
+        "volatility": {
+          "score": 0.25,
+          "note": "Elevated volatility (VIXY rising) \u2014 reduce size per Citadel rule"
+        },
+        "quality": {
+          "score": 0.25,
+          "note": "Market cap unavailable \u2014 capped at 0 for discovery stock; Profitable; Zero analyst buy coverage on a discovery stock",
+          "veto": true
+        }
       },
       "universe_policy": {
         "status": "approved",
@@ -1007,30 +1031,9 @@
         "would_change": null,
         "record_gate": 8.0,
         "record_label": "no closed trades",
-        "required_gate": 8.0
+        "required_gate": 8.5
       },
-      "_gate_used": 7.0
-    },
-    "TIGR": {
-      "symbol": "TIGR",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 71 is above 60 \u2014 overbought, wait for a pullback",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 71 is above 60 \u2014 overbought, wait for a pullback"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
+      "_gate_used": 8.5
     }
   },
   "universe": {
