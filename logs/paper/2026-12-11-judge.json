@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-11T00:02:04.117393-05:00",
+  "timestamp": "2026-12-11T01:01:47.089225-05:00",
   "date": "2026-12-11",
   "approved": [],
   "held": [
@@ -29,7 +29,8 @@
     "CNEY",
     "SPDN",
     "TOPP",
-    "RKT"
+    "RKT",
+    "MBX"
   ],
   "scores": {
     "AAPL": {
@@ -106,7 +107,7 @@
         },
         "portfolio": {
           "score": 1.5,
-          "note": "AVG_DOWN candidate: AMZN is 3.4% below entry (entry $258.07 \u2192 now $249.20), position 2.4% of portfolio (max 8%)"
+          "note": "AVG_DOWN candidate: AMZN is 3.6% below entry (entry $258.07 \u2192 now $248.90), position 2.4% of portfolio (max 8%)"
         },
         "volatility": {
           "score": 0.25,
@@ -1056,6 +1057,27 @@
         "required_gate": 8.5
       },
       "_gate_used": 8.5
+    },
+    "MBX": {
+      "symbol": "MBX",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "CHASE VETO: RSI(14) 72 is above 60 \u2014 overbought, wait for a pullback",
+      "criteria": {
+        "chase_veto": true,
+        "note": "CHASE VETO: RSI(14) 72 is above 60 \u2014 overbought, wait for a pullback"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
     }
   },
   "universe": {
