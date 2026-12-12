@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-11T19:02:54.043024-05:00",
+  "timestamp": "2026-12-11T20:02:08.686850-05:00",
   "date": "2026-12-11",
   "approved": [],
   "held": [
@@ -26,8 +26,9 @@
     "SPDN",
     "RKT",
     "UAE",
-    "THC",
-    "SG"
+    "TIGR",
+    "TCOM",
+    "THC"
   ],
   "scores": {
     "AAPL": {
@@ -104,7 +105,7 @@
         },
         "portfolio": {
           "score": 0.0,
-          "note": "Already holding AMZN \u2014 only 2.0% below entry (need \u22653%)"
+          "note": "Already holding AMZN \u2014 only 1.9% below entry (need \u22653%)"
         },
         "volatility": {
           "score": 0.25,
@@ -946,6 +947,48 @@
       },
       "_gate_used": 7.0
     },
+    "TIGR": {
+      "symbol": "TIGR",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "CHASE VETO: RSI(14) 80 is above 60 \u2014 overbought, wait for a pullback",
+      "criteria": {
+        "chase_veto": true,
+        "note": "CHASE VETO: RSI(14) 80 is above 60 \u2014 overbought, wait for a pullback"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
+    },
+    "TCOM": {
+      "symbol": "TCOM",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "CHASE VETO: RSI(14) 69 is above 60 \u2014 overbought, wait for a pullback",
+      "criteria": {
+        "chase_veto": true,
+        "note": "CHASE VETO: RSI(14) 69 is above 60 \u2014 overbought, wait for a pullback"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
+    },
     "THC": {
       "symbol": "THC",
       "recommendation": "VETO",
@@ -966,52 +1009,6 @@
         "required_gate": 8.0
       },
       "_gate_used": 7.0
-    },
-    "SG": {
-      "symbol": "SG",
-      "recommendation": "VETO",
-      "score": 5.0,
-      "approval_gate": 8.5,
-      "is_discovery": true,
-      "rationale": "Discovery quality veto: scored 0.25/2.5 on quality (minimum 0.5). Small-cap $1.6B \u2014 limited institutional support; Profitable; Short float 21.91% \u2014 heavily shorted, risk of squeeze or continued decline",
-      "criteria": {
-        "technical": {
-          "score": 2.0,
-          "note": "STRONG_BUY \u2014 MA20 $12.76 > MA50 $11.53, price $13.14 above both [capped 3.0\u21922.0 at weight 2.0]"
-        },
-        "news": {
-          "score": 0.5,
-          "note": "MIXED/NEGATIVE \u2014 1 bearish signal(s) present"
-        },
-        "macro": {
-          "score": 0.0,
-          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $725.35 < MA50 $748.96"
-        },
-        "portfolio": {
-          "score": 2.0,
-          "note": "Strong cash reserve 70%"
-        },
-        "volatility": {
-          "score": 0.25,
-          "note": "Elevated volatility (VIXY rising) \u2014 reduce size per Citadel rule"
-        },
-        "quality": {
-          "score": 0.25,
-          "note": "Small-cap $1.6B \u2014 limited institutional support; Profitable; Short float 21.91% \u2014 heavily shorted, risk of squeeze or continued decline",
-          "veto": true
-        }
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.5
-      },
-      "_gate_used": 8.5
     }
   },
   "universe": {
