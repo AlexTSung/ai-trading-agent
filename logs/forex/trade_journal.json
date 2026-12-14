@@ -3691,10 +3691,10 @@
     },
     "environment": "practice",
     "opened_at": "2026-12-11T10:01:20.044008+00:00",
-    "unrealized_pl": 124.057,
+    "unrealized_pl": 149.7438,
     "current_price": 161.244,
     "mae_pl": -54.22,
-    "mfe_pl": 124.06
+    "mfe_pl": 149.74
   },
   {
     "status": "open",
@@ -3777,9 +3777,106 @@
     },
     "environment": "practice",
     "opened_at": "2026-12-11T10:01:20.570187+00:00",
-    "unrealized_pl": 167.7895,
+    "unrealized_pl": 224.3657,
     "current_price": 1.43394,
     "mae_pl": -7.71,
-    "mfe_pl": 212.89
+    "mfe_pl": 224.37
+  },
+  {
+    "status": "open",
+    "event": "open",
+    "pair": "AUD_JPY",
+    "direction": "SHORT",
+    "trade_id": "1532",
+    "units": -50865,
+    "entry_price": 105.111,
+    "stop_price": 106.38129,
+    "tp1_price": 102.66493,
+    "score": 7.42,
+    "confluence": null,
+    "size_multiplier": 1.0,
+    "factors": {
+      "carry": {
+        "score": 0.8,
+        "weight": 2.5,
+        "detail": {
+          "carry_pct": 4.25,
+          "carry_signal": "LONG",
+          "raw_score": 0.8
+        }
+      },
+      "momentum": {
+        "score": 0.8,
+        "weight": 2.0,
+        "detail": {
+          "h4_momentum": "bearish",
+          "daily_momentum": "bearish",
+          "ma_cross": "bearish",
+          "below_ma20": true,
+          "signals": 4,
+          "raw_score": 0.8
+        }
+      },
+      "technical": {
+        "score": 0.5,
+        "weight": 1.5,
+        "detail": {
+          "macd": "bearish",
+          "ibs": "overbought_0.864",
+          "pivot": "below_pivot",
+          "points": 3,
+          "raw_score": 0.5
+        }
+      },
+      "session": {
+        "score": 0.75,
+        "weight": 1.0,
+        "detail": {
+          "session_quality": "london",
+          "utc_hour": 8,
+          "raw_score": 0.75
+        }
+      },
+      "volatility": {
+        "score": 0.7,
+        "weight": 1.5,
+        "detail": {
+          "spread_pips": 2.1,
+          "spread_ok": true,
+          "atr_pips": 41.3,
+          "atr_regime": "borderline",
+          "raw_score": 0.7
+        }
+      },
+      "risk_reward": {
+        "score": 0.85,
+        "weight": 1.5,
+        "detail": {
+          "rr_ratio": 2.0,
+          "stop_pips": 124,
+          "tp1_pips": 248,
+          "raw_score": 0.85
+        }
+      }
+    },
+    "environment": "practice",
+    "opened_at": "2026-12-14T08:01:13.230920+00:00",
+    "unrealized_pl": -7.2369,
+    "current_price": 105.111,
+    "mae_pl": -7.24
+  },
+  {
+    "status": "closed",
+    "trade_id": "1492",
+    "pair": "GBP_JPY",
+    "direction": "SHORT",
+    "units": 59152,
+    "realized_pl": -269.04,
+    "pip_pl": -0.5,
+    "close_price": 208.43,
+    "close_reason": "stop_loss",
+    "closed_at": "2026-12-14T08:01:11.826468960Z",
+    "environment": "practice",
+    "source": "oanda_sync"
   }
 ]
