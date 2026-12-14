@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-14T02:02:30.884058-05:00",
+  "timestamp": "2026-12-14T03:02:42.711329-05:00",
   "date": "2026-12-14",
   "approved": [],
   "held": [
@@ -19,9 +19,12 @@
     "IBM",
     "VZ",
     "CMCSA",
+    "XERS",
+    "VKTX",
+    "COST",
     "SPDN",
     "RKT",
-    "III"
+    "ELF"
   ],
   "scores": {
     "AAPL": {
@@ -44,7 +47,7 @@
         },
         "portfolio": {
           "score": 0.0,
-          "note": "Already holding AAPL \u2014 only 0.1% below entry (need \u22653%)"
+          "note": "Already holding AAPL \u2014 only 0.0% below entry (need \u22653%)"
         },
         "volatility": {
           "score": 0.25,
@@ -98,7 +101,7 @@
         },
         "portfolio": {
           "score": 0.0,
-          "note": "Already holding AMZN \u2014 only 1.5% below entry (need \u22653%)"
+          "note": "Already holding AMZN \u2014 only 1.3% below entry (need \u22653%)"
         },
         "volatility": {
           "score": 0.25,
@@ -545,6 +548,68 @@
       },
       "_gate_used": 7.0
     },
+    "XERS": {
+      "symbol": "XERS",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "CHASE VETO: RSI(14) 64 is above 60 \u2014 overbought, wait for a pullback",
+      "criteria": {
+        "chase_veto": true,
+        "note": "CHASE VETO: RSI(14) 64 is above 60 \u2014 overbought, wait for a pullback"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
+    },
+    "VKTX": {
+      "symbol": "VKTX",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "CHASE VETO: RSI(14) 76 is above 60 \u2014 overbought, wait for a pullback",
+      "criteria": {
+        "chase_veto": true,
+        "note": "CHASE VETO: RSI(14) 76 is above 60 \u2014 overbought, wait for a pullback"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
+    },
+    "COST": {
+      "symbol": "COST",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "EARNINGS VETO: upcoming-earnings language in recent news for COST \u2014 auto-veto per Hard Rule 9",
+      "criteria": {
+        "earnings_veto": true
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
+    },
     "SPDN": {
       "symbol": "SPDN",
       "recommendation": "VETO",
@@ -758,17 +823,14 @@
       },
       "_gate_used": 8.5
     },
-    "III": {
-      "symbol": "III",
+    "ELF": {
+      "symbol": "ELF",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "Quality veto: MICRO_CAP VETO: $0.29B market cap \u2014 too small for discovery buys",
+      "rationale": "CHASE VETO: RSI(14) 64 is above 60 \u2014 overbought, wait for a pullback",
       "criteria": {
-        "quality": {
-          "score": 0.0,
-          "note": "MICRO_CAP VETO: $0.29B market cap \u2014 too small for discovery buys",
-          "veto": true
-        }
+        "chase_veto": true,
+        "note": "CHASE VETO: RSI(14) 64 is above 60 \u2014 overbought, wait for a pullback"
       },
       "universe_policy": {
         "status": "approved",
