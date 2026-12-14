@@ -1,27 +1,97 @@
 {
-  "checked": 6,
-  "triggers": [],
+  "checked": 7,
+  "triggers": [
+    {
+      "symbol": "IWM270122C00291000",
+      "qty": "1",
+      "avg_entry": "0.35",
+      "current_price": "0.28",
+      "unrealized_plpc": -0.2,
+      "tier": "TIER3",
+      "stop_pct": -0.1,
+      "reason": "STOP-LOSS TIER3 (-10%): down -20.0%"
+    }
+  ],
   "inverse_max_hold": [],
   "phantom_equity": [
     {
       "symbol": "LBGJ",
       "qty": 154903.0,
       "avg_entry_price": 0.0288,
-      "current_price": 2.67,
-      "price_ratio": 92.71,
-      "unrealized_plpc": 91.70833,
-      "reported_market_value": 413591.01,
+      "current_price": 2.8202,
+      "price_ratio": 97.92,
+      "unrealized_plpc": 96.92361,
+      "reported_market_value": 436857.44,
       "cost_basis": 4461.21,
-      "phantom_amount": 409129.8,
+      "phantom_amount": 432396.23,
       "reasons": [
-        "price $2.6700 is 93x its cost basis $0.0288",
-        "unrealized P&L 9,171% exceeds the 1,000% plausibility ceiling",
+        "price $2.8202 is 98x its cost basis $0.0288",
+        "unrealized P&L 9,692% exceeds the 1,000% plausibility ceiling",
         "entry price $0.0288 was below the $5.00 floor, where reverse splits are routine"
       ],
       "action": "TRADING_BLOCKED \u2014 verify the corporate action with the broker before buying or selling this symbol"
     }
   ],
-  "closed": [],
+  "closed": [
+    {
+      "symbol": "IWM270122C00291000",
+      "result": {
+        "id": "73d0df73-692f-4dbd-9cc8-efd222c9a24c",
+        "client_order_id": "agent-sell-IWM270122C00291000-20261214160027",
+        "created_at": "2026-12-14T16:00:28.129236586Z",
+        "updated_at": "2026-12-14T16:00:28.129288554Z",
+        "submitted_at": "2026-12-14T16:00:28.121161303Z",
+        "filled_at": null,
+        "expired_at": null,
+        "canceled_at": null,
+        "failed_at": null,
+        "replaced_at": null,
+        "replaced_by": null,
+        "replaces": null,
+        "asset_id": "1293e077-aa63-4301-bc3e-f016eaa2de86",
+        "symbol": "IWM270122C00291000",
+        "asset_class": "us_option",
+        "notional": null,
+        "qty": "1",
+        "filled_qty": "0",
+        "filled_avg_price": null,
+        "order_class": "simple",
+        "order_type": "limit",
+        "type": "limit",
+        "side": "sell",
+        "position_intent": "sell_to_close",
+        "time_in_force": "gtc",
+        "limit_price": "0.28",
+        "stop_price": null,
+        "status": "pending_new",
+        "extended_hours": false,
+        "legs": null,
+        "trail_percent": null,
+        "trail_price": null,
+        "hwm": null,
+        "subtag": null,
+        "origin": "client",
+        "broker_reason": null,
+        "source": null,
+        "expires_at": "2027-03-12T21:15:00Z",
+        "_ok": true,
+        "_agent_reason": "STOP-LOSS TIER3 (-10%): down -20.0%",
+        "_limit_price_used": 0.28,
+        "_urgent_exit": true,
+        "_released_orders": []
+      },
+      "trigger": {
+        "symbol": "IWM270122C00291000",
+        "qty": "1",
+        "avg_entry": "0.35",
+        "current_price": "0.28",
+        "unrealized_plpc": -0.2,
+        "tier": "TIER3",
+        "stop_pct": -0.1,
+        "reason": "STOP-LOSS TIER3 (-10%): down -20.0%"
+      }
+    }
+  ],
   "failed": [],
   "skipped_suspect": []
 }
