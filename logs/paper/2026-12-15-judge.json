@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-15T01:01:59.058571-05:00",
+  "timestamp": "2026-12-15T02:02:04.716772-05:00",
   "date": "2026-12-15",
   "approved": [],
   "held": [
@@ -18,11 +18,11 @@
     "VIXY",
     "IBM",
     "VZ",
-    "VKTX",
-    "XERS",
+    "BB",
     "SPDN",
     "FAMI",
-    "RKT"
+    "RKT",
+    "DIS"
   ],
   "scores": {
     "AAPL": {
@@ -45,7 +45,7 @@
         },
         "portfolio": {
           "score": 0.0,
-          "note": "Already holding AAPL \u2014 only 1.8% below entry (need \u22653%)"
+          "note": "Already holding AAPL \u2014 only 2.0% below entry (need \u22653%)"
         },
         "volatility": {
           "score": 0.25,
@@ -522,35 +522,14 @@
       },
       "_gate_used": 8.0
     },
-    "VKTX": {
-      "symbol": "VKTX",
+    "BB": {
+      "symbol": "BB",
       "recommendation": "VETO",
       "score": 0.0,
       "rationale": "CHASE VETO: RSI(14) 75 is above 60 \u2014 overbought, wait for a pullback",
       "criteria": {
         "chase_veto": true,
         "note": "CHASE VETO: RSI(14) 75 is above 60 \u2014 overbought, wait for a pullback"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "XERS": {
-      "symbol": "XERS",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 68 is above 60 \u2014 overbought, wait for a pullback",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 68 is above 60 \u2014 overbought, wait for a pullback"
       },
       "universe_policy": {
         "status": "approved",
@@ -699,6 +678,27 @@
         "required_gate": 8.5
       },
       "_gate_used": 8.5
+    },
+    "DIS": {
+      "symbol": "DIS",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "CHASE VETO: RSI(14) 84 is above 60 \u2014 overbought, wait for a pullback",
+      "criteria": {
+        "chase_veto": true,
+        "note": "CHASE VETO: RSI(14) 84 is above 60 \u2014 overbought, wait for a pullback"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
     }
   },
   "universe": {
