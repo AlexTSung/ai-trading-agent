@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-14T19:02:59.533592-05:00",
+  "timestamp": "2026-12-14T20:02:57.334801-05:00",
   "date": "2026-12-14",
   "approved": [],
   "held": [
@@ -25,8 +25,7 @@
     "FAMI",
     "RKT",
     "DIS",
-    "EVER",
-    "FOX"
+    "PTLO"
   ],
   "scores": {
     "AAPL": {
@@ -49,7 +48,7 @@
         },
         "portfolio": {
           "score": 0.0,
-          "note": "Already holding AAPL \u2014 only 2.0% below entry (need \u22653%)"
+          "note": "Already holding AAPL \u2014 only 2.2% below entry (need \u22653%)"
         },
         "volatility": {
           "score": 0.25,
@@ -798,60 +797,17 @@
       },
       "_gate_used": 7.0
     },
-    "EVER": {
-      "symbol": "EVER",
-      "recommendation": "VETO",
-      "score": 5.27,
-      "approval_gate": 8.5,
-      "is_discovery": true,
-      "rationale": "Discovery quality veto: scored 0.25/2.5 on quality (minimum 0.5). Small-cap $1.0B \u2014 limited institutional support; Profitable; Short float 25.06% \u2014 heavily shorted, risk of squeeze or continued decline",
-      "criteria": {
-        "technical": {
-          "score": 1.5,
-          "note": "WEAK_BUY \u2014 MA20 $28.54 > MA50 $25.68, price between MAs"
-        },
-        "news": {
-          "score": 1.27,
-          "note": "MILDLY POSITIVE \u2014 1 bullish signal(s), no negatives [capped 1.5\u21921.275 at weight 1.275]"
-        },
-        "macro": {
-          "score": 0.0,
-          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $722.51 < MA50 $747.51"
-        },
-        "portfolio": {
-          "score": 2.0,
-          "note": "Strong cash reserve 72%"
-        },
-        "volatility": {
-          "score": 0.25,
-          "note": "Elevated volatility (VIXY rising) \u2014 reduce size per Citadel rule"
-        },
-        "quality": {
-          "score": 0.25,
-          "note": "Small-cap $1.0B \u2014 limited institutional support; Profitable; Short float 25.06% \u2014 heavily shorted, risk of squeeze or continued decline",
-          "veto": true
-        }
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.5
-      },
-      "_gate_used": 8.5
-    },
-    "FOX": {
-      "symbol": "FOX",
+    "PTLO": {
+      "symbol": "PTLO",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 74 is above 60 \u2014 overbought, wait for a pullback",
+      "rationale": "Quality veto: MICRO_CAP VETO: $0.40B market cap \u2014 too small for discovery buys",
       "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 74 is above 60 \u2014 overbought, wait for a pullback"
+        "quality": {
+          "score": 0.0,
+          "note": "MICRO_CAP VETO: $0.40B market cap \u2014 too small for discovery buys",
+          "veto": true
+        }
       },
       "universe_policy": {
         "status": "approved",
