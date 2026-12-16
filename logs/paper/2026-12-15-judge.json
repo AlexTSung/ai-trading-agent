@@ -1,13 +1,14 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-15T18:02:35.679362-05:00",
+  "timestamp": "2026-12-15T19:03:01.458016-05:00",
   "date": "2026-12-15",
   "approved": [],
   "held": [
     "SOXS",
     "LLY",
     "VZ",
-    "CMCSA"
+    "CMCSA",
+    "PG"
   ],
   "vetoed": [
     "AAPL",
@@ -22,8 +23,7 @@
     "PPCB",
     "RKT",
     "PCG",
-    "CPRT",
-    "FRVO"
+    "CPRT"
   ],
   "scores": {
     "AAPL": {
@@ -46,7 +46,7 @@
         },
         "portfolio": {
           "score": 1.5,
-          "note": "AVG_DOWN candidate: AAPL is 3.5% below entry (entry $340.48 \u2192 now $328.57), position 2.2% of portfolio (max 8%)"
+          "note": "AVG_DOWN candidate: AAPL is 3.9% below entry (entry $340.48 \u2192 now $327.17), position 2.2% of portfolio (max 8%)"
         },
         "volatility": {
           "score": 0.25,
@@ -637,15 +637,67 @@
       },
       "_gate_used": 7.0
     },
-    "FRVO": {
-      "symbol": "FRVO",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 72 is above 60 \u2014 overbought, wait for a pullback",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 72 is above 60 \u2014 overbought, wait for a pullback"
+    "PG": {
+      "symbol": "PG",
+      "recommendation": "HOLD",
+      "score": 7.37,
+      "approval_gate": 8.5,
+      "size_multiplier": 1.0,
+      "macro_regime": "RISK_OFF",
+      "learned_hints": {
+        "applied": {
+          "watchlist_gate": 8.0,
+          "news_weight_mult": 0.85
+        },
+        "notes": [
+          "Gate tightened to 8.0 \u2014 risk-reducing, allowed at confident tier",
+          "News weight hint 0.60 clamped to 0.85 (\u00b115% band at 34 round trips)",
+          "Win rate 95% CI on 34 trips: 12%\u201340%",
+          "CONFIDENT tier \u2014 fitted on 34 closed round trips"
+        ],
+        "tier": "confident",
+        "sample": 34,
+        "band": 0.15
       },
+      "vix": null,
+      "is_discovery": true,
+      "is_speculative": true,
+      "avg_down_candidate": false,
+      "score_breakdown": {
+        "technical": "1.5/2.0",
+        "news": "1.27/1.5",
+        "macro": "0.0/1.0",
+        "portfolio": "2.0/2.0",
+        "volatility": "0.25/1.0",
+        "quality": "2.35/2.5"
+      },
+      "criteria": {
+        "technical": {
+          "score": 1.5,
+          "note": "WEAK_BUY \u2014 MA20 $173.01 > MA50 $165.58, price between MAs"
+        },
+        "news": {
+          "score": 1.27,
+          "note": "POSITIVE \u2014 3 bullish signals in recent headlines [capped 2.0\u21921.275 at weight 1.275]"
+        },
+        "macro": {
+          "score": 0.0,
+          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $719.93 < MA50 $745.78"
+        },
+        "portfolio": {
+          "score": 2.0,
+          "note": "Strong cash reserve 72%"
+        },
+        "volatility": {
+          "score": 0.25,
+          "note": "Elevated volatility (VIXY rising) \u2014 reduce size per Citadel rule"
+        },
+        "quality": {
+          "score": 2.35,
+          "note": "Mega-cap $398B; Profitable; 10 analyst buy ratings"
+        }
+      },
+      "rationale": "Technical: WEAK_BUY \u2014 MA20 $173.01 > MA50 $165.58, price between MAs. News: POSITIVE \u2014 3 bullish signals in recent headlines [capped 2.0\u21921.275 at weight 1.275]. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $719.93 < MA50 $745.78. Portfolio: Strong cash reserve 72%. Volatility: Elevated volatility (VIXY rising) \u2014 reduce size per Citadel rule. Quality: Mega-cap $398B; Profitable; 10 analyst buy ratings. Source: discovery | Gate: 8.5.",
       "universe_policy": {
         "status": "approved",
         "enforced": true,
@@ -654,9 +706,9 @@
         "would_change": null,
         "record_gate": 8.0,
         "record_label": "no closed trades",
-        "required_gate": 8.0
+        "required_gate": 8.5
       },
-      "_gate_used": 7.0
+      "_gate_used": 8.5
     }
   },
   "universe": {
