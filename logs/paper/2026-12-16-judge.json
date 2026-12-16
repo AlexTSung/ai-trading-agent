@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-16T07:03:05.153292-05:00",
+  "timestamp": "2026-12-16T08:02:33.039367-05:00",
   "date": "2026-12-16",
   "approved": [],
   "held": [
@@ -16,15 +16,11 @@
     "ARGX",
     "VIXY",
     "IBM",
-    "TDOC",
-    "APP",
-    "XERS",
     "SPDN",
     "PPCB",
     "RKT",
     "PCG",
-    "CPRT",
-    "DOG"
+    "CPRT"
   ],
   "scores": {
     "AAPL": {
@@ -47,7 +43,7 @@
         },
         "portfolio": {
           "score": 1.5,
-          "note": "AVG_DOWN candidate: AAPL is 3.6% below entry (entry $340.48 \u2192 now $328.33), position 2.2% of portfolio (max 8%)"
+          "note": "AVG_DOWN candidate: AAPL is 3.5% below entry (entry $340.48 \u2192 now $328.51), position 2.2% of portfolio (max 8%)"
         },
         "volatility": {
           "score": 0.25,
@@ -492,94 +488,6 @@
       },
       "_gate_used": 8.0
     },
-    "TDOC": {
-      "symbol": "TDOC",
-      "recommendation": "VETO",
-      "score": 5.02,
-      "approval_gate": 8.5,
-      "is_discovery": true,
-      "rationale": "Discovery quality veto: scored 0.0/2.5 on quality (minimum 0.5). Small-cap $1.4B \u2014 limited institutional support; Unprofitable \u2014 burning cash; 5 analyst buy ratings; Short float 13.86% \u2014 elevated short interest",
-      "criteria": {
-        "technical": {
-          "score": 1.5,
-          "note": "WEAK_BUY \u2014 MA20 $7.79 > MA50 $7.48, price between MAs"
-        },
-        "news": {
-          "score": 1.27,
-          "note": "MILDLY POSITIVE \u2014 1 bullish signal(s), no negatives [capped 1.5\u21921.275 at weight 1.275]"
-        },
-        "macro": {
-          "score": 0.0,
-          "note": "RISK-OFF \u2014 SPY STRONG_SELL and MA20 $719.93 < MA50 $745.78"
-        },
-        "portfolio": {
-          "score": 2.0,
-          "note": "Strong cash reserve 72%"
-        },
-        "volatility": {
-          "score": 0.25,
-          "note": "Elevated volatility (VIXY rising) \u2014 reduce size per Citadel rule"
-        },
-        "quality": {
-          "score": 0.0,
-          "note": "Small-cap $1.4B \u2014 limited institutional support; Unprofitable \u2014 burning cash; 5 analyst buy ratings; Short float 13.86% \u2014 elevated short interest",
-          "veto": true
-        }
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.5
-      },
-      "_gate_used": 8.5
-    },
-    "APP": {
-      "symbol": "APP",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 65 is above 60 \u2014 overbought, wait for a pullback",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 65 is above 60 \u2014 overbought, wait for a pullback"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "XERS": {
-      "symbol": "XERS",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 73 is above 60 \u2014 overbought, wait for a pullback",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 73 is above 60 \u2014 overbought, wait for a pullback"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
     "SPDN": {
       "symbol": "SPDN",
       "recommendation": "VETO",
@@ -671,27 +579,6 @@
       "criteria": {
         "chase_veto": true,
         "note": "CHASE VETO: price $32.75 is 5.4% above MA20 $31.08 (limit 3%) \u2014 do not chase"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "DOG": {
-      "symbol": "DOG",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 71 is above 60 \u2014 overbought, wait for a pullback",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 71 is above 60 \u2014 overbought, wait for a pullback"
       },
       "universe_policy": {
         "status": "approved",
