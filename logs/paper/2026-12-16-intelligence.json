@@ -1,0 +1,458 @@
+{
+  "timestamp": "2026-12-16T05:00:26.357413",
+  "run_type": "morning_intelligence",
+  "fear_greed": {
+    "error": "Fear/Greed (FRED): HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=8)"
+  },
+  "vix": {
+    "symbol": "VIXY",
+    "price": 23.08,
+    "note": "VIXY proxy for VIX"
+  },
+  "global_markets": {
+    "timestamp": "2026-12-16T05:00:35.234357",
+    "source": "global_etfs",
+    "markets": {
+      "EWJ": {
+        "description": "Japan (Nikkei proxy)",
+        "prev_close": 86.36,
+        "today": 85,
+        "change_pct": -1.57,
+        "signal": "DOWN"
+      },
+      "EWG": {
+        "description": "Germany (DAX proxy)",
+        "prev_close": 39.19,
+        "today": 38.85,
+        "change_pct": -0.85,
+        "signal": "DOWN"
+      },
+      "FXI": {
+        "description": "China (HSI/CSI proxy)",
+        "prev_close": 31.06,
+        "today": 30.25,
+        "change_pct": -2.59,
+        "signal": "DOWN"
+      },
+      "EWU": {
+        "description": "UK (FTSE proxy)",
+        "prev_close": 45.95,
+        "today": 44.72,
+        "change_pct": -2.68,
+        "signal": "DOWN"
+      },
+      "EWZ": {
+        "description": "Brazil (Ibovespa proxy)",
+        "prev_close": 29.84,
+        "today": 28.71,
+        "change_pct": -3.79,
+        "signal": "DOWN"
+      },
+      "EEM": {
+        "description": "Emerging markets",
+        "prev_close": 56.44,
+        "today": 54.8,
+        "change_pct": -2.91,
+        "signal": "DOWN"
+      },
+      "GLD": {
+        "description": "Gold",
+        "prev_close": 335.4,
+        "today": 339.15,
+        "change_pct": 1.12,
+        "signal": "UP"
+      },
+      "USO": {
+        "description": "Oil",
+        "prev_close": 129.58,
+        "today": 127.39,
+        "change_pct": -1.69,
+        "signal": "DOWN"
+      },
+      "TLT": {
+        "description": "US 20yr Treasuries (rates proxy)",
+        "prev_close": 82.35,
+        "today": 82.33,
+        "change_pct": -0.02,
+        "signal": "FLAT"
+      },
+      "UUP": {
+        "description": "US Dollar index",
+        "prev_close": 30.3,
+        "today": 30.27,
+        "change_pct": -0.12,
+        "signal": "FLAT"
+      }
+    }
+  },
+  "macro": {
+    "timestamp": "2026-12-16T05:01:23.789115",
+    "source": "fred_csv",
+    "macro": {
+      "FEDFUNDS": {
+        "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=8)"
+      },
+      "CPIAUCSL": {
+        "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=8)"
+      },
+      "UNRATE": {
+        "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=8)"
+      },
+      "T10Y2Y": {
+        "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=8)"
+      },
+      "DGS10": {
+        "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=8)"
+      },
+      "VIXCLS": {
+        "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=8)"
+      }
+    }
+  },
+  "market_discovery": {
+    "timestamp": "2026-12-16T05:01:24.221985",
+    "source": "alpaca_discovery",
+    "discovery": {
+      "most_active": [
+        {
+          "symbol": "BZAI",
+          "volume": 1025908337,
+          "trade_count": 894492
+        },
+        {
+          "symbol": "NVDA",
+          "volume": 303713431,
+          "trade_count": 3405166
+        },
+        {
+          "symbol": "SOXL",
+          "volume": 241953297,
+          "trade_count": 1492636
+        },
+        {
+          "symbol": "ZBAO",
+          "volume": 199606433,
+          "trade_count": 214355
+        },
+        {
+          "symbol": "HAIN",
+          "volume": 175516326,
+          "trade_count": 121695
+        },
+        {
+          "symbol": "ANT",
+          "volume": 172789119,
+          "trade_count": 1520888
+        },
+        {
+          "symbol": "CDT",
+          "volume": 169324081,
+          "trade_count": 142252
+        },
+        {
+          "symbol": "SPDN",
+          "volume": 144777971,
+          "trade_count": 28257
+        },
+        {
+          "symbol": "SPCX",
+          "volume": 105677361,
+          "trade_count": 988370
+        },
+        {
+          "symbol": "TQQQ",
+          "volume": 100531663,
+          "trade_count": 543210
+        },
+        {
+          "symbol": "PFE",
+          "volume": 99902671,
+          "trade_count": 319612
+        },
+        {
+          "symbol": "ORCL",
+          "volume": 98172625,
+          "trade_count": 914430
+        },
+        {
+          "symbol": "SNDK",
+          "volume": 95972381,
+          "trade_count": 1245275
+        },
+        {
+          "symbol": "COOT",
+          "volume": 94972767,
+          "trade_count": 62833
+        },
+        {
+          "symbol": "INTC",
+          "volume": 90767285,
+          "trade_count": 489493
+        },
+        {
+          "symbol": "ABSI",
+          "volume": 88313292,
+          "trade_count": 677649
+        },
+        {
+          "symbol": "OPEN",
+          "volume": 83627528,
+          "trade_count": 85178
+        },
+        {
+          "symbol": "XLF",
+          "volume": 80181686,
+          "trade_count": 120449
+        },
+        {
+          "symbol": "SOXS",
+          "volume": 79077807,
+          "trade_count": 653276
+        },
+        {
+          "symbol": "PPCB",
+          "volume": 77991359,
+          "trade_count": 633338
+        }
+      ],
+      "top_gainers": [],
+      "top_losers": [
+        {
+          "symbol": "COOT",
+          "change_pct": -80.84,
+          "price": 0.0269
+        },
+        {
+          "symbol": "FOFO",
+          "change_pct": -65.48,
+          "price": 0.7801
+        },
+        {
+          "symbol": "CSTE",
+          "change_pct": -62.64,
+          "price": 0.3682
+        },
+        {
+          "symbol": "PMAX",
+          "change_pct": -60.02,
+          "price": 0.3136
+        },
+        {
+          "symbol": "DUKRW",
+          "change_pct": -49.42,
+          "price": 0.1821
+        },
+        {
+          "symbol": "GGROW",
+          "change_pct": -45.83,
+          "price": 0.0013
+        },
+        {
+          "symbol": "BETRW",
+          "change_pct": -44.16,
+          "price": 0.0502
+        },
+        {
+          "symbol": "HCACU",
+          "change_pct": -43.2,
+          "price": 7.1
+        },
+        {
+          "symbol": "CXAIW",
+          "change_pct": -43,
+          "price": 0.0167
+        },
+        {
+          "symbol": "QLEP.WS",
+          "change_pct": -42,
+          "price": 0.058
+        },
+        {
+          "symbol": "LVWR",
+          "change_pct": -41.07,
+          "price": 0.1931
+        },
+        {
+          "symbol": "FIVG",
+          "change_pct": -40.93,
+          "price": 24.675
+        },
+        {
+          "symbol": "BDRX",
+          "change_pct": -40.85,
+          "price": 1.87
+        },
+        {
+          "symbol": "XPON",
+          "change_pct": -40.65,
+          "price": 1.46
+        },
+        {
+          "symbol": "PTACW",
+          "change_pct": -40.14,
+          "price": 0.075
+        },
+        {
+          "symbol": "COOTW",
+          "change_pct": -39,
+          "price": 0.0061
+        },
+        {
+          "symbol": "FBLG",
+          "change_pct": -38.95,
+          "price": 0.0649
+        },
+        {
+          "symbol": "OPTT",
+          "change_pct": -38.45,
+          "price": 0.24
+        },
+        {
+          "symbol": "TVGN",
+          "change_pct": -37.18,
+          "price": 1.74
+        },
+        {
+          "symbol": "GMEX",
+          "change_pct": -36.75,
+          "price": 0.6705
+        }
+      ]
+    }
+  },
+  "reddit": {
+    "timestamp": "2026-12-16T05:01:24.855733",
+    "source": "reddit",
+    "tickers": []
+  },
+  "earnings_watch": {
+    "timestamp": "2026-12-16T05:01:27.017854",
+    "earnings_watch": []
+  },
+  "insider_activity": {
+    "timestamp": "2026-12-16T05:01:27.647135",
+    "source": "sec_edgar",
+    "insider_filings": [
+      {
+        "company": "",
+        "filed": "2026-12-09",
+        "form": "4",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=&type=4&dateb=&owner=include&count=10"
+      },
+      {
+        "company": "",
+        "filed": "2026-12-11",
+        "form": "4",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=&type=4&dateb=&owner=include&count=10"
+      },
+      {
+        "company": "",
+        "filed": "2026-12-15",
+        "form": "4",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=&type=4&dateb=&owner=include&count=10"
+      },
+      {
+        "company": "",
+        "filed": "2026-12-15",
+        "form": "4",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=&type=4&dateb=&owner=include&count=10"
+      },
+      {
+        "company": "",
+        "filed": "2026-12-09",
+        "form": "4",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=&type=4&dateb=&owner=include&count=10"
+      },
+      {
+        "company": "",
+        "filed": "2026-12-15",
+        "form": "4",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=&type=4&dateb=&owner=include&count=10"
+      },
+      {
+        "company": "",
+        "filed": "2026-12-14",
+        "form": "4",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=&type=4&dateb=&owner=include&count=10"
+      },
+      {
+        "company": "",
+        "filed": "2026-12-09",
+        "form": "4",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=&type=4&dateb=&owner=include&count=10"
+      },
+      {
+        "company": "",
+        "filed": "2026-12-15",
+        "form": "4",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=&type=4&dateb=&owner=include&count=10"
+      },
+      {
+        "company": "",
+        "filed": "2026-12-09",
+        "form": "4",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=&type=4&dateb=&owner=include&count=10"
+      },
+      {
+        "company": "",
+        "filed": "2026-12-14",
+        "form": "4",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=&type=4&dateb=&owner=include&count=10"
+      },
+      {
+        "company": "",
+        "filed": "2026-12-14",
+        "form": "4",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=&type=4&dateb=&owner=include&count=10"
+      },
+      {
+        "company": "",
+        "filed": "2026-12-09",
+        "form": "4",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=&type=4&dateb=&owner=include&count=10"
+      },
+      {
+        "company": "",
+        "filed": "2026-12-09",
+        "form": "4",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=&type=4&dateb=&owner=include&count=10"
+      },
+      {
+        "company": "",
+        "filed": "2026-12-11",
+        "form": "4",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=&type=4&dateb=&owner=include&count=10"
+      },
+      {
+        "company": "",
+        "filed": "2026-12-15",
+        "form": "4",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=&type=4&dateb=&owner=include&count=10"
+      },
+      {
+        "company": "",
+        "filed": "2026-12-15",
+        "form": "4",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=&type=4&dateb=&owner=include&count=10"
+      },
+      {
+        "company": "",
+        "filed": "2026-12-09",
+        "form": "4",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=&type=4&dateb=&owner=include&count=10"
+      },
+      {
+        "company": "",
+        "filed": "2026-12-15",
+        "form": "4",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=&type=4&dateb=&owner=include&count=10"
+      },
+      {
+        "company": "",
+        "filed": "2026-12-09",
+        "form": "4",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=&type=4&dateb=&owner=include&count=10"
+      }
+    ]
+  }
+}
