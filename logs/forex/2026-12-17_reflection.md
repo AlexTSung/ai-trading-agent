@@ -1,9 +1,9 @@
 # Daily Trading Reflection — 2026-12-17
 
 ## P&L
-- Realized today: $+0.00
-- Trades closed: 0
-- Wins: 0  Losses: 0
+- Realized today: $+86.88
+- Trades closed: 1
+- Wins: 1  Losses: 0
 
 ## Did I follow the strategy exactly?
 - [ ] Only took trades with judge score ≥ 7.0
@@ -16,6 +16,9 @@
 ## What happened vs. what I expected?
 _(Review each trade: was the outcome different from what you anticipated? Why?)_
 
+- **NZD_JPY** SHORT → stop_loss → $+86.88
+  - Expected: ___  Actual: ___  Lesson: ___
+
 ## Lessons logged today
 
 ## One improvement for tomorrow
@@ -23,8 +26,8 @@ _(Even a tiny improvement compounds over time — what ONE thing will you do bet
 
 > ___
 
-## Overall performance — 95 trades lifetime
-- Win rate: 58.9%  (target ≥55%)
+## Overall performance — 96 trades lifetime
+- Win rate: 59.4%  (target ≥55%)
 - Profit factor: 0.54  (target ≥1.3)
 - Max drawdown: 1907.6%  (max 8%)
 
