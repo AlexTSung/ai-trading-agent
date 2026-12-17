@@ -1,111 +1,27 @@
 {
   "session_date": "2026-12-17",
-  "judged_at": "2026-12-17T13:01:04.382384+00:00",
+  "judged_at": "2026-12-17T14:00:57.691811+00:00",
   "environment": "practice",
   "total_reviewed": 9,
-  "tradeable": 2,
+  "tradeable": 1,
   "gate": 7.5,
   "verdicts": [
     {
-      "pair": "USD_JPY",
-      "direction": "LONG",
-      "score": 8.17,
-      "verdict": "BUY",
-      "reason": "score_8.17_large_size",
-      "size_multiplier": 0.5,
-      "environment": "practice",
-      "judged_at": "2026-12-17T13:01:04.381878+00:00",
-      "entry_price": 161.1535,
-      "stop_price": 160.42171,
-      "tp1_price": 162.61707,
-      "tp2_price": 164.08064,
-      "stop_pips": 73,
-      "tp1_pips": 146,
-      "atr14_pips": 24.4,
-      "factors": {
-        "carry": {
-          "score": 1.0,
-          "weight": 2.5,
-          "detail": {
-            "carry_pct": 5.15,
-            "carry_signal": "LONG",
-            "raw_score": 1.0
-          }
-        },
-        "momentum": {
-          "score": 0.8,
-          "weight": 2.0,
-          "detail": {
-            "h4_momentum": "bullish",
-            "daily_momentum": "bullish",
-            "hp_signal": "LONG",
-            "ma_cross": "bullish",
-            "signals": 4,
-            "raw_score": 0.8
-          }
-        },
-        "technical": {
-          "score": 0.5,
-          "weight": 1.5,
-          "detail": {
-            "rsi14": "ok_at_55.5",
-            "ibs": "oversold_0.173",
-            "bollinger": "near_lower_band",
-            "points": 3,
-            "raw_score": 0.5
-          }
-        },
-        "session": {
-          "score": 1.0,
-          "weight": 1.0,
-          "detail": {
-            "session_quality": "london_ny_overlap",
-            "utc_hour": 13,
-            "raw_score": 1.0
-          }
-        },
-        "volatility": {
-          "score": 0.7,
-          "weight": 1.5,
-          "detail": {
-            "spread_pips": 1.5,
-            "spread_ok": true,
-            "atr_pips": 24.4,
-            "atr_regime": "borderline",
-            "raw_score": 0.7
-          }
-        },
-        "risk_reward": {
-          "score": 0.85,
-          "weight": 1.5,
-          "detail": {
-            "rr_ratio": 2.0,
-            "stop_pips": 73,
-            "tp1_pips": 146,
-            "raw_score": 0.85
-          }
-        }
-      },
-      "learned_weights_active": true,
-      "direction_penalty": 0.0,
-      "disqualifiers": []
-    },
-    {
       "pair": "USD_CHF",
       "direction": "LONG",
-      "score": 8.17,
+      "score": 8.57,
       "verdict": "BUY",
-      "reason": "score_8.17_large_size",
+      "reason": "score_8.57_large_size",
       "size_multiplier": 0.5,
       "environment": "practice",
-      "judged_at": "2026-12-17T13:01:04.381968+00:00",
-      "entry_price": 0.86749,
-      "stop_price": 0.86071,
-      "tp1_price": 0.88103,
-      "tp2_price": 0.89457,
-      "stop_pips": 68,
-      "tp1_pips": 136,
-      "atr14_pips": 22.6,
+      "judged_at": "2026-12-17T14:00:57.686091+00:00",
+      "entry_price": 0.87,
+      "stop_price": 0.86303,
+      "tp1_price": 0.88393,
+      "tp2_price": 0.89787,
+      "stop_pips": 70,
+      "tp1_pips": 140,
+      "atr14_pips": 23.2,
       "factors": {
         "carry": {
           "score": 1.0,
@@ -117,24 +33,25 @@
           }
         },
         "momentum": {
-          "score": 0.8,
+          "score": 1.0,
           "weight": 2.0,
           "detail": {
             "h4_momentum": "bullish",
             "daily_momentum": "bullish",
             "hp_signal": "LONG",
             "ma_cross": "bullish",
-            "signals": 4,
-            "raw_score": 0.8
+            "above_ma20": true,
+            "signals": 5,
+            "raw_score": 1.0
           }
         },
         "technical": {
           "score": 0.5,
           "weight": 1.5,
           "detail": {
-            "rsi14": "ok_at_56.3",
-            "rsi2": "oversold_1.3",
-            "ibs": "oversold_0.032",
+            "rsi14": "ok_at_54.9",
+            "rsi2": "oversold_16.4",
+            "pivot": "above_pivot",
             "points": 3,
             "raw_score": 0.5
           }
@@ -144,7 +61,7 @@
           "weight": 1.0,
           "detail": {
             "session_quality": "london_ny_overlap",
-            "utc_hour": 13,
+            "utc_hour": 14,
             "raw_score": 1.0
           }
         },
@@ -152,9 +69,9 @@
           "score": 0.7,
           "weight": 1.5,
           "detail": {
-            "spread_pips": 1.5,
+            "spread_pips": 1.4,
             "spread_ok": true,
-            "atr_pips": 22.6,
+            "atr_pips": 23.2,
             "atr_regime": "borderline",
             "raw_score": 0.7
           }
@@ -164,8 +81,8 @@
           "weight": 1.5,
           "detail": {
             "rr_ratio": 2.0,
-            "stop_pips": 68,
-            "tp1_pips": 136,
+            "stop_pips": 70,
+            "tp1_pips": 140,
             "raw_score": 0.85
           }
         }
@@ -175,21 +92,193 @@
       "disqualifiers": []
     },
     {
-      "pair": "EUR_JPY",
+      "pair": "GBP_JPY",
       "direction": "SHORT",
-      "score": 7.7,
+      "score": 7.42,
       "verdict": "DISQUALIFIED",
-      "reason": "G11_H1_regime_conflict_SHORT_at_range_bottom",
+      "reason": "DEPRIORITIZED_GBP_JPY_needs_7.5_got_7.42; G10_technical_score_0.33_below_0.40_minimum; G11_H1_regime_conflict_SHORT_at_range_bottom",
       "size_multiplier": 0.5,
       "environment": "practice",
-      "judged_at": "2026-12-17T13:01:04.382051+00:00",
-      "entry_price": 172.723,
-      "stop_price": 173.64336,
-      "tp1_price": 170.88229,
-      "tp2_price": 169.04157,
-      "stop_pips": 92,
-      "tp1_pips": 184,
-      "atr14_pips": 30.7,
+      "judged_at": "2026-12-17T14:00:57.686387+00:00",
+      "entry_price": 205.664,
+      "stop_price": 207.2885,
+      "tp1_price": 202.415,
+      "tp2_price": 199.166,
+      "stop_pips": 162,
+      "tp1_pips": 324,
+      "atr14_pips": 54.2,
+      "factors": {
+        "carry": {
+          "score": 0.8,
+          "weight": 2.5,
+          "detail": {
+            "carry_pct": 4.9,
+            "carry_signal": "LONG",
+            "raw_score": 0.8
+          }
+        },
+        "momentum": {
+          "score": 0.8,
+          "weight": 2.0,
+          "detail": {
+            "h4_momentum": "bearish",
+            "daily_momentum": "bearish",
+            "ma_cross": "bearish",
+            "below_ma20": true,
+            "signals": 4,
+            "raw_score": 0.8
+          }
+        },
+        "technical": {
+          "score": 0.333,
+          "weight": 1.5,
+          "detail": {
+            "macd": "bearish",
+            "pivot": "below_pivot",
+            "points": 2,
+            "raw_score": 0.333
+          }
+        },
+        "session": {
+          "score": 1.0,
+          "weight": 1.0,
+          "detail": {
+            "session_quality": "london_ny_overlap",
+            "utc_hour": 14,
+            "raw_score": 1.0
+          }
+        },
+        "volatility": {
+          "score": 0.7,
+          "weight": 1.5,
+          "detail": {
+            "spread_pips": 4.0,
+            "spread_ok": true,
+            "atr_pips": 54.2,
+            "atr_regime": "borderline",
+            "raw_score": 0.7
+          }
+        },
+        "risk_reward": {
+          "score": 0.85,
+          "weight": 1.5,
+          "detail": {
+            "rr_ratio": 2.0,
+            "stop_pips": 162,
+            "tp1_pips": 324,
+            "raw_score": 0.85
+          }
+        }
+      },
+      "learned_weights_active": true,
+      "direction_penalty": 0.0,
+      "disqualifiers": [
+        "DEPRIORITIZED_GBP_JPY_needs_7.5_got_7.42",
+        "G10_technical_score_0.33_below_0.40_minimum",
+        "G11_H1_regime_conflict_SHORT_at_range_bottom"
+      ]
+    },
+    {
+      "pair": "CAD_JPY",
+      "direction": "LONG",
+      "score": 7.4,
+      "verdict": "DISQUALIFIED",
+      "reason": "DEPRIORITIZED_CAD_JPY_needs_7.5_got_7.4",
+      "size_multiplier": 0.5,
+      "environment": "practice",
+      "judged_at": "2026-12-17T14:00:57.686521+00:00",
+      "entry_price": 111.6185,
+      "stop_price": 110.89957,
+      "tp1_price": 113.05636,
+      "tp2_price": 114.49421,
+      "stop_pips": 72,
+      "tp1_pips": 144,
+      "atr14_pips": 24.0,
+      "factors": {
+        "carry": {
+          "score": 1.0,
+          "weight": 2.5,
+          "detail": {
+            "carry_pct": 4.9,
+            "carry_signal": "LONG",
+            "raw_score": 1.0
+          }
+        },
+        "momentum": {
+          "score": 0.4,
+          "weight": 2.0,
+          "detail": {
+            "daily_momentum": "bullish",
+            "hp_signal": "LONG",
+            "signals": 2,
+            "raw_score": 0.4
+          }
+        },
+        "technical": {
+          "score": 0.667,
+          "weight": 1.5,
+          "detail": {
+            "rsi14": "ok_at_27.4",
+            "rsi2": "oversold_0.8",
+            "ibs": "oversold_0.071",
+            "bollinger": "near_lower_band",
+            "points": 4,
+            "raw_score": 0.667
+          }
+        },
+        "session": {
+          "score": 1.0,
+          "weight": 1.0,
+          "detail": {
+            "session_quality": "london_ny_overlap",
+            "utc_hour": 14,
+            "raw_score": 1.0
+          }
+        },
+        "volatility": {
+          "score": 0.55,
+          "weight": 1.5,
+          "detail": {
+            "spread_pips": 3.7,
+            "spread_ok": true,
+            "atr_pips": 24.0,
+            "atr_regime": "quiet_ok",
+            "raw_score": 0.55
+          }
+        },
+        "risk_reward": {
+          "score": 0.85,
+          "weight": 1.5,
+          "detail": {
+            "rr_ratio": 2.0,
+            "stop_pips": 72,
+            "tp1_pips": 144,
+            "raw_score": 0.85
+          }
+        }
+      },
+      "learned_weights_active": true,
+      "direction_penalty": 0.0,
+      "disqualifiers": [
+        "DEPRIORITIZED_CAD_JPY_needs_7.5_got_7.4"
+      ]
+    },
+    {
+      "pair": "EUR_JPY",
+      "direction": "SHORT",
+      "score": 7.2,
+      "verdict": "DISQUALIFIED",
+      "reason": "DEPRIORITIZED_EUR_JPY_needs_7.5_got_7.2; G10_technical_score_0.33_below_0.40_minimum; G11_H1_regime_conflict_SHORT_at_range_bottom",
+      "size_multiplier": 0.5,
+      "environment": "practice",
+      "judged_at": "2026-12-17T14:00:57.686318+00:00",
+      "entry_price": 172.5535,
+      "stop_price": 173.62321,
+      "tp1_price": 170.41407,
+      "tp2_price": 168.27464,
+      "stop_pips": 107,
+      "tp1_pips": 214,
+      "atr14_pips": 35.7,
       "factors": {
         "carry": {
           "score": 0.8,
@@ -213,15 +302,13 @@
           }
         },
         "technical": {
-          "score": 0.667,
+          "score": 0.333,
           "weight": 1.5,
           "detail": {
-            "rsi14": "ok_at_38.6",
-            "rsi2": "overbought_100",
             "macd": "bearish",
             "pivot": "below_pivot",
-            "points": 4,
-            "raw_score": 0.667
+            "points": 2,
+            "raw_score": 0.333
           }
         },
         "session": {
@@ -229,7 +316,7 @@
           "weight": 1.0,
           "detail": {
             "session_quality": "london_ny_overlap",
-            "utc_hour": 13,
+            "utc_hour": 14,
             "raw_score": 1.0
           }
         },
@@ -237,9 +324,9 @@
           "score": 0.55,
           "weight": 1.5,
           "detail": {
-            "spread_pips": 2.6,
+            "spread_pips": 2.3,
             "spread_ok": true,
-            "atr_pips": 30.7,
+            "atr_pips": 35.7,
             "atr_regime": "quiet_ok",
             "raw_score": 0.55
           }
@@ -249,8 +336,8 @@
           "weight": 1.5,
           "detail": {
             "rr_ratio": 2.0,
-            "stop_pips": 92,
-            "tp1_pips": 184,
+            "stop_pips": 107,
+            "tp1_pips": 214,
             "raw_score": 0.85
           }
         }
@@ -258,25 +345,27 @@
       "learned_weights_active": true,
       "direction_penalty": 0.0,
       "disqualifiers": [
+        "DEPRIORITIZED_EUR_JPY_needs_7.5_got_7.2",
+        "G10_technical_score_0.33_below_0.40_minimum",
         "G11_H1_regime_conflict_SHORT_at_range_bottom"
       ]
     },
     {
       "pair": "NZD_JPY",
       "direction": "SHORT",
-      "score": 7.45,
+      "score": 7.2,
       "verdict": "DISQUALIFIED",
-      "reason": "G11_H1_regime_conflict_SHORT_at_range_bottom",
+      "reason": "G10_technical_score_0.33_below_0.40_minimum; G11_H1_regime_conflict_SHORT_at_range_bottom",
       "size_multiplier": 1.0,
       "environment": "practice",
-      "judged_at": "2026-12-17T13:01:04.382212+00:00",
-      "entry_price": 85.9625,
-      "stop_price": 86.612,
-      "tp1_price": 84.6635,
-      "tp2_price": 83.3645,
-      "stop_pips": 65,
-      "tp1_pips": 130,
-      "atr14_pips": 21.7,
+      "judged_at": "2026-12-17T14:00:57.686451+00:00",
+      "entry_price": 85.892,
+      "stop_price": 86.5775,
+      "tp1_price": 84.521,
+      "tp2_price": 83.15,
+      "stop_pips": 69,
+      "tp1_pips": 138,
+      "atr14_pips": 22.9,
       "factors": {
         "carry": {
           "score": 0.8,
@@ -300,14 +389,13 @@
           }
         },
         "technical": {
-          "score": 0.5,
+          "score": 0.333,
           "weight": 1.5,
           "detail": {
-            "rsi14": "ok_at_35.7",
             "macd": "bearish",
             "pivot": "below_pivot",
-            "points": 3,
-            "raw_score": 0.5
+            "points": 2,
+            "raw_score": 0.333
           }
         },
         "session": {
@@ -315,7 +403,7 @@
           "weight": 1.0,
           "detail": {
             "session_quality": "london_ny_overlap",
-            "utc_hour": 13,
+            "utc_hour": 14,
             "raw_score": 1.0
           }
         },
@@ -323,9 +411,9 @@
           "score": 0.55,
           "weight": 1.5,
           "detail": {
-            "spread_pips": 3.3,
+            "spread_pips": 3.2,
             "spread_ok": true,
-            "atr_pips": 21.7,
+            "atr_pips": 22.9,
             "atr_regime": "quiet_ok",
             "raw_score": 0.55
           }
@@ -335,8 +423,8 @@
           "weight": 1.5,
           "detail": {
             "rr_ratio": 2.0,
-            "stop_pips": 65,
-            "tp1_pips": 130,
+            "stop_pips": 69,
+            "tp1_pips": 138,
             "raw_score": 0.85
           }
         }
@@ -344,25 +432,26 @@
       "learned_weights_active": true,
       "direction_penalty": 0.0,
       "disqualifiers": [
+        "G10_technical_score_0.33_below_0.40_minimum",
         "G11_H1_regime_conflict_SHORT_at_range_bottom"
       ]
     },
     {
       "pair": "NZD_USD",
       "direction": "SHORT",
-      "score": 6.95,
+      "score": 6.45,
       "verdict": "SKIP",
-      "reason": "score_6.95_below_gate_7.5",
+      "reason": "score_6.45_below_gate_7.5",
       "size_multiplier": 0.0,
       "environment": "practice",
-      "judged_at": "2026-12-17T13:01:04.381787+00:00",
-      "entry_price": 0.53341,
-      "stop_price": 0.53749,
-      "tp1_price": 0.52526,
-      "tp2_price": 0.51711,
-      "stop_pips": 41,
-      "tp1_pips": 82,
-      "atr14_pips": 13.6,
+      "judged_at": "2026-12-17T14:00:57.686245+00:00",
+      "entry_price": 0.53253,
+      "stop_price": 0.53683,
+      "tp1_price": 0.52392,
+      "tp2_price": 0.51531,
+      "stop_pips": 43,
+      "tp1_pips": 86,
+      "atr14_pips": 14.4,
       "factors": {
         "carry": {
           "score": 0.4,
@@ -386,16 +475,14 @@
           }
         },
         "technical": {
-          "score": 0.833,
+          "score": 0.5,
           "weight": 1.5,
           "detail": {
-            "rsi14": "ok_at_36.0",
             "rsi2": "overbought_100",
             "macd": "bearish",
-            "ibs": "overbought_0.802",
             "pivot": "below_pivot",
-            "points": 5,
-            "raw_score": 0.833
+            "points": 3,
+            "raw_score": 0.5
           }
         },
         "session": {
@@ -403,7 +490,7 @@
           "weight": 1.0,
           "detail": {
             "session_quality": "london_ny_overlap",
-            "utc_hour": 13,
+            "utc_hour": 14,
             "raw_score": 1.0
           }
         },
@@ -413,7 +500,7 @@
           "detail": {
             "spread_pips": 2.0,
             "spread_ok": true,
-            "atr_pips": 13.6,
+            "atr_pips": 14.4,
             "atr_regime": "quiet_ok",
             "raw_score": 0.55
           }
@@ -423,94 +510,8 @@
           "weight": 1.5,
           "detail": {
             "rr_ratio": 2.0,
-            "stop_pips": 41,
-            "tp1_pips": 82,
-            "raw_score": 0.85
-          }
-        }
-      },
-      "learned_weights_active": true,
-      "direction_penalty": 0.0,
-      "disqualifiers": []
-    },
-    {
-      "pair": "GBP_USD",
-      "direction": "SHORT",
-      "score": 6.92,
-      "verdict": "SKIP",
-      "reason": "score_6.92_below_gate_7.5",
-      "size_multiplier": 0.0,
-      "environment": "practice",
-      "judged_at": "2026-12-17T13:01:04.381601+00:00",
-      "entry_price": 1.27737,
-      "stop_price": 1.2866,
-      "tp1_price": 1.2589,
-      "tp2_price": 1.24044,
-      "stop_pips": 92,
-      "tp1_pips": 184,
-      "atr14_pips": 30.8,
-      "factors": {
-        "carry": {
-          "score": 0.3,
-          "weight": 2.5,
-          "detail": {
-            "carry_pct": -0.25,
-            "carry_signal": "NEUTRAL",
-            "raw_score": 0.3
-          }
-        },
-        "momentum": {
-          "score": 0.8,
-          "weight": 2.0,
-          "detail": {
-            "h4_momentum": "bearish",
-            "daily_momentum": "bearish",
-            "ma_cross": "bearish",
-            "below_ma20": true,
-            "signals": 4,
-            "raw_score": 0.8
-          }
-        },
-        "technical": {
-          "score": 0.833,
-          "weight": 1.5,
-          "detail": {
-            "rsi14": "ok_at_37.4",
-            "rsi2": "overbought_100",
-            "macd": "bearish",
-            "ibs": "overbought_0.743",
-            "pivot": "below_pivot",
-            "points": 5,
-            "raw_score": 0.833
-          }
-        },
-        "session": {
-          "score": 1.0,
-          "weight": 1.0,
-          "detail": {
-            "session_quality": "london_ny_overlap",
-            "utc_hour": 13,
-            "raw_score": 1.0
-          }
-        },
-        "volatility": {
-          "score": 0.7,
-          "weight": 1.5,
-          "detail": {
-            "spread_pips": 1.6,
-            "spread_ok": true,
-            "atr_pips": 30.8,
-            "atr_regime": "borderline",
-            "raw_score": 0.7
-          }
-        },
-        "risk_reward": {
-          "score": 0.85,
-          "weight": 1.5,
-          "detail": {
-            "rr_ratio": 2.0,
-            "stop_pips": 92,
-            "tp1_pips": 184,
+            "stop_pips": 43,
+            "tp1_pips": 86,
             "raw_score": 0.85
           }
         }
@@ -522,19 +523,19 @@
     {
       "pair": "EUR_USD",
       "direction": "SHORT",
-      "score": 6.67,
+      "score": 6.42,
       "verdict": "SKIP",
-      "reason": "score_6.67_below_gate_7.5",
+      "reason": "score_6.42_below_gate_7.5",
       "size_multiplier": 0.0,
       "environment": "practice",
-      "judged_at": "2026-12-17T13:01:04.381484+00:00",
-      "entry_price": 1.07172,
-      "stop_price": 1.07862,
-      "tp1_price": 1.05792,
-      "tp2_price": 1.04412,
-      "stop_pips": 69,
-      "tp1_pips": 138,
-      "atr14_pips": 23.0,
+      "judged_at": "2026-12-17T14:00:57.685761+00:00",
+      "entry_price": 1.0698,
+      "stop_price": 1.07709,
+      "tp1_price": 1.05522,
+      "tp2_price": 1.04065,
+      "stop_pips": 73,
+      "tp1_pips": 146,
+      "atr14_pips": 24.3,
       "factors": {
         "carry": {
           "score": 0.2,
@@ -558,16 +559,15 @@
           }
         },
         "technical": {
-          "score": 0.833,
+          "score": 0.667,
           "weight": 1.5,
           "detail": {
-            "rsi14": "ok_at_40.0",
-            "rsi2": "overbought_100",
+            "rsi14": "ok_at_40.6",
+            "rsi2": "overbought_96.0",
             "macd": "bearish",
-            "ibs": "overbought_0.787",
             "pivot": "below_pivot",
-            "points": 5,
-            "raw_score": 0.833
+            "points": 4,
+            "raw_score": 0.667
           }
         },
         "session": {
@@ -575,7 +575,7 @@
           "weight": 1.0,
           "detail": {
             "session_quality": "london_ny_overlap",
-            "utc_hour": 13,
+            "utc_hour": 14,
             "raw_score": 1.0
           }
         },
@@ -585,7 +585,7 @@
           "detail": {
             "spread_pips": 1.4,
             "spread_ok": true,
-            "atr_pips": 23.0,
+            "atr_pips": 24.3,
             "atr_regime": "borderline",
             "raw_score": 0.7
           }
@@ -595,8 +595,8 @@
           "weight": 1.5,
           "detail": {
             "rr_ratio": 2.0,
-            "stop_pips": 69,
-            "tp1_pips": 138,
+            "stop_pips": 73,
+            "tp1_pips": 146,
             "raw_score": 0.85
           }
         }
@@ -606,46 +606,49 @@
       "disqualifiers": []
     },
     {
-      "pair": "AUD_JPY",
-      "direction": "LONG",
-      "score": 6.5,
+      "pair": "GBP_USD",
+      "direction": "SHORT",
+      "score": 6.18,
       "verdict": "DISQUALIFIED",
       "reason": "G10_technical_score_0.33_below_0.40_minimum",
-      "size_multiplier": 1.0,
+      "size_multiplier": 0.0,
       "environment": "practice",
-      "judged_at": "2026-12-17T13:01:04.382130+00:00",
-      "entry_price": 103.686,
-      "stop_price": 102.70329,
-      "tp1_price": 105.65143,
-      "tp2_price": 107.61686,
-      "stop_pips": 98,
-      "tp1_pips": 196,
-      "atr14_pips": 32.8,
+      "judged_at": "2026-12-17T14:00:57.685918+00:00",
+      "entry_price": 1.27504,
+      "stop_price": 1.28572,
+      "tp1_price": 1.25368,
+      "tp2_price": 1.23231,
+      "stop_pips": 107,
+      "tp1_pips": 214,
+      "atr14_pips": 35.6,
       "factors": {
         "carry": {
-          "score": 1.0,
+          "score": 0.3,
           "weight": 2.5,
           "detail": {
-            "carry_pct": 4.25,
-            "carry_signal": "LONG",
-            "raw_score": 1.0
+            "carry_pct": -0.25,
+            "carry_signal": "NEUTRAL",
+            "raw_score": 0.3
           }
         },
         "momentum": {
-          "score": 0.2,
+          "score": 0.8,
           "weight": 2.0,
           "detail": {
-            "hp_signal": "LONG",
-            "signals": 1,
-            "raw_score": 0.2
+            "h4_momentum": "bearish",
+            "daily_momentum": "bearish",
+            "ma_cross": "bearish",
+            "below_ma20": true,
+            "signals": 4,
+            "raw_score": 0.8
           }
         },
         "technical": {
           "score": 0.333,
           "weight": 1.5,
           "detail": {
-            "rsi14": "ok_at_41.3",
-            "macd": "bullish",
+            "macd": "bearish",
+            "pivot": "below_pivot",
             "points": 2,
             "raw_score": 0.333
           }
@@ -655,19 +658,19 @@
           "weight": 1.0,
           "detail": {
             "session_quality": "london_ny_overlap",
-            "utc_hour": 13,
+            "utc_hour": 14,
             "raw_score": 1.0
           }
         },
         "volatility": {
-          "score": 0.55,
+          "score": 0.7,
           "weight": 1.5,
           "detail": {
-            "spread_pips": 2.4,
+            "spread_pips": 1.6,
             "spread_ok": true,
-            "atr_pips": 32.8,
-            "atr_regime": "quiet_ok",
-            "raw_score": 0.55
+            "atr_pips": 35.6,
+            "atr_regime": "borderline",
+            "raw_score": 0.7
           }
         },
         "risk_reward": {
@@ -675,8 +678,8 @@
           "weight": 1.5,
           "detail": {
             "rr_ratio": 2.0,
-            "stop_pips": 98,
-            "tp1_pips": 196,
+            "stop_pips": 107,
+            "tp1_pips": 214,
             "raw_score": 0.85
           }
         }
@@ -690,19 +693,19 @@
     {
       "pair": "AUD_USD",
       "direction": "SHORT",
-      "score": 6.2,
+      "score": 6.18,
       "verdict": "SKIP",
-      "reason": "score_6.2_below_gate_7.5",
+      "reason": "score_6.18_below_gate_7.5",
       "size_multiplier": 0.0,
       "environment": "practice",
-      "judged_at": "2026-12-17T13:01:04.381701+00:00",
-      "entry_price": 0.64346,
-      "stop_price": 0.64967,
-      "tp1_price": 0.63104,
-      "tp2_price": 0.61863,
-      "stop_pips": 62,
-      "tp1_pips": 124,
-      "atr14_pips": 20.7,
+      "judged_at": "2026-12-17T14:00:57.686172+00:00",
+      "entry_price": 0.6426,
+      "stop_price": 0.64899,
+      "tp1_price": 0.62981,
+      "tp2_price": 0.61702,
+      "stop_pips": 64,
+      "tp1_pips": 128,
+      "atr14_pips": 21.3,
       "factors": {
         "carry": {
           "score": 0.2,
@@ -726,15 +729,14 @@
           }
         },
         "technical": {
-          "score": 0.667,
+          "score": 0.5,
           "weight": 1.5,
           "detail": {
-            "rsi14": "ok_at_41.0",
-            "rsi2": "overbought_70.6",
-            "ibs": "overbought_0.864",
+            "rsi14": "ok_at_39.9",
+            "rsi2": "overbought_100",
             "pivot": "below_pivot",
-            "points": 4,
-            "raw_score": 0.667
+            "points": 3,
+            "raw_score": 0.5
           }
         },
         "session": {
@@ -742,19 +744,19 @@
           "weight": 1.0,
           "detail": {
             "session_quality": "london_ny_overlap",
-            "utc_hour": 13,
+            "utc_hour": 14,
             "raw_score": 1.0
           }
         },
         "volatility": {
-          "score": 0.55,
+          "score": 0.7,
           "weight": 1.5,
           "detail": {
             "spread_pips": 1.0,
             "spread_ok": true,
-            "atr_pips": 20.7,
-            "atr_regime": "quiet_ok",
-            "raw_score": 0.55
+            "atr_pips": 21.3,
+            "atr_regime": "borderline",
+            "raw_score": 0.7
           }
         },
         "risk_reward": {
@@ -762,8 +764,8 @@
           "weight": 1.5,
           "detail": {
             "rr_ratio": 2.0,
-            "stop_pips": 62,
-            "tp1_pips": 124,
+            "stop_pips": 64,
+            "tp1_pips": 128,
             "raw_score": 0.85
           }
         }
