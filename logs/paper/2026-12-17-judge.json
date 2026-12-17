@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-17T16:02:37.942431-05:00",
+  "timestamp": "2026-12-17T17:02:18.878327-05:00",
   "date": "2026-12-17",
   "approved": [],
   "held": [
@@ -15,10 +15,7 @@
     "ARGX",
     "IBM",
     "BB",
-    "ANET",
-    "MGNI",
-    "ZETA",
-    "IBB",
+    "BHC",
     "CSCO",
     "PCG"
   ],
@@ -480,84 +477,21 @@
       },
       "_gate_used": 7.0
     },
-    "ANET": {
-      "symbol": "ANET",
+    "BHC": {
+      "symbol": "BHC",
       "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 78 is above 60 \u2014 overbought, wait for a pullback",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 78 is above 60 \u2014 overbought, wait for a pullback"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "MGNI": {
-      "symbol": "MGNI",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 84 is above 60 \u2014 overbought, wait for a pullback",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 84 is above 60 \u2014 overbought, wait for a pullback"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "ZETA": {
-      "symbol": "ZETA",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 64 is above 60 \u2014 overbought, wait for a pullback",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 64 is above 60 \u2014 overbought, wait for a pullback"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "IBB": {
-      "symbol": "IBB",
-      "recommendation": "VETO",
-      "score": 5.25,
+      "score": 5.27,
       "approval_gate": 8.5,
       "is_discovery": true,
-      "rationale": "Discovery quality veto: scored 0.0/2.5 on quality (minimum 0.5). Market cap unavailable \u2014 capped at 0 for discovery stock; Zero analyst buy coverage on a discovery stock",
+      "rationale": "Discovery quality veto: scored 0.25/2.5 on quality (minimum 0.5). Mid-cap $3.2B; Unprofitable \u2014 burning cash; Zero analyst buy coverage on a discovery stock",
       "criteria": {
         "technical": {
-          "score": 2.0,
-          "note": "STRONG_BUY \u2014 MA20 $218.81 > MA50 $213.84, price $221.78 above both [capped 3.0\u21922.0 at weight 2.0]"
+          "score": 1.5,
+          "note": "WEAK_BUY \u2014 MA20 $8.67 > MA50 $7.85, price between MAs"
         },
         "news": {
-          "score": 1.0,
-          "note": "No recent news \u2014 neutral"
+          "score": 1.27,
+          "note": "POSITIVE \u2014 2 bullish signals in recent headlines [capped 2.0\u21921.275 at weight 1.275]"
         },
         "macro": {
           "score": 0.0,
@@ -572,8 +506,8 @@
           "note": "Elevated volatility (VIXY rising) \u2014 reduce size per Citadel rule"
         },
         "quality": {
-          "score": 0.0,
-          "note": "Market cap unavailable \u2014 capped at 0 for discovery stock; Zero analyst buy coverage on a discovery stock",
+          "score": 0.25,
+          "note": "Mid-cap $3.2B; Unprofitable \u2014 burning cash; Zero analyst buy coverage on a discovery stock",
           "veto": true
         }
       },
