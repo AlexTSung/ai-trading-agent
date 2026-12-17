@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-17T17:02:18.878327-05:00",
+  "timestamp": "2026-12-17T18:03:06.157981-05:00",
   "date": "2026-12-17",
   "approved": [],
   "held": [
@@ -8,16 +8,19 @@
     "TGT",
     "VIXY",
     "VZ",
-    "CMCSA",
+    "NVO",
     "RKT"
   ],
   "vetoed": [
     "ARGX",
     "IBM",
+    "CMCSA",
     "BB",
-    "BHC",
+    "XBI",
+    "MRNA",
     "CSCO",
-    "PCG"
+    "PCG",
+    "CTAS"
   ],
   "scores": {
     "SPXS": {
@@ -385,9 +388,29 @@
     },
     "CMCSA": {
       "symbol": "CMCSA",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "EARNINGS VETO: upcoming-earnings language in recent news for CMCSA \u2014 auto-veto per Hard Rule 9",
+      "criteria": {
+        "earnings_veto": true
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
+    },
+    "NVO": {
+      "symbol": "NVO",
       "recommendation": "HOLD",
-      "score": 6.15,
-      "approval_gate": 8.0,
+      "score": 6.5,
+      "approval_gate": 8.5,
       "size_multiplier": 1.0,
       "macro_regime": "RISK_OFF",
       "learned_hints": {
@@ -406,25 +429,25 @@
         "band": 0.15
       },
       "vix": null,
-      "is_discovery": false,
-      "is_speculative": false,
+      "is_discovery": true,
+      "is_speculative": true,
       "avg_down_candidate": false,
       "score_breakdown": {
         "technical": "1.5/2.0",
-        "news": "0.5/1.5",
+        "news": "0.75/1.5",
         "macro": "0.0/1.0",
         "portfolio": "2.0/2.0",
         "volatility": "0.25/1.0",
-        "quality": "1.9/2.5"
+        "quality": "2.0/2.5"
       },
       "criteria": {
         "technical": {
           "score": 1.5,
-          "note": "WEAK_BUY \u2014 MA20 $25.63 > MA50 $24.12, price between MAs"
+          "note": "WEAK_BUY \u2014 MA20 $40.39 > MA50 $39.97, price between MAs"
         },
         "news": {
-          "score": 0.5,
-          "note": "MIXED/NEGATIVE \u2014 1 bearish signal(s) present"
+          "score": 0.75,
+          "note": "NEUTRAL \u2014 no strong sentiment signals | PUMP FLAG PENALTY -0.25: SOCIAL_ONLY: High social sentiment noted \u2014 Judge must confirm MA buy signal befo"
         },
         "macro": {
           "score": 0.0,
@@ -439,11 +462,11 @@
           "note": "Elevated volatility (VIXY rising) \u2014 reduce size per Citadel rule"
         },
         "quality": {
-          "score": 1.9,
-          "note": "Large-cap $91B; Profitable; 8 analyst buy ratings"
+          "score": 2.0,
+          "note": "Mega-cap $177B; Profitable"
         }
       },
-      "rationale": "Technical: WEAK_BUY \u2014 MA20 $25.63 > MA50 $24.12, price between MAs. News: MIXED/NEGATIVE \u2014 1 bearish signal(s) present. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $717.55 < MA50 $742.96. Portfolio: Strong cash reserve 74%. Volatility: Elevated volatility (VIXY rising) \u2014 reduce size per Citadel rule. Quality: Large-cap $91B; Profitable; 8 analyst buy ratings. Source: watchlist | Gate: 8.0.",
+      "rationale": "Technical: WEAK_BUY \u2014 MA20 $40.39 > MA50 $39.97, price between MAs. News: NEUTRAL \u2014 no strong sentiment signals | PUMP FLAG PENALTY -0.25: SOCIAL_ONLY: High social sentiment noted \u2014 Judge must confirm MA buy signal befo. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $717.55 < MA50 $742.96. Portfolio: Strong cash reserve 74%. Volatility: Elevated volatility (VIXY rising) \u2014 reduce size per Citadel rule. Quality: Mega-cap $177B; Profitable. Source: discovery | Gate: 8.5.",
       "universe_policy": {
         "status": "approved",
         "enforced": true,
@@ -452,9 +475,9 @@
         "would_change": null,
         "record_gate": 8.0,
         "record_label": "no closed trades",
-        "required_gate": 8.0
+        "required_gate": 8.5
       },
-      "_gate_used": 8.0
+      "_gate_used": 8.5
     },
     "BB": {
       "symbol": "BB",
@@ -477,21 +500,21 @@
       },
       "_gate_used": 7.0
     },
-    "BHC": {
-      "symbol": "BHC",
+    "XBI": {
+      "symbol": "XBI",
       "recommendation": "VETO",
-      "score": 5.27,
+      "score": 5.25,
       "approval_gate": 8.5,
       "is_discovery": true,
-      "rationale": "Discovery quality veto: scored 0.25/2.5 on quality (minimum 0.5). Mid-cap $3.2B; Unprofitable \u2014 burning cash; Zero analyst buy coverage on a discovery stock",
+      "rationale": "Discovery quality veto: scored 0.0/2.5 on quality (minimum 0.5). Market cap unavailable \u2014 capped at 0 for discovery stock; Zero analyst buy coverage on a discovery stock",
       "criteria": {
         "technical": {
-          "score": 1.5,
-          "note": "WEAK_BUY \u2014 MA20 $8.67 > MA50 $7.85, price between MAs"
+          "score": 2.0,
+          "note": "STRONG_BUY \u2014 MA20 $156.88 > MA50 $153.69, price $160.44 above both [capped 3.0\u21922.0 at weight 2.0]"
         },
         "news": {
-          "score": 1.27,
-          "note": "POSITIVE \u2014 2 bullish signals in recent headlines [capped 2.0\u21921.275 at weight 1.275]"
+          "score": 1.0,
+          "note": "No recent news \u2014 neutral"
         },
         "macro": {
           "score": 0.0,
@@ -506,8 +529,8 @@
           "note": "Elevated volatility (VIXY rising) \u2014 reduce size per Citadel rule"
         },
         "quality": {
-          "score": 0.25,
-          "note": "Mid-cap $3.2B; Unprofitable \u2014 burning cash; Zero analyst buy coverage on a discovery stock",
+          "score": 0.0,
+          "note": "Market cap unavailable \u2014 capped at 0 for discovery stock; Zero analyst buy coverage on a discovery stock",
           "veto": true
         }
       },
@@ -522,6 +545,27 @@
         "required_gate": 8.5
       },
       "_gate_used": 8.5
+    },
+    "MRNA": {
+      "symbol": "MRNA",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "CHASE VETO: price $241.81 is 3.7% above MA20 $233.25 (limit 3%) \u2014 do not chase",
+      "criteria": {
+        "chase_veto": true,
+        "note": "CHASE VETO: price $241.81 is 3.7% above MA20 $233.25 (limit 3%) \u2014 do not chase"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
     },
     "RKT": {
       "symbol": "RKT",
@@ -625,6 +669,26 @@
       "criteria": {
         "chase_veto": true,
         "note": "CHASE VETO: price $14.76 is 3.1% above MA20 $14.31 (limit 3%) \u2014 do not chase"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
+    },
+    "CTAS": {
+      "symbol": "CTAS",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "EARNINGS VETO: upcoming-earnings language in recent news for CTAS \u2014 auto-veto per Hard Rule 9",
+      "criteria": {
+        "earnings_veto": true
       },
       "universe_policy": {
         "status": "approved",
