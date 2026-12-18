@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-18T02:03:04.298679-05:00",
+  "timestamp": "2026-12-18T03:03:10.919905-05:00",
   "date": "2026-12-18",
   "approved": [],
   "held": [
@@ -8,7 +8,7 @@
     "TGT",
     "VIXY",
     "VZ",
-    "U",
+    "TGTX",
     "NVO",
     "RKT"
   ],
@@ -17,10 +17,11 @@
     "IBM",
     "CMCSA",
     "BB",
-    "COHR",
+    "VKTX",
+    "ZETA",
+    "MRNA",
     "CSCO",
-    "PCG",
-    "ALPS"
+    "PCG"
   ],
   "scores": {
     "SPXS": {
@@ -406,52 +407,10 @@
       },
       "_gate_used": 7.0
     },
-    "BB": {
-      "symbol": "BB",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 76 is above 60 \u2014 overbought, wait for a pullback",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 76 is above 60 \u2014 overbought, wait for a pullback"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "COHR": {
-      "symbol": "COHR",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 69 is above 60 \u2014 overbought, wait for a pullback",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 69 is above 60 \u2014 overbought, wait for a pullback"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "U": {
-      "symbol": "U",
+    "TGTX": {
+      "symbol": "TGTX",
       "recommendation": "HOLD",
-      "score": 6.25,
+      "score": 5.65,
       "approval_gate": 8.5,
       "size_multiplier": 1.0,
       "macro_regime": "RISK_OFF",
@@ -480,12 +439,12 @@
         "macro": "0.0/1.0",
         "portfolio": "2.0/2.0",
         "volatility": "0.25/1.0",
-        "quality": "1.5/2.5"
+        "quality": "0.9/2.5"
       },
       "criteria": {
         "technical": {
           "score": 1.5,
-          "note": "WEAK_BUY \u2014 MA20 $49.88 > MA50 $46.73, price between MAs"
+          "note": "WEAK_BUY \u2014 MA20 $66.95 > MA50 $61.85, price between MAs"
         },
         "news": {
           "score": 1.0,
@@ -504,11 +463,11 @@
           "note": "Elevated volatility (VIXY rising) \u2014 reduce size per Citadel rule"
         },
         "quality": {
-          "score": 1.5,
-          "note": "Large-cap $21B; Unprofitable \u2014 burning cash; 20 analyst buy ratings \u2014 strong institutional coverage"
+          "score": 0.9,
+          "note": "Mid-cap $9.9B; Profitable; 5 analyst buy ratings; Short float 27.24% \u2014 heavily shorted, risk of squeeze or continued decline"
         }
       },
-      "rationale": "Technical: WEAK_BUY \u2014 MA20 $49.88 > MA50 $46.73, price between MAs. News: NEUTRAL \u2014 no strong sentiment signals. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $717.55 < MA50 $742.96. Portfolio: Strong cash reserve 74%. Volatility: Elevated volatility (VIXY rising) \u2014 reduce size per Citadel rule. Quality: Large-cap $21B; Unprofitable \u2014 burning cash; 20 analyst buy ratings \u2014 strong institutional coverage. Source: discovery | Gate: 8.5.",
+      "rationale": "Technical: WEAK_BUY \u2014 MA20 $66.95 > MA50 $61.85, price between MAs. News: NEUTRAL \u2014 no strong sentiment signals. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $717.55 < MA50 $742.96. Portfolio: Strong cash reserve 74%. Volatility: Elevated volatility (VIXY rising) \u2014 reduce size per Citadel rule. Quality: Mid-cap $9.9B; Profitable; 5 analyst buy ratings; Short float 27.24% \u2014 heavily shorted, risk of squeeze or continued decline. Source: discovery | Gate: 8.5.",
       "universe_policy": {
         "status": "approved",
         "enforced": true,
@@ -520,6 +479,48 @@
         "required_gate": 8.5
       },
       "_gate_used": 8.5
+    },
+    "BB": {
+      "symbol": "BB",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "CHASE VETO: RSI(14) 76 is above 60 \u2014 overbought, wait for a pullback",
+      "criteria": {
+        "chase_veto": true,
+        "note": "CHASE VETO: RSI(14) 76 is above 60 \u2014 overbought, wait for a pullback"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
+    },
+    "VKTX": {
+      "symbol": "VKTX",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "CHASE VETO: RSI(14) 69 is above 60 \u2014 overbought, wait for a pullback",
+      "criteria": {
+        "chase_veto": true,
+        "note": "CHASE VETO: RSI(14) 69 is above 60 \u2014 overbought, wait for a pullback"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
     },
     "NVO": {
       "symbol": "NVO",
@@ -593,6 +594,48 @@
         "required_gate": 8.5
       },
       "_gate_used": 8.5
+    },
+    "ZETA": {
+      "symbol": "ZETA",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "CHASE VETO: RSI(14) 64 is above 60 \u2014 overbought, wait for a pullback",
+      "criteria": {
+        "chase_veto": true,
+        "note": "CHASE VETO: RSI(14) 64 is above 60 \u2014 overbought, wait for a pullback"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
+    },
+    "MRNA": {
+      "symbol": "MRNA",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "CHASE VETO: price $241.81 is 3.7% above MA20 $233.25 (limit 3%) \u2014 do not chase",
+      "criteria": {
+        "chase_veto": true,
+        "note": "CHASE VETO: price $241.81 is 3.7% above MA20 $233.25 (limit 3%) \u2014 do not chase"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
     },
     "RKT": {
       "symbol": "RKT",
@@ -696,27 +739,6 @@
       "criteria": {
         "chase_veto": true,
         "note": "CHASE VETO: price $14.76 is 3.1% above MA20 $14.31 (limit 3%) \u2014 do not chase"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "ALPS": {
-      "symbol": "ALPS",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 64 is above 60 \u2014 overbought, wait for a pullback",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 64 is above 60 \u2014 overbought, wait for a pullback"
       },
       "universe_policy": {
         "status": "approved",
