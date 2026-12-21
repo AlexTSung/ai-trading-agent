@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-21T07:02:59.538840-05:00",
+  "timestamp": "2026-12-21T08:02:59.770142-05:00",
   "date": "2026-12-21",
   "approved": [],
   "held": [
@@ -13,7 +13,9 @@
     "IBM",
     "VZ",
     "CMCSA",
-    "TGTX",
+    "U",
+    "VKTX",
+    "PANW",
     "ROIV",
     "LAES",
     "MOS",
@@ -21,7 +23,7 @@
     "RKT",
     "NCLH",
     "PCG",
-    "MIAX"
+    "MSI"
   ],
   "scores": {
     "TSLA": {
@@ -316,14 +318,56 @@
       },
       "_gate_used": 7.0
     },
-    "TGTX": {
-      "symbol": "TGTX",
+    "U": {
+      "symbol": "U",
       "recommendation": "VETO",
       "score": 0.0,
       "rationale": "HOLIDAY_WEEK: Christmas this week \u2014 no speculative trades in low-liquidity weeks",
       "criteria": {
         "holiday_veto": true,
         "holiday": "Christmas"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
+    },
+    "VKTX": {
+      "symbol": "VKTX",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "CHASE VETO: RSI(14) 64 is above 60 \u2014 overbought, wait for a pullback",
+      "criteria": {
+        "chase_veto": true,
+        "note": "CHASE VETO: RSI(14) 64 is above 60 \u2014 overbought, wait for a pullback"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
+    },
+    "PANW": {
+      "symbol": "PANW",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "CHASE VETO: RSI(14) 71 is above 60 \u2014 overbought, wait for a pullback",
+      "criteria": {
+        "chase_veto": true,
+        "note": "CHASE VETO: RSI(14) 71 is above 60 \u2014 overbought, wait for a pullback"
       },
       "universe_policy": {
         "status": "approved",
@@ -484,8 +528,8 @@
       },
       "_gate_used": 7.0
     },
-    "MIAX": {
-      "symbol": "MIAX",
+    "MSI": {
+      "symbol": "MSI",
       "recommendation": "VETO",
       "score": 0.0,
       "rationale": "HOLIDAY_WEEK: Christmas this week \u2014 no speculative trades in low-liquidity weeks",
