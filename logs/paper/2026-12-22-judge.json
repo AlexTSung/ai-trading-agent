@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-22T04:01:17.351489-05:00",
+  "timestamp": "2026-12-22T05:01:17.324957-05:00",
   "date": "2026-12-22",
   "approved": [],
   "held": [
@@ -11,15 +11,15 @@
     "IBM",
     "VZ",
     "CMCSA",
-    "WEN",
-    "BB",
-    "S",
+    "U",
     "MYND",
     "RKT",
     "PCG",
     "CSCO",
     "CPRT",
-    "III"
+    "ADGM",
+    "IA",
+    "RLX"
   ],
   "scores": {
     "TSLA": {
@@ -211,56 +211,14 @@
       },
       "_gate_used": 7.0
     },
-    "WEN": {
-      "symbol": "WEN",
+    "U": {
+      "symbol": "U",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "CHASE VETO: price $9.71 is 4.1% above MA20 $9.32 (limit 3%) \u2014 do not chase",
+      "rationale": "CHASE VETO: price $54.09 is 7.1% above MA20 $50.51 (limit 3%) \u2014 do not chase",
       "criteria": {
         "chase_veto": true,
-        "note": "CHASE VETO: price $9.71 is 4.1% above MA20 $9.32 (limit 3%) \u2014 do not chase"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "BB": {
-      "symbol": "BB",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 79 is above 60 \u2014 overbought, wait for a pullback",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 79 is above 60 \u2014 overbought, wait for a pullback"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "S": {
-      "symbol": "S",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 76 is above 60 \u2014 overbought, wait for a pullback",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 76 is above 60 \u2014 overbought, wait for a pullback"
+        "note": "CHASE VETO: price $54.09 is 7.1% above MA20 $50.51 (limit 3%) \u2014 do not chase"
       },
       "universe_policy": {
         "status": "approved",
@@ -379,8 +337,50 @@
       },
       "_gate_used": 7.0
     },
-    "III": {
-      "symbol": "III",
+    "ADGM": {
+      "symbol": "ADGM",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "HOLIDAY_WEEK: Christmas this week \u2014 no speculative trades in low-liquidity weeks",
+      "criteria": {
+        "holiday_veto": true,
+        "holiday": "Christmas"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
+    },
+    "IA": {
+      "symbol": "IA",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "CHASE VETO: RSI(14) 81 is above 60 \u2014 overbought, wait for a pullback",
+      "criteria": {
+        "chase_veto": true,
+        "note": "CHASE VETO: RSI(14) 81 is above 60 \u2014 overbought, wait for a pullback"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
+    },
+    "RLX": {
+      "symbol": "RLX",
       "recommendation": "VETO",
       "score": 0.0,
       "rationale": "HOLIDAY_WEEK: Christmas this week \u2014 no speculative trades in low-liquidity weeks",
