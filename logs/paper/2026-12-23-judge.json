@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-23T03:02:29.445251-05:00",
+  "timestamp": "2026-12-23T04:01:52.985473-05:00",
   "date": "2026-12-23",
   "approved": [],
   "held": [
@@ -14,9 +14,8 @@
     "VZ",
     "CMCSA",
     "RKLB",
-    "NUAI",
-    "WEN",
-    "DIS",
+    "COHR",
+    "KLAR",
     "NDAQ",
     "PMAX",
     "RKT",
@@ -381,28 +380,8 @@
       },
       "_gate_used": 7.0
     },
-    "NUAI": {
-      "symbol": "NUAI",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "EARNINGS VETO: upcoming-earnings language in recent news for NUAI \u2014 auto-veto per Hard Rule 9",
-      "criteria": {
-        "earnings_veto": true
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "WEN": {
-      "symbol": "WEN",
+    "COHR": {
+      "symbol": "COHR",
       "recommendation": "VETO",
       "score": 0.0,
       "rationale": "HOLIDAY_WEEK: Christmas this week \u2014 no speculative trades in low-liquidity weeks",
@@ -422,14 +401,14 @@
       },
       "_gate_used": 7.0
     },
-    "DIS": {
-      "symbol": "DIS",
+    "KLAR": {
+      "symbol": "KLAR",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "HOLIDAY_WEEK: Christmas this week \u2014 no speculative trades in low-liquidity weeks",
+      "rationale": "CHASE VETO: price $15.12 is 3.9% above MA20 $14.55 (limit 3%) \u2014 do not chase",
       "criteria": {
-        "holiday_veto": true,
-        "holiday": "Christmas"
+        "chase_veto": true,
+        "note": "CHASE VETO: price $15.12 is 3.9% above MA20 $14.55 (limit 3%) \u2014 do not chase"
       },
       "universe_policy": {
         "status": "approved",
