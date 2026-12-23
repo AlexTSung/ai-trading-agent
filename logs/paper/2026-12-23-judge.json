@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-23T07:01:43.529162-05:00",
+  "timestamp": "2026-12-23T08:01:30.661294-05:00",
   "date": "2026-12-23",
   "approved": [],
   "held": [
@@ -14,15 +14,13 @@
     "VZ",
     "CMCSA",
     "RKLB",
-    "NUAI",
+    "MGNI",
     "PMAX",
     "RKT",
     "PCG",
     "HPQ",
     "CPRT",
-    "NCLH",
-    "PLUS",
-    "REIT"
+    "NCLH"
   ],
   "scores": {
     "AMZN": {
@@ -49,7 +47,7 @@
     "TSLA": {
       "symbol": "TSLA",
       "recommendation": "HOLD",
-      "score": 8.62,
+      "score": 7.85,
       "approval_gate": 8.0,
       "size_multiplier": 1.0,
       "macro_regime": "RISK_OFF",
@@ -74,7 +72,7 @@
       "avg_down_candidate": false,
       "score_breakdown": {
         "technical": "2.0/2.0",
-        "news": "1.27/1.5",
+        "news": "0.5/1.5",
         "macro": "0.0/1.0",
         "portfolio": "2.0/2.0",
         "volatility": "1.0/1.0",
@@ -86,8 +84,8 @@
           "note": "STRONG_BUY \u2014 MA20 $384.36 > MA50 $382.07, price $392.13 above both [capped 3.0\u21922.0 at weight 2.0]"
         },
         "news": {
-          "score": 1.27,
-          "note": "POSITIVE \u2014 2 bullish signals in recent headlines [capped 2.0\u21921.275 at weight 1.275]"
+          "score": 0.5,
+          "note": "MIXED/NEGATIVE \u2014 1 bearish signal(s) present"
         },
         "macro": {
           "score": 0.0,
@@ -106,7 +104,7 @@
           "note": "Mega-cap $1550B; Profitable; 15 analyst buy ratings"
         }
       },
-      "rationale": "Technical: STRONG_BUY \u2014 MA20 $384.36 > MA50 $382.07, price $392.13 above both [capped 3.0\u21922.0 at weight 2.0]. News: POSITIVE \u2014 2 bullish signals in recent headlines [capped 2.0\u21921.275 at weight 1.275]. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $720.48 < MA50 $740.10. Portfolio: Strong cash reserve 74%. Volatility: VIX 17.0 \u2014 calm tape, favorable entry (NORMAL) [capped 1.5\u21921.0 at weight 1.0]. Quality: Mega-cap $1550B; Profitable; 15 analyst buy ratings. Source: watchlist | Gate: 8.0. UNIVERSE: research-only: outside the core universe.",
+      "rationale": "Technical: STRONG_BUY \u2014 MA20 $384.36 > MA50 $382.07, price $392.13 above both [capped 3.0\u21922.0 at weight 2.0]. News: MIXED/NEGATIVE \u2014 1 bearish signal(s) present. Macro: RISK-OFF \u2014 SPY STRONG_SELL and MA20 $720.48 < MA50 $740.10. Portfolio: Strong cash reserve 74%. Volatility: VIX 17.0 \u2014 calm tape, favorable entry (NORMAL) [capped 1.5\u21921.0 at weight 1.0]. Quality: Mega-cap $1550B; Profitable; 15 analyst buy ratings. Source: watchlist | Gate: 8.0.",
       "universe_policy": {
         "status": "approved",
         "enforced": true,
@@ -123,7 +121,7 @@
           "avg_judge_winners": null,
           "avg_judge_losers": null
         },
-        "would_change": "APPROVE -> HOLD (research-only: outside the core universe)",
+        "would_change": null,
         "record_gate": 7.5,
         "record_label": "thin record (1 closed)",
         "required_gate": 8.0
@@ -379,13 +377,14 @@
       },
       "_gate_used": 7.0
     },
-    "NUAI": {
-      "symbol": "NUAI",
+    "MGNI": {
+      "symbol": "MGNI",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "EARNINGS VETO: upcoming-earnings language in recent news for NUAI \u2014 auto-veto per Hard Rule 9",
+      "rationale": "CHASE VETO: RSI(14) 71 is above 60 \u2014 overbought, wait for a pullback",
       "criteria": {
-        "earnings_veto": true
+        "chase_veto": true,
+        "note": "CHASE VETO: RSI(14) 71 is above 60 \u2014 overbought, wait for a pullback"
       },
       "universe_policy": {
         "status": "approved",
@@ -524,59 +523,11 @@
         "required_gate": 8.0
       },
       "_gate_used": 7.0
-    },
-    "PLUS": {
-      "symbol": "PLUS",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "HOLIDAY_WEEK: Christmas this week \u2014 no speculative trades in low-liquidity weeks",
-      "criteria": {
-        "holiday_veto": true,
-        "holiday": "Christmas"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "REIT": {
-      "symbol": "REIT",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "HOLIDAY_WEEK: Christmas this week \u2014 no speculative trades in low-liquidity weeks",
-      "criteria": {
-        "holiday_veto": true,
-        "holiday": "Christmas"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
     }
   },
   "universe": {
     "status": "approved",
     "enforced": true,
-    "changes": [
-      {
-        "symbol": "TSLA",
-        "score": 8.62,
-        "change": "APPROVE -> HOLD (research-only: outside the core universe)"
-      }
-    ]
+    "changes": []
   }
 }
