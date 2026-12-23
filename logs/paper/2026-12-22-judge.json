@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-22T21:01:48.409089-05:00",
+  "timestamp": "2026-12-22T22:02:00.869531-05:00",
   "date": "2026-12-22",
   "approved": [],
   "held": [
@@ -21,8 +21,9 @@
     "HPQ",
     "CPRT",
     "NCLH",
-    "IA",
-    "BARK"
+    "LIND",
+    "KNTK",
+    "EROK"
   ],
   "scores": {
     "AMZN": {
@@ -526,14 +527,14 @@
       },
       "_gate_used": 7.0
     },
-    "IA": {
-      "symbol": "IA",
+    "LIND": {
+      "symbol": "LIND",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 83 is above 60 \u2014 overbought, wait for a pullback",
+      "rationale": "HOLIDAY_WEEK: Christmas this week \u2014 no speculative trades in low-liquidity weeks",
       "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 83 is above 60 \u2014 overbought, wait for a pullback"
+        "holiday_veto": true,
+        "holiday": "Christmas"
       },
       "universe_policy": {
         "status": "approved",
@@ -547,13 +548,35 @@
       },
       "_gate_used": 7.0
     },
-    "BARK": {
-      "symbol": "BARK",
+    "KNTK": {
+      "symbol": "KNTK",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "EARNINGS VETO: upcoming-earnings language in recent news for BARK \u2014 auto-veto per Hard Rule 9",
+      "rationale": "HOLIDAY_WEEK: Christmas this week \u2014 no speculative trades in low-liquidity weeks",
       "criteria": {
-        "earnings_veto": true
+        "holiday_veto": true,
+        "holiday": "Christmas"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
+    },
+    "EROK": {
+      "symbol": "EROK",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "CHASE VETO: price $23.04 is 3.9% above MA20 $22.17 (limit 3%) \u2014 do not chase",
+      "criteria": {
+        "chase_veto": true,
+        "note": "CHASE VETO: price $23.04 is 3.9% above MA20 $22.17 (limit 3%) \u2014 do not chase"
       },
       "universe_policy": {
         "status": "approved",
