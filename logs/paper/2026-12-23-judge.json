@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-23T16:02:31.917613-05:00",
+  "timestamp": "2026-12-23T16:54:37.988467-05:00",
   "date": "2026-12-23",
   "approved": [],
   "held": [
@@ -14,19 +14,17 @@
     "CMCSA",
     "RKLB",
     "DIS",
-    "DFTX",
+    "CSCO",
     "SPCX",
-    "EHGO",
     "RKT",
     "PCG",
     "HPQ",
-    "CSCO",
     "CPRT",
     "MOS",
     "KMI",
     "FTAI",
     "UAE",
-    "IA"
+    "SN"
   ],
   "scores": {
     "AMZN": {
@@ -333,14 +331,14 @@
       },
       "_gate_used": 7.0
     },
-    "DFTX": {
-      "symbol": "DFTX",
+    "CSCO": {
+      "symbol": "CSCO",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "CHASE VETO: price $35.27 is 5.3% above MA20 $33.50 (limit 3%) \u2014 do not chase",
+      "rationale": "CHASE VETO: RSI(14) 82 is above 60 \u2014 overbought, wait for a pullback",
       "criteria": {
         "chase_veto": true,
-        "note": "CHASE VETO: price $35.27 is 5.3% above MA20 $33.50 (limit 3%) \u2014 do not chase"
+        "note": "CHASE VETO: RSI(14) 82 is above 60 \u2014 overbought, wait for a pullback"
       },
       "universe_policy": {
         "status": "approved",
@@ -362,27 +360,6 @@
       "criteria": {
         "chase_veto": true,
         "note": "CHASE VETO: RSI(14) 67 is above 60 \u2014 overbought, wait for a pullback"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "EHGO": {
-      "symbol": "EHGO",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: price $2.87 is 46.5% above MA20 $1.96 (limit 3%) \u2014 do not chase",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: price $2.87 is 46.5% above MA20 $1.96 (limit 3%) \u2014 do not chase"
       },
       "universe_policy": {
         "status": "approved",
@@ -446,27 +423,6 @@
       "criteria": {
         "chase_veto": true,
         "note": "CHASE VETO: price $32.03 is 5.4% above MA20 $30.38 (limit 3%) \u2014 do not chase"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "CSCO": {
-      "symbol": "CSCO",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 82 is above 60 \u2014 overbought, wait for a pullback",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 82 is above 60 \u2014 overbought, wait for a pullback"
       },
       "universe_policy": {
         "status": "approved",
@@ -585,14 +541,14 @@
       },
       "_gate_used": 7.0
     },
-    "IA": {
-      "symbol": "IA",
+    "SN": {
+      "symbol": "SN",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 69 is above 60 \u2014 overbought, wait for a pullback",
+      "rationale": "HOLIDAY_WEEK: Christmas this week \u2014 no speculative trades in low-liquidity weeks",
       "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 69 is above 60 \u2014 overbought, wait for a pullback"
+        "holiday_veto": true,
+        "holiday": "Christmas"
       },
       "universe_policy": {
         "status": "approved",
