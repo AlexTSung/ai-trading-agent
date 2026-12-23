@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-23T06:01:59.969194-05:00",
+  "timestamp": "2026-12-23T07:01:43.529162-05:00",
   "date": "2026-12-23",
   "approved": [],
   "held": [
@@ -14,15 +14,15 @@
     "VZ",
     "CMCSA",
     "RKLB",
-    "MRNA",
-    "KODK",
+    "NUAI",
     "PMAX",
     "RKT",
     "PCG",
     "HPQ",
     "CPRT",
     "NCLH",
-    "WYY"
+    "PLUS",
+    "REIT"
   ],
   "scores": {
     "AMZN": {
@@ -379,35 +379,13 @@
       },
       "_gate_used": 7.0
     },
-    "MRNA": {
-      "symbol": "MRNA",
+    "NUAI": {
+      "symbol": "NUAI",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "CHASE VETO: price $249.24 is 4.0% above MA20 $239.71 (limit 3%) \u2014 do not chase",
+      "rationale": "EARNINGS VETO: upcoming-earnings language in recent news for NUAI \u2014 auto-veto per Hard Rule 9",
       "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: price $249.24 is 4.0% above MA20 $239.71 (limit 3%) \u2014 do not chase"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "KODK": {
-      "symbol": "KODK",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 78 is above 60 \u2014 overbought, wait for a pullback",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 78 is above 60 \u2014 overbought, wait for a pullback"
+        "earnings_veto": true
       },
       "universe_policy": {
         "status": "approved",
@@ -547,13 +525,35 @@
       },
       "_gate_used": 7.0
     },
-    "WYY": {
-      "symbol": "WYY",
+    "PLUS": {
+      "symbol": "PLUS",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "EARNINGS VETO: upcoming-earnings language in recent news for WYY \u2014 auto-veto per Hard Rule 9",
+      "rationale": "HOLIDAY_WEEK: Christmas this week \u2014 no speculative trades in low-liquidity weeks",
       "criteria": {
-        "earnings_veto": true
+        "holiday_veto": true,
+        "holiday": "Christmas"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
+    },
+    "REIT": {
+      "symbol": "REIT",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "HOLIDAY_WEEK: Christmas this week \u2014 no speculative trades in low-liquidity weeks",
+      "criteria": {
+        "holiday_veto": true,
+        "holiday": "Christmas"
       },
       "universe_policy": {
         "status": "approved",
