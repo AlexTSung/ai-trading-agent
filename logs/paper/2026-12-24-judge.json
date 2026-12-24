@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-24T15:01:54.280789-05:00",
+  "timestamp": "2026-12-24T16:01:44.473150-05:00",
   "date": "2026-12-24",
   "approved": [],
   "held": [
@@ -15,15 +15,14 @@
     "CMCSA",
     "RKLB",
     "AGLT",
-    "MA",
-    "WDC",
+    "COHR",
+    "ZS",
     "RKT",
     "HPQ",
-    "LNG",
     "FT",
+    "LNG",
     "IA",
-    "LFST",
-    "FRHC"
+    "LFST"
   ],
   "scores": {
     "AMZN": {
@@ -351,14 +350,14 @@
       },
       "_gate_used": 7.0
     },
-    "MA": {
-      "symbol": "MA",
+    "COHR": {
+      "symbol": "COHR",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "CHASE VETO: price $684.94 is 3.1% above MA20 $664.09 (limit 3%) \u2014 do not chase",
+      "rationale": "HOLIDAY_WEEK: Christmas this week \u2014 no speculative trades in low-liquidity weeks",
       "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: price $684.94 is 3.1% above MA20 $664.09 (limit 3%) \u2014 do not chase"
+        "holiday_veto": true,
+        "holiday": "Christmas"
       },
       "universe_policy": {
         "status": "approved",
@@ -372,14 +371,14 @@
       },
       "_gate_used": 7.0
     },
-    "WDC": {
-      "symbol": "WDC",
+    "ZS": {
+      "symbol": "ZS",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 62 is above 60 \u2014 overbought, wait for a pullback",
+      "rationale": "CHASE VETO: price $289.69 is 6.3% above MA20 $272.64 (limit 3%) \u2014 do not chase",
       "criteria": {
         "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 62 is above 60 \u2014 overbought, wait for a pullback"
+        "note": "CHASE VETO: price $289.69 is 6.3% above MA20 $272.64 (limit 3%) \u2014 do not chase"
       },
       "universe_policy": {
         "status": "approved",
@@ -435,8 +434,8 @@
       },
       "_gate_used": 7.0
     },
-    "LNG": {
-      "symbol": "LNG",
+    "FT": {
+      "symbol": "FT",
       "recommendation": "VETO",
       "score": 0.0,
       "rationale": "HOLIDAY_WEEK: Christmas this week \u2014 no speculative trades in low-liquidity weeks",
@@ -456,8 +455,8 @@
       },
       "_gate_used": 7.0
     },
-    "FT": {
-      "symbol": "FT",
+    "LNG": {
+      "symbol": "LNG",
       "recommendation": "VETO",
       "score": 0.0,
       "rationale": "HOLIDAY_WEEK: Christmas this week \u2014 no speculative trades in low-liquidity weeks",
@@ -506,27 +505,6 @@
       "criteria": {
         "holiday_veto": true,
         "holiday": "Christmas"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "FRHC": {
-      "symbol": "FRHC",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 79 is above 60 \u2014 overbought, wait for a pullback",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 79 is above 60 \u2014 overbought, wait for a pullback"
       },
       "universe_policy": {
         "status": "approved",
