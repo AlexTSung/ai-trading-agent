@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-23T22:01:50.889598-05:00",
+  "timestamp": "2026-12-23T23:01:22.063980-05:00",
   "date": "2026-12-23",
   "approved": [],
   "held": [
@@ -23,7 +23,7 @@
     "CPRT",
     "KMI",
     "REIT",
-    "CBRS"
+    "CME"
   ],
   "scores": {
     "AMZN": {
@@ -519,14 +519,14 @@
       },
       "_gate_used": 7.0
     },
-    "CBRS": {
-      "symbol": "CBRS",
+    "CME": {
+      "symbol": "CME",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "CHASE VETO: price $130.05 is 13.9% above MA20 $114.16 (limit 3%) \u2014 do not chase",
+      "rationale": "HOLIDAY_WEEK: Christmas this week \u2014 no speculative trades in low-liquidity weeks",
       "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: price $130.05 is 13.9% above MA20 $114.16 (limit 3%) \u2014 do not chase"
+        "holiday_veto": true,
+        "holiday": "Christmas"
       },
       "universe_policy": {
         "status": "approved",
