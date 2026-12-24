@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-24T16:55:58.091029-05:00",
+  "timestamp": "2026-12-24T18:01:38.913274-05:00",
   "date": "2026-12-24",
   "approved": [],
   "held": [
@@ -14,16 +14,16 @@
     "VZ",
     "CMCSA",
     "RKLB",
-    "CAR",
-    "TMUS",
+    "CMPS",
+    "SHOP",
+    "MGNI",
+    "MA",
     "RKT",
     "HPQ",
     "UAE",
-    "FT",
-    "LNG",
     "IA",
     "LFST",
-    "UPS"
+    "GXO"
   ],
   "scores": {
     "AMZN": {
@@ -330,14 +330,14 @@
       },
       "_gate_used": 7.0
     },
-    "CAR": {
-      "symbol": "CAR",
+    "CMPS": {
+      "symbol": "CMPS",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "HOLIDAY_WEEK: Christmas this week \u2014 no speculative trades in low-liquidity weeks",
+      "rationale": "CHASE VETO: RSI(14) 67 is above 60 \u2014 overbought, wait for a pullback",
       "criteria": {
-        "holiday_veto": true,
-        "holiday": "Christmas"
+        "chase_veto": true,
+        "note": "CHASE VETO: RSI(14) 67 is above 60 \u2014 overbought, wait for a pullback"
       },
       "universe_policy": {
         "status": "approved",
@@ -351,14 +351,56 @@
       },
       "_gate_used": 7.0
     },
-    "TMUS": {
-      "symbol": "TMUS",
+    "SHOP": {
+      "symbol": "SHOP",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "CHASE VETO: price $172.84 is 4.6% above MA20 $165.31 (limit 3%) \u2014 do not chase",
+      "rationale": "CHASE VETO: RSI(14) 82 is above 60 \u2014 overbought, wait for a pullback",
       "criteria": {
         "chase_veto": true,
-        "note": "CHASE VETO: price $172.84 is 4.6% above MA20 $165.31 (limit 3%) \u2014 do not chase"
+        "note": "CHASE VETO: RSI(14) 82 is above 60 \u2014 overbought, wait for a pullback"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
+    },
+    "MGNI": {
+      "symbol": "MGNI",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "CHASE VETO: RSI(14) 71 is above 60 \u2014 overbought, wait for a pullback",
+      "criteria": {
+        "chase_veto": true,
+        "note": "CHASE VETO: RSI(14) 71 is above 60 \u2014 overbought, wait for a pullback"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
+    },
+    "MA": {
+      "symbol": "MA",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "CHASE VETO: price $684.94 is 3.1% above MA20 $664.09 (limit 3%) \u2014 do not chase",
+      "criteria": {
+        "chase_veto": true,
+        "note": "CHASE VETO: price $684.94 is 3.1% above MA20 $664.09 (limit 3%) \u2014 do not chase"
       },
       "universe_policy": {
         "status": "approved",
@@ -435,48 +477,6 @@
       },
       "_gate_used": 7.0
     },
-    "FT": {
-      "symbol": "FT",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "HOLIDAY_WEEK: Christmas this week \u2014 no speculative trades in low-liquidity weeks",
-      "criteria": {
-        "holiday_veto": true,
-        "holiday": "Christmas"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "LNG": {
-      "symbol": "LNG",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "HOLIDAY_WEEK: Christmas this week \u2014 no speculative trades in low-liquidity weeks",
-      "criteria": {
-        "holiday_veto": true,
-        "holiday": "Christmas"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
     "IA": {
       "symbol": "IA",
       "recommendation": "VETO",
@@ -519,8 +519,8 @@
       },
       "_gate_used": 7.0
     },
-    "UPS": {
-      "symbol": "UPS",
+    "GXO": {
+      "symbol": "GXO",
       "recommendation": "VETO",
       "score": 0.0,
       "rationale": "HOLIDAY_WEEK: Christmas this week \u2014 no speculative trades in low-liquidity weeks",
