@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-24T04:01:54.397809-05:00",
+  "timestamp": "2026-12-24T05:01:29.357625-05:00",
   "date": "2026-12-24",
   "approved": [],
   "held": [
@@ -13,17 +13,17 @@
     "VZ",
     "CMCSA",
     "RKLB",
-    "DIS",
     "SPCX",
-    "CCL",
+    "NDAQ",
+    "ZS",
+    "NET",
     "EHGO",
     "RKT",
     "PCG",
     "HPQ",
     "CSCO",
     "CPRT",
-    "KMI",
-    "RTX"
+    "KMI"
   ],
   "scores": {
     "AMZN": {
@@ -309,27 +309,6 @@
       },
       "_gate_used": 7.0
     },
-    "DIS": {
-      "symbol": "DIS",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 62 is above 60 \u2014 overbought, wait for a pullback",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 62 is above 60 \u2014 overbought, wait for a pullback"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
     "SPCX": {
       "symbol": "SPCX",
       "recommendation": "VETO",
@@ -351,14 +330,56 @@
       },
       "_gate_used": 7.0
     },
-    "CCL": {
-      "symbol": "CCL",
+    "NDAQ": {
+      "symbol": "NDAQ",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "CHASE VETO: price $30.41 is 3.8% above MA20 $29.31 (limit 3%) \u2014 do not chase",
+      "rationale": "HOLIDAY_WEEK: Christmas this week \u2014 no speculative trades in low-liquidity weeks",
+      "criteria": {
+        "holiday_veto": true,
+        "holiday": "Christmas"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
+    },
+    "ZS": {
+      "symbol": "ZS",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "CHASE VETO: price $287.19 is 6.5% above MA20 $269.69 (limit 3%) \u2014 do not chase",
       "criteria": {
         "chase_veto": true,
-        "note": "CHASE VETO: price $30.41 is 3.8% above MA20 $29.31 (limit 3%) \u2014 do not chase"
+        "note": "CHASE VETO: price $287.19 is 6.5% above MA20 $269.69 (limit 3%) \u2014 do not chase"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
+    },
+    "NET": {
+      "symbol": "NET",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "CHASE VETO: price $395.32 is 13.2% above MA20 $349.36 (limit 3%) \u2014 do not chase",
+      "criteria": {
+        "chase_veto": true,
+        "note": "CHASE VETO: price $395.32 is 13.2% above MA20 $349.36 (limit 3%) \u2014 do not chase"
       },
       "universe_policy": {
         "status": "approved",
@@ -506,27 +527,6 @@
       "criteria": {
         "chase_veto": true,
         "note": "CHASE VETO: price $33.58 is 3.7% above MA20 $32.39 (limit 3%) \u2014 do not chase"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "RTX": {
-      "symbol": "RTX",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: price $209.36 is 3.3% above MA20 $202.66 (limit 3%) \u2014 do not chase",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: price $209.36 is 3.3% above MA20 $202.66 (limit 3%) \u2014 do not chase"
       },
       "universe_policy": {
         "status": "approved",
