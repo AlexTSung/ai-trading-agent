@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-25T02:02:39.021904-05:00",
+  "timestamp": "2026-12-25T03:01:53.848138-05:00",
   "date": "2026-12-25",
   "approved": [],
   "held": [
@@ -14,9 +14,10 @@
     "VZ",
     "CMCSA",
     "RKLB",
-    "PLTR",
-    "CMPS",
-    "XBI",
+    "KODK",
+    "TGTX",
+    "CRWD",
+    "WMT",
     "RKT",
     "HPQ",
     "UAE"
@@ -326,14 +327,14 @@
       },
       "_gate_used": 7.0
     },
-    "PLTR": {
-      "symbol": "PLTR",
+    "KODK": {
+      "symbol": "KODK",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 76 is above 60 \u2014 overbought, wait for a pullback",
+      "rationale": "CHASE VETO: RSI(14) 80 is above 60 \u2014 overbought, wait for a pullback",
       "criteria": {
         "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 76 is above 60 \u2014 overbought, wait for a pullback"
+        "note": "CHASE VETO: RSI(14) 80 is above 60 \u2014 overbought, wait for a pullback"
       },
       "universe_policy": {
         "status": "approved",
@@ -347,14 +348,14 @@
       },
       "_gate_used": 7.0
     },
-    "CMPS": {
-      "symbol": "CMPS",
+    "TGTX": {
+      "symbol": "TGTX",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 67 is above 60 \u2014 overbought, wait for a pullback",
+      "rationale": "HOLIDAY_WEEK: Christmas this week \u2014 no speculative trades in low-liquidity weeks",
       "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 67 is above 60 \u2014 overbought, wait for a pullback"
+        "holiday_veto": true,
+        "holiday": "Christmas"
       },
       "universe_policy": {
         "status": "approved",
@@ -368,8 +369,29 @@
       },
       "_gate_used": 7.0
     },
-    "XBI": {
-      "symbol": "XBI",
+    "CRWD": {
+      "symbol": "CRWD",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "CHASE VETO: price $259.54 is 6.0% above MA20 $244.75 (limit 3%) \u2014 do not chase",
+      "criteria": {
+        "chase_veto": true,
+        "note": "CHASE VETO: price $259.54 is 6.0% above MA20 $244.75 (limit 3%) \u2014 do not chase"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
+    },
+    "WMT": {
+      "symbol": "WMT",
       "recommendation": "VETO",
       "score": 0.0,
       "rationale": "HOLIDAY_WEEK: Christmas this week \u2014 no speculative trades in low-liquidity weeks",
