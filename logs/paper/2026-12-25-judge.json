@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-25T13:02:35.902673-05:00",
+  "timestamp": "2026-12-25T14:01:32.276847-05:00",
   "date": "2026-12-25",
   "approved": [],
   "held": [
@@ -14,10 +14,11 @@
     "VZ",
     "CMCSA",
     "RKLB",
-    "GE",
-    "T",
-    "MO",
+    "FLY",
     "RKT",
+    "T",
+    "MGNI",
+    "TGTX",
     "HPQ",
     "UAE"
   ],
@@ -326,14 +327,35 @@
       },
       "_gate_used": 7.0
     },
-    "GE": {
-      "symbol": "GE",
+    "FLY": {
+      "symbol": "FLY",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 61 is above 60 \u2014 overbought, wait for a pullback",
+      "rationale": "HOLIDAY_WEEK: Christmas this week \u2014 no speculative trades in low-liquidity weeks",
       "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 61 is above 60 \u2014 overbought, wait for a pullback"
+        "holiday_veto": true,
+        "holiday": "Christmas"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
+    },
+    "RKT": {
+      "symbol": "RKT",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "HOLIDAY_WEEK: Christmas this week \u2014 no speculative trades in low-liquidity weeks",
+      "criteria": {
+        "holiday_veto": true,
+        "holiday": "Christmas"
       },
       "universe_policy": {
         "status": "approved",
@@ -368,14 +390,14 @@
       },
       "_gate_used": 7.0
     },
-    "MO": {
-      "symbol": "MO",
+    "MGNI": {
+      "symbol": "MGNI",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "HOLIDAY_WEEK: Christmas this week \u2014 no speculative trades in low-liquidity weeks",
+      "rationale": "CHASE VETO: RSI(14) 71 is above 60 \u2014 overbought, wait for a pullback",
       "criteria": {
-        "holiday_veto": true,
-        "holiday": "Christmas"
+        "chase_veto": true,
+        "note": "CHASE VETO: RSI(14) 71 is above 60 \u2014 overbought, wait for a pullback"
       },
       "universe_policy": {
         "status": "approved",
@@ -389,8 +411,8 @@
       },
       "_gate_used": 7.0
     },
-    "RKT": {
-      "symbol": "RKT",
+    "TGTX": {
+      "symbol": "TGTX",
       "recommendation": "VETO",
       "score": 0.0,
       "rationale": "HOLIDAY_WEEK: Christmas this week \u2014 no speculative trades in low-liquidity weeks",
