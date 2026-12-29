@@ -1,11 +1,11 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2026-12-29T03:01:26.422443-05:00",
+  "timestamp": "2026-12-29T04:01:28.034516-05:00",
   "date": "2026-12-29",
   "approved": [],
   "held": [
     "ARGX",
-    "DFTX",
+    "DIS",
     "RKT",
     "NCLH"
   ],
@@ -17,8 +17,8 @@
     "IBM",
     "VZ",
     "CMCSA",
-    "WEN",
-    "MLTX",
+    "SPCX",
+    "U",
     "BGL",
     "SKYD"
   ],
@@ -275,39 +275,14 @@
       },
       "_gate_used": 7.0
     },
-    "WEN": {
-      "symbol": "WEN",
+    "SPCX": {
+      "symbol": "SPCX",
       "recommendation": "VETO",
-      "score": 5.5,
-      "approval_gate": 8.5,
-      "is_discovery": true,
-      "rationale": "Discovery quality veto: scored 0.25/2.5 on quality (minimum 0.5). Small-cap $1.8B \u2014 limited institutional support; Profitable; Short float 28.23% \u2014 heavily shorted, risk of squeeze or continued decline",
+      "score": 0.0,
+      "rationale": "CHASE VETO: RSI(14) 84 is above 60 \u2014 overbought, wait for a pullback",
       "criteria": {
-        "technical": {
-          "score": 2.0,
-          "note": "STRONG_BUY \u2014 MA20 $9.52 > MA50 $8.42, price $9.60 above both [capped 3.0\u21922.0 at weight 2.0]"
-        },
-        "news": {
-          "score": 0.25,
-          "note": "MIXED/NEGATIVE \u2014 1 bearish signal(s) present | PUMP FLAG PENALTY -0.25: SOCIAL_ONLY: High social sentiment noted \u2014 Judge must confirm MA buy signal befo"
-        },
-        "macro": {
-          "score": 0.0,
-          "note": "RISK-OFF \u2014 SPY MA20 $722.91 < MA50 $737.98"
-        },
-        "portfolio": {
-          "score": 2.0,
-          "note": "Strong cash reserve 73%"
-        },
-        "volatility": {
-          "score": 1.0,
-          "note": "VIX 14.8 \u2014 calm tape, favorable entry (NORMAL) [capped 1.5\u21921.0 at weight 1.0]"
-        },
-        "quality": {
-          "score": 0.25,
-          "note": "Small-cap $1.8B \u2014 limited institutional support; Profitable; Short float 28.23% \u2014 heavily shorted, risk of squeeze or continued decline",
-          "veto": true
-        }
+        "chase_veto": true,
+        "note": "CHASE VETO: RSI(14) 84 is above 60 \u2014 overbought, wait for a pullback"
       },
       "universe_policy": {
         "status": "approved",
@@ -317,60 +292,14 @@
         "would_change": null,
         "record_gate": 8.0,
         "record_label": "no closed trades",
-        "required_gate": 8.5
+        "required_gate": 8.0
       },
-      "_gate_used": 8.5
+      "_gate_used": 7.0
     },
-    "MLTX": {
-      "symbol": "MLTX",
-      "recommendation": "VETO",
-      "score": 5.87,
-      "approval_gate": 8.5,
-      "is_discovery": true,
-      "rationale": "Discovery quality veto: scored 0.1/2.5 on quality (minimum 0.5). Small-cap $1.2B \u2014 limited institutional support; Unprofitable \u2014 burning cash; 11 analyst buy ratings; Short float 13.16% \u2014 elevated short interest",
-      "criteria": {
-        "technical": {
-          "score": 1.5,
-          "note": "WEAK_BUY \u2014 MA20 $14.40 > MA50 $12.83, price between MAs"
-        },
-        "news": {
-          "score": 1.27,
-          "note": "POSITIVE \u2014 3 bullish signals in recent headlines | PUMP FLAG PENALTY -0.25: SOCIAL_ONLY: High social sentiment noted \u2014 Judge must confirm MA buy signal befo [capped 1.75\u21921.275 at weight 1.275]"
-        },
-        "macro": {
-          "score": 0.0,
-          "note": "RISK-OFF \u2014 SPY MA20 $722.91 < MA50 $737.98"
-        },
-        "portfolio": {
-          "score": 2.0,
-          "note": "Strong cash reserve 73%"
-        },
-        "volatility": {
-          "score": 1.0,
-          "note": "VIX 14.8 \u2014 calm tape, favorable entry (NORMAL) [capped 1.5\u21921.0 at weight 1.0]"
-        },
-        "quality": {
-          "score": 0.1,
-          "note": "Small-cap $1.2B \u2014 limited institutional support; Unprofitable \u2014 burning cash; 11 analyst buy ratings; Short float 13.16% \u2014 elevated short interest",
-          "veto": true
-        }
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.5
-      },
-      "_gate_used": 8.5
-    },
-    "DFTX": {
-      "symbol": "DFTX",
+    "DIS": {
+      "symbol": "DIS",
       "recommendation": "HOLD",
-      "score": 6.87,
+      "score": 8.77,
       "approval_gate": 8.5,
       "size_multiplier": 1.0,
       "macro_regime": "RISK_OFF",
@@ -399,16 +328,16 @@
         "macro": "0.0/1.0",
         "portfolio": "2.0/2.0",
         "volatility": "1.0/1.0",
-        "quality": "0.6/2.5"
+        "quality": "2.5/2.5"
       },
       "criteria": {
         "technical": {
           "score": 2.0,
-          "note": "STRONG_BUY \u2014 MA20 $33.76 > MA50 $33.44, price $34.24 above both [capped 3.0\u21922.0 at weight 2.0]"
+          "note": "STRONG_BUY \u2014 MA20 $131.36 > MA50 $122.31, price $135.27 above both [capped 3.0\u21922.0 at weight 2.0]"
         },
         "news": {
           "score": 1.27,
-          "note": "MILDLY POSITIVE \u2014 1 bullish signal(s), no negatives [capped 1.5\u21921.275 at weight 1.275]"
+          "note": "POSITIVE \u2014 3 bullish signals in recent headlines | PUMP FLAG PENALTY -0.25: SOCIAL_ONLY: High social sentiment noted \u2014 Judge must confirm MA buy signal befo [capped 1.75\u21921.275 at weight 1.275]"
         },
         "macro": {
           "score": 0.0,
@@ -423,11 +352,32 @@
           "note": "VIX 14.8 \u2014 calm tape, favorable entry (NORMAL) [capped 1.5\u21921.0 at weight 1.0]"
         },
         "quality": {
-          "score": 0.6,
-          "note": "Mid-cap $4.7B; Unprofitable \u2014 burning cash; 14 analyst buy ratings; Short float 11.50% \u2014 elevated short interest"
+          "score": 2.5,
+          "note": "Mega-cap $231B; Profitable; 21 analyst buy ratings \u2014 strong institutional coverage"
         }
       },
-      "rationale": "Technical: STRONG_BUY \u2014 MA20 $33.76 > MA50 $33.44, price $34.24 above both [capped 3.0\u21922.0 at weight 2.0]. News: MILDLY POSITIVE \u2014 1 bullish signal(s), no negatives [capped 1.5\u21921.275 at weight 1.275]. Macro: RISK-OFF \u2014 SPY MA20 $722.91 < MA50 $737.98. Portfolio: Strong cash reserve 73%. Volatility: VIX 14.8 \u2014 calm tape, favorable entry (NORMAL) [capped 1.5\u21921.0 at weight 1.0]. Quality: Mid-cap $4.7B; Unprofitable \u2014 burning cash; 14 analyst buy ratings; Short float 11.50% \u2014 elevated short interest. Source: discovery | Gate: 8.5.",
+      "rationale": "Technical: STRONG_BUY \u2014 MA20 $131.36 > MA50 $122.31, price $135.27 above both [capped 3.0\u21922.0 at weight 2.0]. News: POSITIVE \u2014 3 bullish signals in recent headlines | PUMP FLAG PENALTY -0.25: SOCIAL_ONLY: High social sentiment noted \u2014 Judge must confirm MA buy signal befo [capped 1.75\u21921.275 at weight 1.275]. Macro: RISK-OFF \u2014 SPY MA20 $722.91 < MA50 $737.98. Portfolio: Strong cash reserve 73%. Volatility: VIX 14.8 \u2014 calm tape, favorable entry (NORMAL) [capped 1.5\u21921.0 at weight 1.0]. Quality: Mega-cap $231B; Profitable; 21 analyst buy ratings \u2014 strong institutional coverage. Source: discovery | Gate: 8.5. UNIVERSE: research-only: outside the core universe.",
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": "APPROVE -> HOLD (research-only: outside the core universe)",
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.5
+      },
+      "_gate_used": 8.5
+    },
+    "U": {
+      "symbol": "U",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "CHASE VETO: price $53.80 is 4.9% above MA20 $51.30 (limit 3%) \u2014 do not chase",
+      "criteria": {
+        "chase_veto": true,
+        "note": "CHASE VETO: price $53.80 is 4.9% above MA20 $51.30 (limit 3%) \u2014 do not chase"
+      },
       "universe_policy": {
         "status": "approved",
         "enforced": true,
@@ -436,9 +386,9 @@
         "would_change": null,
         "record_gate": 8.0,
         "record_label": "no closed trades",
-        "required_gate": 8.5
+        "required_gate": 8.0
       },
-      "_gate_used": 8.5
+      "_gate_used": 7.0
     },
     "BGL": {
       "symbol": "BGL",
@@ -632,6 +582,12 @@
   "universe": {
     "status": "approved",
     "enforced": true,
-    "changes": []
+    "changes": [
+      {
+        "symbol": "DIS",
+        "score": 8.77,
+        "change": "APPROVE -> HOLD (research-only: outside the core universe)"
+      }
+    ]
   }
 }
