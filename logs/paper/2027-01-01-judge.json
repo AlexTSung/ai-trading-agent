@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2027-01-01T12:01:21.888525-05:00",
+  "timestamp": "2027-01-01T13:02:24.972661-05:00",
   "date": "2027-01-01",
   "approved": [
     "IBM"
@@ -18,7 +18,8 @@
     "VZ",
     "CMCSA",
     "WDC",
-    "MA",
+    "CYPH",
+    "BSX",
     "STX",
     "VIVK",
     "IONQ",
@@ -30,8 +31,8 @@
     "PCG",
     "KMI",
     "BYD",
-    "MSI",
-    "MDLN"
+    "MDLN",
+    "MSI"
   ],
   "scores": {
     "AMZN": {
@@ -503,14 +504,35 @@
       },
       "_gate_used": 7.0
     },
-    "MA": {
-      "symbol": "MA",
+    "CYPH": {
+      "symbol": "CYPH",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "HOLIDAY_WEEK: New Year's Day this week \u2014 no speculative trades in low-liquidity weeks",
+      "rationale": "CHASE VETO: RSI(14) 89 is above 60 \u2014 overbought, wait for a pullback",
       "criteria": {
-        "holiday_veto": true,
-        "holiday": "New Year's Day"
+        "chase_veto": true,
+        "note": "CHASE VETO: RSI(14) 89 is above 60 \u2014 overbought, wait for a pullback"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
+    },
+    "BSX": {
+      "symbol": "BSX",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "CHASE VETO: RSI(14) 70 is above 60 \u2014 overbought, wait for a pullback",
+      "criteria": {
+        "chase_veto": true,
+        "note": "CHASE VETO: RSI(14) 70 is above 60 \u2014 overbought, wait for a pullback"
       },
       "universe_policy": {
         "status": "approved",
@@ -755,14 +777,14 @@
       },
       "_gate_used": 7.0
     },
-    "MSI": {
-      "symbol": "MSI",
+    "MDLN": {
+      "symbol": "MDLN",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 66 is above 60 \u2014 overbought, wait for a pullback",
+      "rationale": "HOLIDAY_WEEK: New Year's Day this week \u2014 no speculative trades in low-liquidity weeks",
       "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 66 is above 60 \u2014 overbought, wait for a pullback"
+        "holiday_veto": true,
+        "holiday": "New Year's Day"
       },
       "universe_policy": {
         "status": "approved",
@@ -776,14 +798,14 @@
       },
       "_gate_used": 7.0
     },
-    "MDLN": {
-      "symbol": "MDLN",
+    "MSI": {
+      "symbol": "MSI",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "HOLIDAY_WEEK: New Year's Day this week \u2014 no speculative trades in low-liquidity weeks",
+      "rationale": "CHASE VETO: RSI(14) 66 is above 60 \u2014 overbought, wait for a pullback",
       "criteria": {
-        "holiday_veto": true,
-        "holiday": "New Year's Day"
+        "chase_veto": true,
+        "note": "CHASE VETO: RSI(14) 66 is above 60 \u2014 overbought, wait for a pullback"
       },
       "universe_policy": {
         "status": "approved",
