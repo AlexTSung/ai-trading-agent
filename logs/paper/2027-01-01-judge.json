@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2027-01-01T15:02:24.975591-05:00",
+  "timestamp": "2027-01-01T16:02:16.825013-05:00",
   "date": "2027-01-01",
   "approved": [
     "IBM"
@@ -17,10 +17,8 @@
     "DT",
     "VZ",
     "CMCSA",
-    "FSLY",
+    "ZS",
     "IBB",
-    "ZETA",
-    "RTX",
     "VIVK",
     "IONQ",
     "SPDN",
@@ -31,7 +29,8 @@
     "PCG",
     "KMI",
     "BYD",
-    "MSI"
+    "MSI",
+    "MDLN"
   ],
   "scores": {
     "AMZN": {
@@ -482,14 +481,14 @@
       },
       "_gate_used": 7.0
     },
-    "FSLY": {
-      "symbol": "FSLY",
+    "ZS": {
+      "symbol": "ZS",
       "recommendation": "VETO",
       "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 68 is above 60 \u2014 overbought, wait for a pullback",
+      "rationale": "CHASE VETO: RSI(14) 78 is above 60 \u2014 overbought, wait for a pullback",
       "criteria": {
         "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 68 is above 60 \u2014 overbought, wait for a pullback"
+        "note": "CHASE VETO: RSI(14) 78 is above 60 \u2014 overbought, wait for a pullback"
       },
       "universe_policy": {
         "status": "approved",
@@ -505,48 +504,6 @@
     },
     "IBB": {
       "symbol": "IBB",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "HOLIDAY_WEEK: New Year's Day this week \u2014 no speculative trades in low-liquidity weeks",
-      "criteria": {
-        "holiday_veto": true,
-        "holiday": "New Year's Day"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "ZETA": {
-      "symbol": "ZETA",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "CHASE VETO: RSI(14) 61 is above 60 \u2014 overbought, wait for a pullback",
-      "criteria": {
-        "chase_veto": true,
-        "note": "CHASE VETO: RSI(14) 61 is above 60 \u2014 overbought, wait for a pullback"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "RTX": {
-      "symbol": "RTX",
       "recommendation": "VETO",
       "score": 0.0,
       "rationale": "HOLIDAY_WEEK: New Year's Day this week \u2014 no speculative trades in low-liquidity weeks",
@@ -784,6 +741,27 @@
       "criteria": {
         "chase_veto": true,
         "note": "CHASE VETO: RSI(14) 66 is above 60 \u2014 overbought, wait for a pullback"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
+    },
+    "MDLN": {
+      "symbol": "MDLN",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "HOLIDAY_WEEK: New Year's Day this week \u2014 no speculative trades in low-liquidity weeks",
+      "criteria": {
+        "holiday_veto": true,
+        "holiday": "New Year's Day"
       },
       "universe_policy": {
         "status": "approved",
