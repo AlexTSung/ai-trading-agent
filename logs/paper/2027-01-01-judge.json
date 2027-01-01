@@ -1,6 +1,6 @@
 {
   "agent_version": "6.2.0",
-  "timestamp": "2027-01-01T17:01:45.156101-05:00",
+  "timestamp": "2027-01-01T18:01:37.891727-05:00",
   "date": "2027-01-01",
   "approved": [
     "IBM"
@@ -17,6 +17,7 @@
     "DT",
     "VZ",
     "CMCSA",
+    "TGTX",
     "VIVK",
     "IONQ",
     "SPDN",
@@ -27,8 +28,7 @@
     "PCG",
     "KMI",
     "BYD",
-    "MSI",
-    "MDLN"
+    "MSI"
   ],
   "scores": {
     "AMZN": {
@@ -479,6 +479,27 @@
       },
       "_gate_used": 7.0
     },
+    "TGTX": {
+      "symbol": "TGTX",
+      "recommendation": "VETO",
+      "score": 0.0,
+      "rationale": "HOLIDAY_WEEK: New Year's Day this week \u2014 no speculative trades in low-liquidity weeks",
+      "criteria": {
+        "holiday_veto": true,
+        "holiday": "New Year's Day"
+      },
+      "universe_policy": {
+        "status": "approved",
+        "enforced": true,
+        "bucket": "outside_core",
+        "record": null,
+        "would_change": null,
+        "record_gate": 8.0,
+        "record_label": "no closed trades",
+        "required_gate": 8.0
+      },
+      "_gate_used": 7.0
+    },
     "VIVK": {
       "symbol": "VIVK",
       "recommendation": "VETO",
@@ -697,27 +718,6 @@
       "criteria": {
         "chase_veto": true,
         "note": "CHASE VETO: RSI(14) 66 is above 60 \u2014 overbought, wait for a pullback"
-      },
-      "universe_policy": {
-        "status": "approved",
-        "enforced": true,
-        "bucket": "outside_core",
-        "record": null,
-        "would_change": null,
-        "record_gate": 8.0,
-        "record_label": "no closed trades",
-        "required_gate": 8.0
-      },
-      "_gate_used": 7.0
-    },
-    "MDLN": {
-      "symbol": "MDLN",
-      "recommendation": "VETO",
-      "score": 0.0,
-      "rationale": "HOLIDAY_WEEK: New Year's Day this week \u2014 no speculative trades in low-liquidity weeks",
-      "criteria": {
-        "holiday_veto": true,
-        "holiday": "New Year's Day"
       },
       "universe_policy": {
         "status": "approved",
